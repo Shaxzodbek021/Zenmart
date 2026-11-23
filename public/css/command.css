@@ -276,3 +276,193 @@ font-weight: 500;
 text-align: right;  
 }
 
+/* FOOTER */
+.footer_frame{
+    position: relative;
+    width: 100%;
+    height: auto;
+    background-color: rgba(234, 234, 234, 1);
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    padding: 90px 0 20px;
+}
+
+.footer_frame .footer_contact_title{
+    display: flex;
+    margin-bottom: 30px;
+    color: rgba(4, 30, 66, 1);
+    font-family: "Jost";
+    font-style: normal;
+    font-size: 18px;
+    font-weight: 500;
+    line-height: 26px;
+    text-align: left;
+}
+
+.footer_frame .container{
+    flex-direction: column;
+}
+
+.footer_frame .footer_top{
+    display:flex;
+    flex-direction: row;
+}
+
+.footer_frame .footer_top .footer_contact_main{
+    margin-bottom: 30px;
+    display: flex;
+    flex-direction: row;
+}
+
+.footer_frame .footer_contact_main img{
+    width: 30px;
+    height: 30px;
+}
+
+.footer_frame .footer_contact_main div{
+    margin-left: 30px;
+    display: flex;
+    flex-direction: column;
+}
+
+.footer_frame .footer_contact_main div strong{
+    color: rgba(4, 30, 66, 1);
+    font-family: "Jost";
+    font-style: normal;
+    font-size: 15px;
+    font-weight: 500;
+    line-height: 22px;
+}
+
+.footer_frame .footer_contact_main div span{
+    margin-top: 10px;
+    color: rgba(4, 30, 66, 1);
+    font-family: "Jost";
+    font-style: normal;
+    font-size: 15px;
+    font-weight: 400;
+    line-height: 22px;
+}
+
+.footer_frame .footer_support_box{
+    margin-left: 60px;
+    display: flex;
+    flex-direction: column;
+}
+
+.footer_frame .footer_support_box a{
+    margin-bottom: 20px;
+    color: rgba(4, 30, 66, 1);
+    font-family: "Jost";
+    font-style: normal;
+    font-size: 14px;
+    font-weight: 400;
+}
+.footer_frame  .footer_media_box{
+    margin-left: 60px;
+    display: flex;
+    flex-direction: column;
+}
+
+.footer_frame  .footer_media_box .footer_media_main{
+    display: flex;
+    flex-direction: column;
+}
+
+.footer_frame .footer_media_main div{
+    display: flex;
+    flex-direction: row;
+}
+
+.footer_frame .footer_media_main div i{
+    margin-right: 25px;
+}
+
+.footer_frame .footer_media_main .mobile_app_box{
+    margin-bottom: 25px;
+}
+
+.footer_frame .footer_media_main .mobile_app_box span{
+    color: rgba(4, 30, 66, 1);
+    font-family: "Jost";
+    font-style: normal;
+    font-size: 14px;
+    font-weight: 400;
+    line-height: 40px;
+}
+
+.footer_frame .footer_media_main .mobile_app_box i{
+    margin-right: 20px;
+}
+
+.footer_frame .footer_media_main .card_box{
+    margin-right: 20px;
+}
+
+.footer_frame .footer_media_main .card_box img{
+    margin-right: 10px;
+}
+
+.footer_frame .footer_bottom{
+    margin-top: 90px;
+    display: flex;
+    flex-direction: row;
+    border-top: 1px solid rgb(215, 215, 215);
+}
+
+.footer_frame .footer_bottom .footer_main{
+    width: 100%;
+    margin-top: 30px;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+}
+
+.footer_frame .footer_bottom .footer_main .footer_bottom_left{
+    display: flex;
+    flex-direction: row;
+}
+
+.footer_frame .footer_bottom .footer_main .footer_bottom_left span{
+    color: rgba(4, 30, 66, 1);
+    font-family: "Jost";
+    font-style: normal;
+    font-size: 14px;
+    font-weight: 400;
+    line-height: 40px;
+}
+
+.footer_frame .footer_bottom .footer_bottom_right{
+    display: flex;
+    flex-direction: row;
+}
+
+.footer_frame  .footer_bottom_right .footer_select_box{
+    padding: 10px 20px;
+    box-sizing: border-box;
+    border: 1px solid rgba(234, 234, 234, 1);
+    border-radius: 6px;
+    background: rgba(255, 255, 255, 1);
+}
+.footer_frame  .footer_bottom_right .footer_select_box span{
+    color: rgba(98, 105, 116, 1);
+
+    font-family: "Jost";
+    font-style: normal;
+    font-size: 14px;
+    font-weight: 400;
+    line-height: 40px;
+}
+
+.footer_frame  .footer_bottom_right .footer_select_box select{
+    border: none;
+    outline: none;
+    color: rgba(4, 30, 66, 1);
+    font-family: "Jost";
+    font-style: normal;
+    font-size: 14px;
+    font-weight: 400;
+    line-height: 40px;
+}
+
