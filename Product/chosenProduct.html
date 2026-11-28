@@ -1,0 +1,894 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Zenmart - Apple MacBook Pro 16"</title>
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" referrerpolicy="no-referrer">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Jost:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="../public/css/command.css">
+    <link rel="stylesheet" href="../public/css/chosenProduct.css">
+</head>
+<body>
+
+    <div class="navbar_frame">
+        <div class="container">
+            <div class="navbartop">
+                <a href="../index.html">
+                    <img src="../public/images/icons/logo.png" alt="Zenmart">
+                </a>
+                <div class="nav_search_frame">
+                    <div class="search_box">
+                        <div class="category_list">
+                            <select>
+                                <option value="all" selected>All Categories</option>
+                                <option value="computer">Computer</option>
+                            </select>
+                        </div>
+                        <input type="text" placeholder="Search products…">
+                    </div>
+                    <div class="search_icon_box">
+                        <img src="../public/images/icons/search.svg" alt="Search">
+                    </div>
+                </div>
+
+                <div class="nav_top_menu">
+                    <a href="../Mypage/index.html" class="top_menu_box">
+                        <div class="box_icon_box">
+                            <img src="../public/images/icons/heart.svg" alt="Wishlist">
+                        </div>
+                        <div class="box_info_box">
+                            <span>Wishlist</span>
+                            <strong>My Items</strong>
+                        </div>
+                    </a>
+                    <a href="../other/login.html" class="top_menu_box">
+                        <div class="box_icon_box">
+                            <img src="../public/images/icons/profile.svg" alt="Account">
+                        </div>
+                        <div class="box_info_box">
+                            <span>Sign In</span>
+                            <strong>Account</strong>
+                        </div>
+                    </a>
+                    <a href="../Order/card.html" class="top_menu_box">
+                        <div class="box_icon_box">
+                            <div class="basket_count" id="navBasketCount">0</div>
+                            <img src="../public/images/icons/shopping-cart.svg" alt="Cart">
+                        </div>
+                        <div class="box_info_box">
+                            <span id="navBasketTotal">$0.00</span>
+                            <strong>Total</strong>
+                        </div>
+                    </a>
+                </div>
+            </div>
+
+            <div class="navbarbott">
+                <div class="navbar_bot_menu_box">
+                    <div class="browse_box">
+                        <img src="../public/images/icons/browse.svg" alt="Browse">
+                        <span>Browse Categories</span>
+                    </div>
+
+                    <div class="navbar_route_menu">
+                        <a href="../index.html">Home</a>
+                        <a href="./all.html" class="title">Shop</a>
+                        <a href="../Order/card.html">Orders</a>
+                        <a href="../other/about.html">About</a>
+                        <a href="../other/contact.html">Contact</a>
+                    </div>
+
+                    <div class="sorting_menu">
+                        <span>Deal of the Day</span>
+                        <span>Hot Deals</span>
+                        <span>Best Sellers</span>
+                        <span>New Arrivals</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="chosen_product_page">
+        <div class="category_slider_frame">
+            <div class="container">
+                <div class="category_slider_list">
+                    <a href="./all.html">All Electronics</a>
+                    <a href="./all.html">Smart TV</a>
+                    <a href="./all.html" class="active">Laptops</a>
+                    <a href="./all.html">Cell Phones</a>
+                    <a href="./all.html">Camera &amp; Photo</a>
+                    <a href="./all.html">Portable Audio</a>
+                    <a href="./all.html">Computers</a>
+                    <a href="./all.html">iPad &amp; Tablets</a>
+                    <a href="./all.html">Pc Gaming</a>
+                    <a href="./all.html">Smart Home</a>
+                    <a href="./all.html">Headphones</a>
+                </div>
+            </div>
+        </div>
+
+        <div class="breadcrumb_frame">
+            <div class="container">
+                <nav class="breadcrumb_nav" aria-label="Breadcrumb">
+                    <a href="../index.html">Home</a>
+                    <span>/</span>
+                    <a href="./all.html">Electronics</a>
+                    <span>/</span>
+                    <a href="./all.html">Computers</a>
+                    <span>/</span>
+                    <span class="current">Desktop Computers</span>
+                </nav>
+            </div>
+        </div>
+
+        <div class="product_top_frame">
+            <div class="container">
+                <div class="product_gallery">
+                    <div class="gallery_big_box">
+                        <img
+                            id="mainProductImg"
+                            class="main_image"
+                            src="../public/images/products/macbook_16.png"
+                            alt='Apple MacBook Pro 16" (2021) - Space Grey'
+                        >
+                        <button class="gallery_fullscreen_btn" id="openModalBtn" type="button" aria-label="Full screen">
+                            <img src="../public/images/icons/full-screen.svg" alt="Fullscreen">
+                        </button>
+                        <span class="gallery_zoom_hint">Roll over image to zoom in</span>
+                    </div>
+
+                    <div class="gallery_thumbnails">
+                        <button class="gallery_thumb_item active" type="button" aria-label="View MacBook Pro image" aria-pressed="true" data-src="../public/images/products/macbook_16.png">
+                            <img src="../public/images/products/macbook_16.png" alt="MacBook Pro 16 front">
+                        </button>
+                    </div>
+                </div>
+
+                <div class="product_info_bar">
+                    <div class="product_info_head">
+                        <div class="product_brand_row">
+                            <span class="product_brand_name">APPLE</span>
+                            <div class="brand_divider"></div>
+                            <div class="product_review_row">
+                                <img src="../public/images/icons/review.svg" alt="star">
+                                <img src="../public/images/icons/review.svg" alt="star">
+                                <img src="../public/images/icons/review.svg" alt="star">
+                                <img src="../public/images/icons/review.svg" alt="star">
+                                <img src="../public/images/icons/review.svg" alt="star">
+                                <span>3,014 reviews</span>
+                            </div>
+                        </div>
+                        <h1 class="product_main_title">
+                            Apple MacBook Pro 16" (2021) - Space Grey (Apple M1 Pro Chip / 1TB SSD / 16GB RAM)
+                        </h1>
+                    </div>
+
+                    <div class="product_price_row">
+                        <strong data-price="1419.92">$1,419.92</strong>
+                        <span>$3,399.00</span>
+                    </div>
+
+                    <div class="product_specs_list">
+                        <div class="product_spec_row">
+                            <span class="product_spec_label">Brand</span>
+                            <span class="product_spec_value">Apple</span>
+                        </div>
+                        <div class="product_spec_row">
+                            <span class="product_spec_label">Model Name</span>
+                            <span class="product_spec_value">MacBook Pro</span>
+                        </div>
+                        <div class="product_spec_row">
+                            <span class="product_spec_label">Screen Size</span>
+                            <span class="product_spec_value">16.2 Inches</span>
+                        </div>
+                        <div class="product_spec_row">
+                            <span class="product_spec_label">Color</span>
+                            <span class="product_spec_value">Space Gray</span>
+                        </div>
+                        <div class="product_spec_row">
+                            <span class="product_spec_label">Hard Disk Size</span>
+                            <span class="product_spec_value">1 TB</span>
+                        </div>
+                        <div class="product_spec_row">
+                            <span class="product_spec_label">CPU Model</span>
+                            <span class="product_spec_value">Apple M1 Pro</span>
+                        </div>
+                        <div class="product_spec_row">
+                            <span class="product_spec_label">Ram Memory Installed Size</span>
+                            <span class="product_spec_value">16 GB</span>
+                        </div>
+                    </div>
+
+                    <div class="product_actions_row">
+                        <div class="quantity_box">
+                            <button class="qty_btn minus" id="qtyMinus" type="button" aria-label="Decrease quantity">
+                                <img src="../public/images/icons/minus.svg" alt="-">
+                            </button>
+                            <span class="qty_value" id="qtyValue">1</span>
+                            <button class="qty_btn plus" id="qtyPlus" type="button" aria-label="Increase quantity">
+                                <img src="../public/images/icons/plus.svg" alt="+">
+                            </button>
+                        </div>
+
+                        <button class="btn_add_cart" id="addToCartBtn" type="button">Add to cart</button>
+                        <a href="../Order/checkout.html" class="btn_buy_now">Buy now</a>
+
+                        <div class="action_icons">
+                            <button class="action_icon_btn" type="button" aria-label="Add to wishlist">
+                                <img src="../public/images/icons/like.svg" alt="Wishlist">
+                            </button>
+                            <button class="action_icon_btn" type="button" aria-label="Compare product">
+                                <img src="../public/images/icons/statistics.svg" alt="Compare">
+                            </button>
+                        </div>
+                    </div>
+
+                    <div class="product_meta_info">
+                        <span>SKU: SF1133569600-1</span>
+                        <span>Categories: Apple Macbook, Laptop, Computer</span>
+                        <span>Tags: apple, technologies, macbook</span>
+                    </div>
+
+                    <div class="product_share_row">
+                        <span>Share</span>
+                        <div class="share_links">
+                            <a href="#" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+                            <a href="#" aria-label="Twitter"><i class="fa-brands fa-twitter"></i></a>
+                            <a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+                            <a href="#" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+                        </div>
+                    </div>
+
+                    <div class="product_guarantee_list">
+                        <div class="guarantee_item">
+                            <img src="../public/images/icons/truck.svg" alt="Shipping">
+                            <span>Free Shipping &amp; Returns: On all orders over $200.00</span>
+                        </div>
+                        <div class="guarantee_item">
+                            <img src="../public/images/icons/export_shop.svg" alt="Shop">
+                            <span>Sold and shipped by <strong>TFN-STORE | TUFAN STORE LLC</strong> Fulfilled by Zenmart</span>
+                        </div>
+                        <div class="guarantee_item">
+                            <img src="../public/images/icons/return-box.svg" alt="Returns">
+                            <span>Free 15-Day returns <a href="#">Details</a></span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="product_bottom_frame">
+            <div class="container">
+                <div class="tab_head" role="tablist">
+                    <button class="tab_btn active" id="tabBtn-description" role="tab" aria-selected="true" aria-controls="tab-description" data-tab="description" type="button">Description</button>
+                    <button class="tab_btn" id="tabBtn-specs" role="tab" aria-selected="false" aria-controls="tab-specs" data-tab="specs" type="button">Details &amp; Specs</button>
+                    <button class="tab_btn" id="tabBtn-included" role="tab" aria-selected="false" aria-controls="tab-included" data-tab="included" type="button">What's Included</button>
+                    <button class="tab_btn" id="tabBtn-vendor" role="tab" aria-selected="false" aria-controls="tab-vendor" data-tab="vendor" type="button">Vendor</button>
+                    <button class="tab_btn" id="tabBtn-returns" role="tab" aria-selected="false" aria-controls="tab-returns" data-tab="returns" type="button">Return Policy</button>
+                    <button class="tab_btn" id="tabBtn-qa" role="tab" aria-selected="false" aria-controls="tab-qa" data-tab="qa" type="button">Questions and Answers</button>
+                    <button class="tab_btn" id="tabBtn-reviews" role="tab" aria-selected="false" aria-controls="tab-reviews" data-tab="reviews" type="button">Customer Reviews</button>
+                </div>
+
+                <div class="tab_inner">
+                    <div class="tab_panel active" id="tab-description" role="tabpanel" aria-labelledby="tabBtn-description" tabindex="0">
+                        <p class="tab_intro_text">
+                            The first notebook of its kind, this Apple MacBook Pro is a beast. With the blazing-fast M1 Pro chip — the first Apple silicon designed for pros — you get groundbreaking performance and amazing battery life. Add to that a stunning Liquid Retina XDR display, the best camera and audio ever in a Mac notebook, and all the ports you need.
+                        </p>
+
+                        <h3 class="more_info_title">More Information</h3>
+
+                        <div class="more_info_group">
+                            <h4>Powerful performance</h4>
+                            <ul class="more_info_list">
+                                <li>English-language MacBook Pro</li>
+                                <li>10-core Apple M1 Pro chip for a giant leap in CPU, GPU, and machine learning performance</li>
+                                <li>16GB of RAM so everything you do is fast and fluid</li>
+                                <li>16-core Neural Engine for advanced machine learning</li>
+                                <li>16-core GPU</li>
+                                <li>Ultrafast 1TB solid state drive (SSD) is blazing fast, so you can take all your photos and videos with you no matter.</li>
+                            </ul>
+                        </div>
+
+                        <div class="more_info_group">
+                            <h4>Display and audio</h4>
+                            <ul class="more_info_list">
+                                <li>16.2-inch liquid retina XDR display delivers a responsive and natural viewing experience</li>
+                                <li>3456 x 2234 native resolution with support for millions of colours</li>
+                                <li>ProMotion technology for adaptive refresh rates up to 120Hz</li>
+                                <li>Studio-quality three-mic array with high signal-to-noise ratio and directional beamforming</li>
+                                <li>High fidelity six speaker sound system with force-cancelling woofers</li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <div class="tab_panel" id="tab-specs" role="tabpanel" aria-labelledby="tabBtn-specs" tabindex="0">
+                        <p class="tab_intro_text">
+                            Apple M1 Pro (10-core CPU, 16-core GPU, 16-core Neural Engine), 16GB unified memory, 1TB PCIe NVMe SSD, 16.2-inch Liquid Retina XDR display (3456 × 2234, 120Hz ProMotion), 3x Thunderbolt 4, HDMI, SDXC card slot, MagSafe 3.
+                        </p>
+                    </div>
+
+                    <div class="tab_panel" id="tab-included" role="tabpanel" aria-labelledby="tabBtn-included" tabindex="0">
+                        <ul class="more_info_list">
+                            <li>Apple MacBook Pro 16-inch (Space Grey)</li>
+                            <li>140W USB-C Power Adapter</li>
+                            <li>USB-C to MagSafe 3 Cable (2 m)</li>
+                        </ul>
+                    </div>
+
+                    <div class="tab_panel" id="tab-vendor" role="tabpanel" aria-labelledby="tabBtn-vendor" tabindex="0">
+                        <p class="tab_intro_text">
+                            Sold and shipped by <strong>TFN-STORE | TUFAN STORE LLC</strong>, Fulfilled by Zenmart. Authorized electronics partner with 99.4% positive ratings across 12,000+ orders.
+                        </p>
+                    </div>
+
+                    <div class="tab_panel" id="tab-returns" role="tabpanel" aria-labelledby="tabBtn-returns" tabindex="0">
+                        <p class="tab_intro_text">
+                            Free 15-Day returns on unopened or defective items in original packaging with all included accessories.
+                        </p>
+                    </div>
+
+                    <div class="tab_panel" id="tab-qa" role="tabpanel" aria-labelledby="tabBtn-qa" tabindex="0">
+                        <p class="tab_intro_text">
+                            <strong>Q:</strong> Does this model include the 140W fast charger?<br>
+                            <strong>A:</strong> Yes, the 16-inch MacBook Pro with M1 Pro chip ships with the 140W USB-C Power Adapter and MagSafe 3 cable.
+                        </p>
+                    </div>
+
+                    <div class="tab_panel" id="tab-reviews" role="tabpanel" aria-labelledby="tabBtn-reviews" tabindex="0">
+                        <p class="tab_intro_text">
+                            Rated 5.0 out of 5 based on 3,014 verified customer reviews.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="products_carousel_frame">
+            <div class="container">
+                <div class="carousel_head">
+                    <h2>Related products</h2>
+                    <div class="arrow_bullet_nav">
+                        <img src="../public/images/icons/arrow-prev_next.svg" alt="Previous">
+                        <div class="arrow_bullet_dots">
+                            <div class="arrow_bullet_dot"><div></div></div>
+                            <div class="arrow_bullet_dot active"><div></div></div>
+                            <div class="arrow_bullet_dot"><div></div></div>
+                            <div class="arrow_bullet_dot"><div></div></div>
+                            <div class="arrow_bullet_dot"><div></div></div>
+                        </div>
+                        <img src="../public/images/icons/arrow-prev_next.svg" alt="Next" style="transform: scaleX(-1);">
+                    </div>
+                </div>
+
+                <div class="small_cards_grid">
+                    <div class="small_product_card">
+                        <div class="small_card_img_wrap">
+                            <img class="prod_img" src="../public/images/products/acer_laptop.png" alt="Acer Laptop">
+                            <div class="small_card_hover">
+                                <div class="small_card_hover_icons">
+                                    <button class="hover_circle_btn active" type="button"><img src="../public/images/icons/like.svg" alt="Wishlist"></button>
+                                    <button class="hover_circle_btn" type="button"><img src="../public/images/icons/full-screen.svg" alt="View"></button>
+                                    <button class="hover_circle_btn" type="button"><img src="../public/images/icons/statistics.svg" alt="Compare"></button>
+                                </div>
+                                <button class="hover_add_cart_btn" type="button">Add to Cart</button>
+                            </div>
+                        </div>
+                        <div class="small_card_info">
+                            <span class="small_card_brand">ACER</span>
+                            <a href="./chosenProduct.html" class="small_card_title">Acer Aspire 5 15.6" Laptop - Black (Intel Core i5)</a>
+                            <div class="small_card_review">
+                                <img src="../public/images/icons/review.svg" alt="star"><img src="../public/images/icons/review.svg" alt="star"><img src="../public/images/icons/review.svg" alt="star"><img src="../public/images/icons/review.svg" alt="star"><img src="../public/images/icons/review.svg" alt="star">
+                                <span>3,014 reviews</span>
+                            </div>
+                            <div class="small_card_price"><strong>$499.00</strong><span>$599</span></div>
+                        </div>
+                    </div>
+
+                    <div class="small_product_card">
+                        <div class="small_card_img_wrap">
+                            <img class="prod_img" src="../public/images/products/acer_silver.png" alt="Acer Silver">
+                            <div class="small_card_hover">
+                                <div class="small_card_hover_icons">
+                                    <button class="hover_circle_btn" type="button"><img src="../public/images/icons/like.svg" alt="Wishlist"></button>
+                                    <button class="hover_circle_btn" type="button"><img src="../public/images/icons/full-screen.svg" alt="View"></button>
+                                    <button class="hover_circle_btn" type="button"><img src="../public/images/icons/statistics.svg" alt="Compare"></button>
+                                </div>
+                                <button class="hover_add_cart_btn" type="button">Add to Cart</button>
+                            </div>
+                        </div>
+                        <div class="small_card_info">
+                            <span class="small_card_brand">EASTSPORT</span>
+                            <a href="./chosenProduct.html" class="small_card_title">Acer Aspire 5 15.6" Laptop - Silver (Intel Core i5-1135G7)</a>
+                            <div class="small_card_review">
+                                <img src="../public/images/icons/review.svg" alt="star"><img src="../public/images/icons/review.svg" alt="star"><img src="../public/images/icons/review.svg" alt="star"><img src="../public/images/icons/review.svg" alt="star"><img src="../public/images/icons/review.svg" alt="star">
+                                <span>3,014 reviews</span>
+                            </div>
+                            <div class="small_card_price"><strong>$32.50</strong><span>$45</span></div>
+                        </div>
+                    </div>
+
+                    <div class="small_product_card">
+                        <div class="small_card_img_wrap">
+                            <img class="prod_img" src="../public/images/products/asus_laptop.png" alt="ASUS Laptop">
+                            <div class="small_card_hover">
+                                <div class="small_card_hover_icons">
+                                    <button class="hover_circle_btn" type="button"><img src="../public/images/icons/like.svg" alt="Wishlist"></button>
+                                    <button class="hover_circle_btn" type="button"><img src="../public/images/icons/full-screen.svg" alt="View"></button>
+                                    <button class="hover_circle_btn" type="button"><img src="../public/images/icons/statistics.svg" alt="Compare"></button>
+                                </div>
+                                <button class="hover_add_cart_btn" type="button">Add to Cart</button>
+                            </div>
+                        </div>
+                        <div class="small_card_info">
+                            <span class="small_card_brand">ASUS</span>
+                            <a href="./chosenProduct.html" class="small_card_title">ASUS TUF Dash 15 15.6" Gaming Laptop - Grey (RTX 3060)</a>
+                            <div class="small_card_review">
+                                <img src="../public/images/icons/review.svg" alt="star"><img src="../public/images/icons/review.svg" alt="star"><img src="../public/images/icons/review.svg" alt="star"><img src="../public/images/icons/review.svg" alt="star"><img src="../public/images/icons/review.svg" alt="star">
+                                <span>3,014 reviews</span>
+                            </div>
+                            <div class="small_card_price"><strong>$399.00</strong><span>$450</span></div>
+                        </div>
+                    </div>
+
+                    <div class="small_product_card">
+                        <div class="small_card_img_wrap">
+                            <img class="prod_img" src="../public/images/products/nitro_laptop.png" alt="Nitro Laptop">
+                            <div class="small_card_hover">
+                                <div class="small_card_hover_icons">
+                                    <button class="hover_circle_btn" type="button"><img src="../public/images/icons/like.svg" alt="Wishlist"></button>
+                                    <button class="hover_circle_btn" type="button"><img src="../public/images/icons/full-screen.svg" alt="View"></button>
+                                    <button class="hover_circle_btn" type="button"><img src="../public/images/icons/statistics.svg" alt="Compare"></button>
+                                </div>
+                                <button class="hover_add_cart_btn" type="button">Add to Cart</button>
+                            </div>
+                        </div>
+                        <div class="small_card_info">
+                            <span class="small_card_brand">ACER</span>
+                            <a href="./chosenProduct.html" class="small_card_title">Acer Nitro 5 Gaming Laptop - 15.6" FHD IPS 144Hz</a>
+                            <div class="small_card_review">
+                                <img src="../public/images/icons/review.svg" alt="star"><img src="../public/images/icons/review.svg" alt="star"><img src="../public/images/icons/review.svg" alt="star"><img src="../public/images/icons/review.svg" alt="star"><img src="../public/images/icons/review.svg" alt="star">
+                                <span>3,014 reviews</span>
+                            </div>
+                            <div class="small_card_price"><strong>$899.99</strong><span>$999</span></div>
+                        </div>
+                    </div>
+
+                    <div class="small_product_card">
+                        <div class="small_card_img_wrap">
+                            <img class="prod_img" src="../public/images/products/rolex_laptop.png" alt="ASUS ROG Strix">
+                            <div class="small_card_hover">
+                                <div class="small_card_hover_icons">
+                                    <button class="hover_circle_btn" type="button"><img src="../public/images/icons/like.svg" alt="Wishlist"></button>
+                                    <button class="hover_circle_btn" type="button"><img src="../public/images/icons/full-screen.svg" alt="View"></button>
+                                    <button class="hover_circle_btn" type="button"><img src="../public/images/icons/statistics.svg" alt="Compare"></button>
+                                </div>
+                                <button class="hover_add_cart_btn" type="button">Add to Cart</button>
+                            </div>
+                        </div>
+                        <div class="small_card_info">
+                            <span class="small_card_brand">ASUS</span>
+                            <a href="./chosenProduct.html" class="small_card_title">ASUS ROG Strix G15 15.6" Gaming Laptop (Ryzen 7 / RTX 3050)</a>
+                            <div class="small_card_review">
+                                <img src="../public/images/icons/review.svg" alt="star"><img src="../public/images/icons/review.svg" alt="star"><img src="../public/images/icons/review.svg" alt="star"><img src="../public/images/icons/review.svg" alt="star"><img src="../public/images/icons/review.svg" alt="star">
+                                <span>3,014 reviews</span>
+                            </div>
+                            <div class="small_card_price"><strong>$1,149.00</strong><span>$1,299</span></div>
+                        </div>
+                    </div>
+
+                    <div class="small_product_card">
+                        <div class="small_card_img_wrap">
+                            <img class="prod_img" src="../public/images/products/sony_laptop.png" alt="Surface Laptop">
+                            <div class="small_card_hover">
+                                <div class="small_card_hover_icons">
+                                    <button class="hover_circle_btn" type="button"><img src="../public/images/icons/like.svg" alt="Wishlist"></button>
+                                    <button class="hover_circle_btn" type="button"><img src="../public/images/icons/full-screen.svg" alt="View"></button>
+                                    <button class="hover_circle_btn" type="button"><img src="../public/images/icons/statistics.svg" alt="Compare"></button>
+                                </div>
+                                <button class="hover_add_cart_btn" type="button">Add to Cart</button>
+                            </div>
+                        </div>
+                        <div class="small_card_info">
+                            <span class="small_card_brand">SONY</span>
+                            <a href="./chosenProduct.html" class="small_card_title">Microsoft Surface Laptop Go 12.4" Multi-Touch - Core i5</a>
+                            <div class="small_card_review">
+                                <img src="../public/images/icons/review.svg" alt="star"><img src="../public/images/icons/review.svg" alt="star"><img src="../public/images/icons/review.svg" alt="star"><img src="../public/images/icons/review.svg" alt="star"><img src="../public/images/icons/review.svg" alt="star">
+                                <span>3,014 reviews</span>
+                            </div>
+                            <div class="small_card_price"><strong>$399.00</strong><span>$499</span></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="products_carousel_frame like_section">
+            <div class="container">
+                <div class="carousel_head">
+                    <h2>You may also like…</h2>
+                    <div class="arrow_bullet_nav">
+                        <img src="../public/images/icons/arrow-prev_next.svg" alt="Previous">
+                        <div class="arrow_bullet_dots">
+                            <div class="arrow_bullet_dot"><div></div></div>
+                            <div class="arrow_bullet_dot active"><div></div></div>
+                            <div class="arrow_bullet_dot"><div></div></div>
+                            <div class="arrow_bullet_dot"><div></div></div>
+                            <div class="arrow_bullet_dot"><div></div></div>
+                        </div>
+                        <img src="../public/images/icons/arrow-prev_next.svg" alt="Next" style="transform: scaleX(-1);">
+                    </div>
+                </div>
+
+                <div class="small_cards_grid">
+                    <div class="small_product_card">
+                        <div class="small_card_img_wrap">
+                            <img class="prod_img" src="../public/images/products/sony_notebook.png" alt="Samsung Chromebook">
+                            <div class="small_card_hover">
+                                <div class="small_card_hover_icons">
+                                    <button class="hover_circle_btn active" type="button"><img src="../public/images/icons/like.svg" alt="Wishlist"></button>
+                                    <button class="hover_circle_btn" type="button"><img src="../public/images/icons/full-screen.svg" alt="View"></button>
+                                    <button class="hover_circle_btn" type="button"><img src="../public/images/icons/statistics.svg" alt="Compare"></button>
+                                </div>
+                                <button class="hover_add_cart_btn" type="button">Add to Cart</button>
+                            </div>
+                        </div>
+                        <div class="small_card_info">
+                            <span class="small_card_brand">SAMSUNG</span>
+                            <a href="./chosenProduct.html" class="small_card_title">SAMSUNG Chromebook 4+ 15.6" Intel® Celeron®</a>
+                            <div class="small_card_review">
+                                <img src="../public/images/icons/review.svg" alt="star"><img src="../public/images/icons/review.svg" alt="star"><img src="../public/images/icons/review.svg" alt="star"><img src="../public/images/icons/review.svg" alt="star"><img src="../public/images/icons/review.svg" alt="star">
+                                <span>3,014 reviews</span>
+                            </div>
+                            <div class="small_card_price"><strong>$32.50</strong><span>$45</span></div>
+                        </div>
+                    </div>
+
+                    <div class="small_product_card">
+                        <div class="small_card_img_wrap">
+                            <img class="prod_img" src="../public/images/products/sony_playstation.png" alt="PlayStation 5">
+                            <div class="small_card_hover">
+                                <div class="small_card_hover_icons">
+                                    <button class="hover_circle_btn" type="button"><img src="../public/images/icons/like.svg" alt="Wishlist"></button>
+                                    <button class="hover_circle_btn" type="button"><img src="../public/images/icons/full-screen.svg" alt="View"></button>
+                                    <button class="hover_circle_btn" type="button"><img src="../public/images/icons/statistics.svg" alt="Compare"></button>
+                                </div>
+                                <button class="hover_add_cart_btn" type="button">Add to Cart</button>
+                            </div>
+                        </div>
+                        <div class="small_card_info">
+                            <span class="small_card_brand">SONY</span>
+                            <a href="./chosenProduct.html" class="small_card_title">Sony PlayStation 5 Video Game Console</a>
+                            <div class="small_card_review">
+                                <img src="../public/images/icons/review.svg" alt="star"><img src="../public/images/icons/review.svg" alt="star"><img src="../public/images/icons/review.svg" alt="star"><img src="../public/images/icons/review.svg" alt="star"><img src="../public/images/icons/review.svg" alt="star">
+                                <span>3,014 reviews</span>
+                            </div>
+                            <div class="small_card_price"><strong>$399.00</strong><span>$450</span></div>
+                        </div>
+                    </div>
+
+                    <div class="small_product_card">
+                        <div class="small_card_img_wrap">
+                            <img class="prod_img" src="../public/images/products/apple_watch.png" alt="Apple Watch">
+                            <div class="small_card_hover">
+                                <div class="small_card_hover_icons">
+                                    <button class="hover_circle_btn" type="button"><img src="../public/images/icons/like.svg" alt="Wishlist"></button>
+                                    <button class="hover_circle_btn" type="button"><img src="../public/images/icons/full-screen.svg" alt="View"></button>
+                                    <button class="hover_circle_btn" type="button"><img src="../public/images/icons/statistics.svg" alt="Compare"></button>
+                                </div>
+                                <button class="hover_add_cart_btn" type="button">Add to Cart</button>
+                            </div>
+                        </div>
+                        <div class="small_card_info">
+                            <span class="small_card_brand">APPLE</span>
+                            <a href="./chosenProduct.html" class="small_card_title">Apple Watch Series 3 GPS Space Gray - 38mm - Black</a>
+                            <div class="small_card_review">
+                                <img src="../public/images/icons/review.svg" alt="star"><img src="../public/images/icons/review.svg" alt="star"><img src="../public/images/icons/review.svg" alt="star"><img src="../public/images/icons/review.svg" alt="star"><img src="../public/images/icons/review.svg" alt="star">
+                                <span>3,014 reviews</span>
+                            </div>
+                            <div class="small_card_price"><strong>$189.00</strong><span>$220</span></div>
+                        </div>
+                    </div>
+
+                    <div class="small_product_card">
+                        <div class="small_card_img_wrap">
+                            <img class="prod_img" src="../public/images/products/canon_camera.png" alt="Canon Camera">
+                            <div class="small_card_hover">
+                                <div class="small_card_hover_icons">
+                                    <button class="hover_circle_btn" type="button"><img src="../public/images/icons/like.svg" alt="Wishlist"></button>
+                                    <button class="hover_circle_btn" type="button"><img src="../public/images/icons/full-screen.svg" alt="View"></button>
+                                    <button class="hover_circle_btn" type="button"><img src="../public/images/icons/statistics.svg" alt="Compare"></button>
+                                </div>
+                                <button class="hover_add_cart_btn" type="button">Add to Cart</button>
+                            </div>
+                        </div>
+                        <div class="small_card_info">
+                            <span class="small_card_brand">CANON</span>
+                            <a href="./chosenProduct.html" class="small_card_title">Canon EOS Rebel T100 Digital SLR Camera with Lens</a>
+                            <div class="small_card_review">
+                                <img src="../public/images/icons/review.svg" alt="star"><img src="../public/images/icons/review.svg" alt="star"><img src="../public/images/icons/review.svg" alt="star"><img src="../public/images/icons/review.svg" alt="star"><img src="../public/images/icons/review.svg" alt="star">
+                                <span>3,014 reviews</span>
+                            </div>
+                            <div class="small_card_price"><strong>$329.00</strong><span>$399</span></div>
+                        </div>
+                    </div>
+
+                    <div class="small_product_card">
+                        <div class="small_card_img_wrap">
+                            <img class="prod_img" src="../public/images/products/sony_headphone.png" alt="Sony Headphones">
+                            <div class="small_card_hover">
+                                <div class="small_card_hover_icons">
+                                    <button class="hover_circle_btn" type="button"><img src="../public/images/icons/like.svg" alt="Wishlist"></button>
+                                    <button class="hover_circle_btn" type="button"><img src="../public/images/icons/full-screen.svg" alt="View"></button>
+                                    <button class="hover_circle_btn" type="button"><img src="../public/images/icons/statistics.svg" alt="Compare"></button>
+                                </div>
+                                <button class="hover_add_cart_btn" type="button">Add to Cart</button>
+                            </div>
+                        </div>
+                        <div class="small_card_info">
+                            <span class="small_card_brand">SONY</span>
+                            <a href="./chosenProduct.html" class="small_card_title">Shure SRH440 Professional Studio Headphones</a>
+                            <div class="small_card_review">
+                                <img src="../public/images/icons/review.svg" alt="star"><img src="../public/images/icons/review.svg" alt="star"><img src="../public/images/icons/review.svg" alt="star"><img src="../public/images/icons/review.svg" alt="star"><img src="../public/images/icons/review.svg" alt="star">
+                                <span>3,014 reviews</span>
+                            </div>
+                            <div class="small_card_price"><strong>$32.50</strong><span>$45</span></div>
+                        </div>
+                    </div>
+
+                    <div class="small_product_card">
+                        <div class="small_card_img_wrap">
+                            <img class="prod_img" src="../public/images/products/phone.png" alt="iPhone 11">
+                            <div class="small_card_hover">
+                                <div class="small_card_hover_icons">
+                                    <button class="hover_circle_btn" type="button"><img src="../public/images/icons/like.svg" alt="Wishlist"></button>
+                                    <button class="hover_circle_btn" type="button"><img src="../public/images/icons/full-screen.svg" alt="View"></button>
+                                    <button class="hover_circle_btn" type="button"><img src="../public/images/icons/statistics.svg" alt="Compare"></button>
+                                </div>
+                                <button class="hover_add_cart_btn" type="button">Add to Cart</button>
+                            </div>
+                        </div>
+                        <div class="small_card_info">
+                            <span class="small_card_brand">APPLE</span>
+                            <a href="./chosenProduct.html" class="small_card_title">Apple iPhone 11 64GB Smartphone - Black</a>
+                            <div class="small_card_review">
+                                <img src="../public/images/icons/review.svg" alt="star"><img src="../public/images/icons/review.svg" alt="star"><img src="../public/images/icons/review.svg" alt="star"><img src="../public/images/icons/review.svg" alt="star"><img src="../public/images/icons/review.svg" alt="star">
+                                <span>3,014 reviews</span>
+                            </div>
+                            <div class="small_card_price"><strong>$499.00</strong><span>$599</span></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="footer_frame">
+        <div class="container">
+            <div class="footer_top">
+                <div class="footer_contact_box">
+                    <span class="footer_contact_title">Contact Us</span>
+                    <div class="footer_contact_main">
+                        <img src="../public/images/icons/phone-call.svg" alt="Phone">
+                        <div>
+                            <strong>Monday-Friday: 08am-9pm</strong>
+                            <span>+(1) 123 456 7890</span>
+                        </div>
+                    </div>
+                    <div class="footer_contact_main">
+                        <img src="../public/images/icons/email.svg" alt="Email">
+                        <div>
+                            <strong>Need help with your order?</strong>
+                            <span>support@zenmart.com</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="footer_support_box">
+                    <span class="footer_contact_title">Services</span>
+                    <a href="../other/about.html">Geek Squad</a>
+                    <a href="../other/about.html">In-Home Advisor</a>
+                    <a href="../other/about.html">Trade-In Program</a>
+                    <a href="../other/about.html">Electronics Recycling</a>
+                    <a href="../other/about.html">Best Buy Health</a>
+                </div>
+                <div class="footer_support_box">
+                    <span class="footer_contact_title">Customer Support</span>
+                    <a href="../other/contact.html">Contact Us</a>
+                    <a href="../other/contact.html">Help Centre</a>
+                    <a href="../Order/card.html">Returns &amp; Exchanges</a>
+                    <a href="../other/about.html">Best Buy Financing</a>
+                    <a href="../other/about.html">Best Buy Gift Card</a>
+                </div>
+                <div class="footer_media_box">
+                    <div class="footer_media_main">
+                        <span class="footer_contact_title">Follow us</span>
+                        <div>
+                            <i class="fa-brands fa-facebook"></i>
+                            <i class="fa-brands fa-twitter"></i>
+                            <i class="fa-brands fa-instagram"></i>
+                            <i class="fa-brands fa-linkedin"></i>
+                        </div>
+                    </div>
+                    <div class="footer_media_main">
+                        <span class="footer_contact_title">Mobile Apps</span>
+                        <div class="mobile_app_box">
+                            <i class="fa-brands fa-apple"></i>
+                            <span>iOS App</span>
+                        </div>
+                        <div class="mobile_app_box">
+                            <i class="fa-brands fa-android"></i>
+                            <span>Android App</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="footer_media_box" style="justify-content: flex-end;">
+                    <div class="footer_media_main">
+                        <span class="footer_contact_title">We accept</span>
+                        <div class="card_box">
+                            <img src="../public/images/icons/visa.png" alt="Visa">
+                            <img src="../public/images/icons/master_card.png" alt="Mastercard">
+                            <img src="../public/images/icons/apple_pay.png" alt="Apple Pay">
+                            <img src="../public/images/icons/dicvover.png" alt="Discover">
+                            <img src="../public/images/icons/paypal.png" alt="PayPal">
+                            <img src="../public/images/icons/amex.png" alt="Amex">
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="footer_bottom">
+                <div class="footer_main">
+                    <div class="footer_bottom_left">
+                        <span>© 2022 Zenmart. All Rights Reserved</span>
+                        <span style="margin-left: 66px;">Privacy · Terms · Sitemap</span>
+                    </div>
+
+                    <div class="footer_bottom_right">
+                        <div class="footer_select_box">
+                            <span>Currency</span>
+                            <select name="currency">
+                                <option value="usd" selected>USD</option>
+                            </select>
+                        </div>
+                        <div class="footer_select_box" style="margin-left: 25px;">
+                            <span>Language</span>
+                            <select name="language">
+                                <option value="en" selected>English</option>
+                            </select>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="image_modal" id="imageModal" role="dialog" aria-modal="true" aria-label="Product image preview" aria-hidden="true">
+        <div class="image_modal_content">
+            <button class="image_modal_close" id="closeModalBtn" type="button" aria-label="Close">&times;</button>
+            <img id="modalProductImg" src="../public/images/products/macbook_16.png" alt="Product Zoom">
+        </div>
+    </div>
+
+    <script>
+        (function () {
+            const mainImg = document.getElementById("mainProductImg");
+            const modalImg = document.getElementById("modalProductImg");
+            const thumbs = document.querySelectorAll(".gallery_thumb_item");
+
+            thumbs.forEach((thumb) => {
+                thumb.addEventListener("click", () => {
+                    thumbs.forEach((t) => {
+                        t.classList.remove("active");
+                        t.setAttribute("aria-pressed", "false");
+                    });
+                    thumb.classList.add("active");
+                    thumb.setAttribute("aria-pressed", "true");
+                    const src = thumb.getAttribute("data-src");
+                    mainImg.src = src;
+                    modalImg.src = src;
+                });
+            });
+
+            const modal = document.getElementById("imageModal");
+            document.getElementById("openModalBtn").addEventListener("click", () => {
+                modal.classList.add("open");
+                modal.setAttribute("aria-hidden", "false");
+            });
+            document.getElementById("closeModalBtn").addEventListener("click", () => {
+                modal.classList.remove("open");
+                modal.setAttribute("aria-hidden", "true");
+            });
+            modal.addEventListener("click", (e) => {
+                if (e.target === modal) {
+                    modal.classList.remove("open");
+                    modal.setAttribute("aria-hidden", "true");
+                }
+            });
+            document.addEventListener("keydown", (e) => {
+                if (e.key === "Escape" && modal.classList.contains("open")) {
+                    modal.classList.remove("open");
+                    modal.setAttribute("aria-hidden", "true");
+                }
+            });
+
+            const qtyVal = document.getElementById("qtyValue");
+            document.getElementById("qtyMinus").addEventListener("click", () => {
+                const n = parseInt(qtyVal.textContent, 10) || 1;
+                if (n > 1) qtyVal.textContent = String(n - 1);
+            });
+            document.getElementById("qtyPlus").addEventListener("click", () => {
+                const n = parseInt(qtyVal.textContent, 10) || 1;
+                qtyVal.textContent = String(n + 1);
+            });
+
+            const basketCount = document.getElementById("navBasketCount");
+            const basketTotal = document.getElementById("navBasketTotal");
+            const cartStorageKey = "zenmart-cart";
+
+            function readCart() {
+                try {
+                    const cart = JSON.parse(localStorage.getItem(cartStorageKey) || "[]");
+                    return Array.isArray(cart) ? cart : [];
+                } catch {
+                    return [];
+                }
+            }
+
+            function syncCartSummary() {
+                const cart = readCart();
+                const count = cart.reduce((sum, item) => sum + (Number(item.quantity) || 1), 0);
+                const total = cart.reduce((sum, item) => sum + (Number(item.price) || 0) * (Number(item.quantity) || 1), 0);
+                basketCount.textContent = String(count);
+                basketTotal.textContent = "$" + total.toLocaleString("en-US", { minimumFractionDigits: 2, maximumFractionDigits: 2 });
+            }
+
+            syncCartSummary();
+            window.addEventListener("storage", (event) => {
+                if (event.key === cartStorageKey) syncCartSummary();
+            });
+
+            document.getElementById("addToCartBtn").addEventListener("click", () => {
+                const added = parseInt(qtyVal.textContent, 10) || 1;
+                const unitPrice = Number(document.querySelector(".product_price_row strong").dataset.price);
+                const cart = readCart();
+                const productId = "apple-macbook-pro-16-2021";
+                const existing = cart.find((item) => item.id === productId);
+                if (existing) existing.quantity = (Number(existing.quantity) || 1) + added;
+                else cart.push({
+                    id: productId,
+                    title: document.querySelector(".product_main_title").textContent.trim(),
+                    brand: "Apple",
+                    image: "../public/images/products/macbook_16.png",
+                    price: unitPrice,
+                    quantity: added
+                });
+                try {
+                    localStorage.setItem(cartStorageKey, JSON.stringify(cart));
+                } catch {
+                    // Keep the product page usable if browser storage is blocked.
+                }
+                syncCartSummary();
+            });
+
+            const tabBtns = document.querySelectorAll(".tab_btn");
+            const tabPanels = document.querySelectorAll(".tab_panel");
+            tabBtns.forEach((btn) => {
+                btn.addEventListener("click", () => {
+                    tabBtns.forEach((b) => b.classList.remove("active"));
+                    tabPanels.forEach((p) => p.classList.remove("active"));
+                    btn.classList.add("active");
+                    tabBtns.forEach((b) => b.setAttribute("aria-selected", String(b === btn)));
+                    const target = document.getElementById("tab-" + btn.getAttribute("data-tab"));
+                    if (target) target.classList.add("active");
+                });
+            });
+        })();
+    </script>
+</body>
+</html>

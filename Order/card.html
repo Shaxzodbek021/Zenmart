@@ -1,0 +1,333 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Review your Zenmart shopping cart and continue to checkout.">
+    <title>Zenmart - Shopping Cart</title>
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" referrerpolicy="no-referrer">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Jost:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../public/css/command.css">
+    <link rel="stylesheet" href="../public/css/cart.css">
+</head>
+<body>
+    <header class="navbar_frame">
+        <div class="container">
+            <div class="navbartop">
+                <a href="../index.html" aria-label="Zenmart home">
+                    <img src="../public/images/icons/logo.png" alt="Zenmart">
+                </a>
+                <div class="nav_search_frame">
+                    <div class="search_box">
+                        <div class="category_list">
+                            <select aria-label="Search category">
+                                <option value="all" selected>All Categories</option>
+                                <option value="computer">Computer</option>
+                            </select>
+                        </div>
+                        <input type="search" placeholder="Search products…" aria-label="Search products">
+                    </div>
+                    <button class="search_icon_box" type="button" aria-label="Search">
+                        <img src="../public/images/icons/search.svg" alt="">
+                    </button>
+                </div>
+
+                <div class="nav_top_menu">
+                    <a href="../Mypage/index.html" class="top_menu_box">
+                        <span class="box_icon_box"><img src="../public/images/icons/heart.svg" alt=""></span>
+                        <span class="box_info_box"><span>Wishlist</span><strong>My Items</strong></span>
+                    </a>
+                    <a href="../other/login.html" class="top_menu_box">
+                        <span class="box_icon_box"><img src="../public/images/icons/profile.svg" alt=""></span>
+                        <span class="box_info_box"><span>Sign In</span><strong>Account</strong></span>
+                    </a>
+                    <a href="./card.html" class="top_menu_box" aria-label="Shopping cart">
+                        <span class="box_icon_box">
+                            <span class="basket_count" id="navBasketCount">0</span>
+                            <img src="../public/images/icons/shopping-cart.svg" alt="">
+                        </span>
+                        <span class="box_info_box"><span id="navBasketTotal">$0.00</span><strong>Total</strong></span>
+                    </a>
+                </div>
+            </div>
+
+            <div class="navbarbott">
+                <div class="navbar_bot_menu_box">
+                    <div class="browse_box">
+                        <img src="../public/images/icons/browse.svg" alt="">
+                        <span>Browse Categories</span>
+                    </div>
+                    <nav class="navbar_route_menu" aria-label="Main navigation">
+                        <a href="../index.html">Home</a>
+                        <a href="../Product/all.html">Shop</a>
+                        <a href="./card.html" class="title" aria-current="page">Cart</a>
+                        <a href="../other/about.html">About</a>
+                        <a href="../other/contact.html">Contact</a>
+                    </nav>
+                    <div class="sorting_menu">
+                        <span>Deal of the Day</span>
+                        <span>Hot Deals</span>
+                        <span>Best Sellers</span>
+                        <span>New Arrivals</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <main class="cart_page">
+        <div class="cart_breadcrumb container">
+            <a href="../index.html">Home</a><span>/</span><span aria-current="page">Shopping Cart</span>
+        </div>
+
+        <section class="cart_section container" aria-labelledby="cartTitle">
+            <h1 class="cart_title" id="cartTitle">Shopping Cart</h1>
+            <div class="shipping_progress" aria-live="polite">
+                <p id="shippingNote">Buy <strong id="shippingRemaining">$200.00</strong> more to enjoy <strong>FREE Shipping</strong></p>
+                <div class="shipping_track"><span id="shippingProgress"></span><span class="shipping_star" aria-hidden="true">★</span></div>
+            </div>
+
+            <div class="cart_layout">
+                <div class="cart_main_column">
+                    <div class="cart_table_head" aria-hidden="true">
+                        <span>PRODUCT</span><span>PRICE</span><span>QUANTITY</span><span>TOTAL</span><span>REMOVE</span>
+                    </div>
+                    <div class="cart_items_list" id="cartItemsContainer" aria-live="polite"></div>
+                    <div class="cart_empty_state" id="cartEmptyState" hidden>
+                        <h2>Your cart is empty</h2><p>Choose something from our store to get started.</p>
+                        <a href="../Product/all.html">Continue Shopping</a>
+                    </div>
+                    <div class="cart_actions">
+                        <form class="coupon_form" id="couponForm">
+                            <label class="sr_only" for="couponCode">Coupon code</label>
+                            <input id="couponCode" name="coupon" type="text" placeholder="Coupon code">
+                            <button type="submit">Apply Coupon</button>
+                            <span id="couponMessage" role="status"></span>
+                        </form>
+                        <a class="continue_shopping" href="../Product/all.html">Continue Shopping</a>
+                        <button class="update_cart" id="updateCartButton" type="button">Update Cart</button>
+                    </div>
+                </div>
+
+                <aside class="cart_summary" aria-labelledby="summaryTitle">
+                    <h2 id="summaryTitle">Cart Total</h2>
+                    <div class="summary_line"><span>Product Subtotal</span><strong id="cartSubtotal">$0.00</strong></div>
+                    <div class="summary_line"><span>Order Discounts</span><strong id="cartDiscount">-$0.00</strong></div>
+                    <div class="summary_line"><span>Shipping</span><strong id="cartShipping">Free</strong></div>
+                    <div class="summary_line"><span>Estimated Taxes</span><strong id="cartTaxes">$0.00</strong></div>
+                    <div class="summary_total"><span>Total</span><strong id="cartTotal">$0.00</strong></div>
+                    <a href="./checkout.html" class="checkout_button" id="checkoutButton" aria-disabled="true">Proceed to Checkout</a>
+                </aside>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer_frame">
+        <div class="container">
+            <div class="footer_top">
+                <div class="footer_contact_box">
+                    <span class="footer_contact_title">Contact Us</span>
+                    <div class="footer_contact_main">
+                        <img src="../public/images/icons/phone-call.svg" alt="">
+                        <div><strong>Monday-Friday: 08am-9pm</strong><span>+(1) 123 456 7890</span></div>
+                    </div>
+                    <div class="footer_contact_main">
+                        <img src="../public/images/icons/email.svg" alt="">
+                        <div><strong>Need help with your order?</strong><span>support@zenmart.com</span></div>
+                    </div>
+                </div>
+                <div class="footer_support_box">
+                    <span class="footer_contact_title">Customer Support</span>
+                    <a href="../other/contact.html">Contact Us</a>
+                    <a href="../Order/card.html">Returns &amp; Exchanges</a>
+                    <a href="../other/about.html">About Zenmart</a>
+                </div>
+                <div class="footer_media_box">
+                    <div class="footer_media_main">
+                        <span class="footer_contact_title">We Accept</span>
+                        <div class="card_box">
+                            <img src="../public/images/icons/visa.png" alt="Visa">
+                            <img src="../public/images/icons/master_card.png" alt="Mastercard">
+                            <img src="../public/images/icons/apple_pay.png" alt="Apple Pay">
+                            <img src="../public/images/icons/paypal.png" alt="PayPal">
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="footer_bottom">
+                <div class="footer_main">
+                    <div class="footer_bottom_left"><span>© 2026 Zenmart. All Rights Reserved</span></div>
+                    <div class="footer_bottom_right">
+                        <div class="footer_select_box"><span>Currency</span><select aria-label="Currency"><option value="usd" selected>USD</option></select></div>
+                        <div class="footer_select_box"><span>Language</span><select aria-label="Language"><option value="en" selected>English</option></select></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        (() => {
+            const STORAGE_KEY = "zenmart-cart";
+            const itemsContainer = document.getElementById("cartItemsContainer");
+            const emptyState = document.getElementById("cartEmptyState");
+            const checkoutButton = document.getElementById("checkoutButton");
+            const FREE_SHIPPING_THRESHOLD = 200;
+
+            function readCart() {
+                try {
+                    const data = JSON.parse(localStorage.getItem(STORAGE_KEY) || "[]");
+                    return Array.isArray(data) ? data.filter((item) => item && typeof item === "object") : [];
+                } catch {
+                    return [];
+                }
+            }
+
+            function saveCart(items) {
+                try {
+                    localStorage.setItem(STORAGE_KEY, JSON.stringify(items));
+                } catch {
+                    document.getElementById("couponMessage").textContent = "Could not save your cart in this browser.";
+                }
+            }
+
+            function money(value) {
+                return new Intl.NumberFormat("en-US", { style: "currency", currency: "USD" }).format(value);
+            }
+
+            function updateCart() {
+                const items = readCart();
+                itemsContainer.replaceChildren();
+
+                items.forEach((item) => {
+                    const id = String(item.id || "");
+                    const title = String(item.title || "Product");
+                    const brand = String(item.brand || "");
+                    const price = Math.max(0, Number(item.price) || 0);
+                    const quantity = Math.max(1, Math.floor(Number(item.quantity) || 1));
+                    const imagePath = String(item.image || "");
+                    const safeImage = imagePath.startsWith("../public/images/products/")
+                        ? imagePath
+                        : imagePath.startsWith("./public/images/products/")
+                            ? "../" + imagePath.slice(2)
+                            : "../public/images/products/macbook_16.png";
+
+                    const row = document.createElement("article");
+                    row.className = "cart_item_row";
+
+                    const productCell = document.createElement("div");
+                    productCell.className = "cart_product_cell";
+                    const image = document.createElement("img");
+                    image.className = "cart_product_image";
+                    image.src = safeImage;
+                    image.alt = title;
+                    const details = document.createElement("div");
+                    details.className = "cart_product_details";
+                    if (brand) {
+                        const brandLabel = document.createElement("span");
+                        brandLabel.className = "cart_product_brand";
+                        brandLabel.textContent = brand;
+                        details.append(brandLabel);
+                    }
+                    const name = document.createElement("a");
+                    name.className = "cart_product_name";
+                    name.href = "../Product/chosenProduct.html";
+                    name.textContent = title;
+                    const variant = document.createElement("span");
+                    variant.className = "cart_product_variant";
+                    variant.textContent = item.variant || "Actual Color: Silver";
+                    const remove = document.createElement("button");
+                    remove.className = "remove_item_btn";
+                    remove.type = "button";
+                    remove.innerHTML = "&times;";
+                    remove.setAttribute("aria-label", `Remove ${title} from cart`);
+                    remove.addEventListener("click", () => {
+                        saveCart(readCart().filter((cartItem) => String(cartItem.id || "") !== id));
+                        updateCart();
+                    });
+                    details.append(name, variant);
+                    productCell.append(image, details);
+
+                    const priceCell = document.createElement("span");
+                    priceCell.className = "cart_item_price";
+                    priceCell.textContent = money(price);
+
+                    const quantityCell = document.createElement("div");
+                    quantityCell.className = "cart_quantity_cell";
+                    const quantityBox = document.createElement("div");
+                    quantityBox.className = "cart_quantity_box";
+                    const minus = document.createElement("button");
+                    minus.type = "button";
+                    minus.textContent = "−";
+                    minus.setAttribute("aria-label", `Decrease quantity of ${title}`);
+                    const value = document.createElement("output");
+                    value.value = quantity;
+                    value.textContent = String(quantity);
+                    const plus = document.createElement("button");
+                    plus.type = "button";
+                    plus.textContent = "+";
+                    plus.setAttribute("aria-label", `Increase quantity of ${title}`);
+                    minus.addEventListener("click", () => changeQuantity(id, -1));
+                    plus.addEventListener("click", () => changeQuantity(id, 1));
+                    quantityBox.append(minus, value, plus);
+                    quantityCell.append(quantityBox);
+
+                    const subtotalCell = document.createElement("strong");
+                    subtotalCell.className = "cart_item_subtotal";
+                    subtotalCell.textContent = money(price * quantity);
+                    row.append(productCell, priceCell, quantityCell, subtotalCell, remove);
+                    itemsContainer.append(row);
+                });
+
+                const itemCount = items.reduce((total, item) => total + Math.max(1, Math.floor(Number(item.quantity) || 1)), 0);
+                const subtotal = items.reduce((total, item) => total + Math.max(0, Number(item.price) || 0) * Math.max(1, Math.floor(Number(item.quantity) || 1)), 0);
+                const shipping = 0;
+                const taxes = subtotal * 0.115;
+                const total = subtotal + taxes + shipping;
+
+                document.getElementById("cartSubtotal").textContent = money(subtotal);
+                document.getElementById("cartShipping").textContent = "Free";
+                document.getElementById("cartTaxes").textContent = money(taxes);
+                document.getElementById("cartDiscount").textContent = "-$0.00";
+                document.getElementById("cartTotal").textContent = money(total);
+                document.getElementById("navBasketCount").textContent = String(itemCount);
+                document.getElementById("navBasketTotal").textContent = money(total);
+                emptyState.hidden = items.length > 0;
+                checkoutButton.setAttribute("aria-disabled", String(items.length === 0));
+                checkoutButton.tabIndex = items.length === 0 ? -1 : 0;
+                checkoutButton.classList.toggle("is-disabled", items.length === 0);
+                const remaining = Math.max(0, FREE_SHIPPING_THRESHOLD - subtotal);
+                document.getElementById("shippingRemaining").textContent = money(remaining);
+                document.getElementById("shippingNote").innerHTML = subtotal >= FREE_SHIPPING_THRESHOLD
+                    ? "You qualify for <strong>FREE Shipping</strong>"
+                    : `Buy <strong>${money(remaining)}</strong> more to enjoy <strong>FREE Shipping</strong>`;
+                document.getElementById("shippingProgress").style.width = `${Math.min(100, subtotal / FREE_SHIPPING_THRESHOLD * 100)}%`;
+                document.querySelector(".shipping_star").classList.toggle("is_reached", subtotal >= FREE_SHIPPING_THRESHOLD);
+            }
+
+            function changeQuantity(id, amount) {
+                const items = readCart();
+                const item = items.find((entry) => String(entry.id || "") === id);
+                if (!item) return;
+                item.quantity = Math.max(1, Math.floor(Number(item.quantity) || 1) + amount);
+                saveCart(items);
+                updateCart();
+            }
+
+            updateCart();
+            document.getElementById("updateCartButton").addEventListener("click", updateCart);
+            document.getElementById("couponForm").addEventListener("submit", (event) => {
+                event.preventDefault();
+                const code = document.getElementById("couponCode").value.trim();
+                document.getElementById("couponMessage").textContent = code ? "This coupon code is not available." : "Enter a coupon code first.";
+            });
+            window.addEventListener("storage", (event) => {
+                if (event.key === STORAGE_KEY) updateCart();
+            });
+        })();
+    </script>
+</body>
+</html>

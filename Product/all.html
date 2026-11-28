@@ -1,0 +1,1075 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Zenmart - Shop Products</title>
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" referrerpolicy="no-referrer">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Jost:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="../public/css/command.css">
+    <link rel="stylesheet" href="../public/css/product.css">
+</head>
+<body>
+
+    <div class="navbar_frame">
+        <div class="container">
+            <div class="navbartop">
+                <a href="../index.html">
+                    <img src="../public/images/icons/logo.png" alt="Zenmart">
+                </a>
+                <div class="nav_search_frame">
+                    <div class="search_box">
+                        <div class="category_list">
+                            <select>
+                                <option value="all" selected>All Categories</option>
+                                <option value="computer">Computer</option>
+                            </select>
+                        </div>
+                        <input type="text" placeholder="Search products…">
+                    </div>
+                    <div class="search_icon_box">
+                        <img src="../public/images/icons/search.svg" alt="Search">
+                    </div>
+                </div>
+
+                <div class="nav_top_menu">
+                    <a href="../Mypage/index.html" class="top_menu_box">
+                        <div class="box_icon_box">
+                            <img src="../public/images/icons/heart.svg" alt="Wishlist">
+                        </div>
+                        <div class="box_info_box">
+                            <span>Wishlist</span>
+                            <strong>My Items</strong>
+                        </div>
+                    </a>
+                    <a href="../other/login.html" class="top_menu_box">
+                        <div class="box_icon_box">
+                            <img src="../public/images/icons/profile.svg" alt="Account">
+                        </div>
+                        <div class="box_info_box">
+                            <span>Sign In</span>
+                            <strong>Account</strong>
+                        </div>
+                    </a>
+                    <a href="../Order/card.html" class="top_menu_box">
+                        <div class="box_icon_box">
+                            <div class="basket_count" id="navBasketCount">0</div>
+                            <img src="../public/images/icons/shopping-cart.svg" alt="Cart">
+                        </div>
+                        <div class="box_info_box">
+                            <span id="navBasketTotal">$0.00</span>
+                            <strong>Total</strong>
+                        </div>
+                    </a>
+                </div>
+            </div>
+
+            <div class="navbarbott">
+                <div class="navbar_bot_menu_box">
+                    <div class="browse_box">
+                        <img src="../public/images/icons/browse.svg" alt="Browse">
+                        <span>Browse Categories</span>
+                    </div>
+
+                    <div class="navbar_route_menu">
+                        <a href="../index.html">Home</a>
+                        <a href="./all.html" class="title">Shop</a>
+                        <a href="../Order/card.html">Orders</a>
+                        <a href="../other/about.html">About</a>
+                        <a href="../other/contact.html">Contact</a>
+                    </div>
+
+                    <div class="sorting_menu">
+                        <span>Deal of the Day</span>
+                        <span>Hot Deals</span>
+                        <span>Best Sellers</span>
+                        <span>New Arrivals</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="product_page">
+        <div class="category_slider_frame">
+            <div class="container">
+                <div class="category_slider_list">
+                    <a href="#laptops_grid">All Electronics</a>
+                    <a href="#laptops_grid">Smart TV</a>
+                    <a href="#laptops_grid" class="active">Laptops</a>
+                    <a href="#laptops_grid">Cell Phones</a>
+                    <a href="#laptops_grid">Camera &amp; Photo</a>
+                    <a href="#laptops_grid">Portable Audio</a>
+                    <a href="#laptops_grid">Computers</a>
+                    <a href="#laptops_grid">iPad &amp; Tablets</a>
+                    <a href="#laptops_grid">Pc Gaming</a>
+                    <a href="#laptops_grid">Smart Home</a>
+                    <a href="#laptops_grid">Headphones</a>
+                </div>
+            </div>
+        </div>
+
+        <div class="breadcrumb_frame">
+            <div class="container">
+                <nav class="breadcrumb_nav" aria-label="Breadcrumb">
+                    <a href="../index.html">Home</a>
+                    <span>/</span>
+                    <a href="./all.html">Electronics</a>
+                    <span>/</span>
+                    <a href="#laptops_grid">Computers</a>
+                    <span>/</span>
+                    <span class="current">Desktop Computers</span>
+                </nav>
+            </div>
+        </div>
+
+        <div class="page_banner_frame">
+            <div class="container">
+                <div class="page_banner_box">
+                    <div class="page_banner_content">
+                        <h1>Save up to $130 on select laptops.</h1>
+                        <p>All kind of products in one place. Starts from $1. Get cashbacks &amp; offers</p>
+                        <a href="./chosenProduct.html" class="page_banner_btn">Shop Deals</a>
+                    </div>
+
+                    <div class="arrow_bullet_nav">
+                        <img src="../public/images/icons/arrow-prev_next.svg" alt="Previous">
+                        <div class="arrow_bullet_dots">
+                            <div class="arrow_bullet_dot"><div></div></div>
+                            <div class="arrow_bullet_dot active"><div></div></div>
+                            <div class="arrow_bullet_dot"><div></div></div>
+                            <div class="arrow_bullet_dot"><div></div></div>
+                            <div class="arrow_bullet_dot"><div></div></div>
+                        </div>
+                        <img src="../public/images/icons/arrow-prev_next.svg" alt="Next" style="transform: scaleX(-1);">
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="shop_category_frame">
+            <div class="container">
+                <div class="section_head">
+                    <h2>Shop by Category</h2>
+                    <a href="#laptops_grid" class="section_head_link">View All Categories</a>
+                </div>
+
+                <div class="category_grid">
+                    <a href="#laptops_grid" class="category_card">
+                        <div class="category_circle">
+                            <img src="../public/images/category/tv.png" alt="TVs">
+                        </div>
+                        <span>TVs, Home Theatre, and Accessories</span>
+                    </a>
+                    <a href="#laptops_grid" class="category_card">
+                        <div class="category_circle">
+                            <img src="../public/images/category/computer.png" alt="Computers">
+                        </div>
+                        <span>Computers, Tablets, and Accessories</span>
+                    </a>
+                    <a href="#laptops_grid" class="category_card">
+                        <div class="category_circle">
+                            <img src="../public/images/category/smart.png" alt="Smart Home">
+                        </div>
+                        <span>Smart Home</span>
+                    </a>
+                    <a href="#laptops_grid" class="category_card">
+                        <div class="category_circle">
+                            <img src="../public/images/category/headphone.png" alt="Headphones">
+                        </div>
+                        <span>Headphones and Portable Speakers</span>
+                    </a>
+                    <a href="#laptops_grid" class="category_card">
+                        <div class="category_circle">
+                            <img src="../public/images/category/phone.png" alt="Cell Phones">
+                        </div>
+                        <span>Cell Phones and Accessories</span>
+                    </a>
+                    <a href="#laptops_grid" class="category_card">
+                        <div class="category_circle">
+                            <img src="../public/images/category/game.png" alt="Video Games">
+                        </div>
+                        <span>Video Games, Consoles, and Accessories</span>
+                    </a>
+                </div>
+            </div>
+        </div>
+
+        <div class="brands_frame">
+            <div class="container">
+                <div class="section_head">
+                    <h2>Shop by brand</h2>
+                </div>
+
+                <div class="brands_list" id="brandFilterButtons">
+                    <button class="brand_pill active" data-brand="all" aria-pressed="true" type="button">All Brands</button>
+                    <button class="brand_pill" data-brand="apple" aria-pressed="false" type="button">Apple</button>
+                    <button class="brand_pill" data-brand="dell" aria-pressed="false" type="button">Dell</button>
+                    <button class="brand_pill" data-brand="hp" aria-pressed="false" type="button">HP</button>
+                    <button class="brand_pill" data-brand="lenovo" aria-pressed="false" type="button">Lenovo</button>
+                    <button class="brand_pill" data-brand="samsung" aria-pressed="false" type="button">Samsung</button>
+                    <button class="brand_pill" data-brand="asus" aria-pressed="false" type="button">Asus</button>
+                    <button class="brand_pill" data-brand="acer" aria-pressed="false" type="button">Acer</button>
+                    <button class="brand_pill" data-brand="sony" aria-pressed="false" type="button">Sony</button>
+                    <button class="brand_pill" data-brand="microsoft" aria-pressed="false" type="button">Microsoft</button>
+                    <button class="brand_pill" data-brand="lg" aria-pressed="false" type="button">LG</button>
+                </div>
+            </div>
+        </div>
+
+        <div class="top_selling_frame">
+            <div class="container">
+                <div class="section_head">
+                    <h2>Top Selling Products</h2>
+                    <div class="arrow_bullet_nav">
+                        <img src="../public/images/icons/arrow-prev_next.svg" alt="Previous">
+                        <div class="arrow_bullet_dots">
+                            <div class="arrow_bullet_dot"><div></div></div>
+                            <div class="arrow_bullet_dot active"><div></div></div>
+                            <div class="arrow_bullet_dot"><div></div></div>
+                            <div class="arrow_bullet_dot"><div></div></div>
+                            <div class="arrow_bullet_dot"><div></div></div>
+                        </div>
+                        <img src="../public/images/icons/arrow-prev_next.svg" alt="Next" style="transform: scaleX(-1);">
+                    </div>
+                </div>
+
+                <div class="small_cards_grid">
+                    <div class="small_product_card">
+                        <div class="small_card_img_wrap">
+                            <img class="prod_img" src="../public/images/products/acer_silver.png" alt="Acer Aspire 5">
+                            <div class="card_hover_overlay">
+                                <div class="card_hover_icons">
+                                    <button class="hover_circle_btn active" type="button"><img src="../public/images/icons/like.svg" alt="Wishlist"></button>
+                                    <a href="./chosenProduct.html" class="hover_circle_btn"><img src="../public/images/icons/full-screen.svg" alt="View"></a>
+                                    <button class="hover_circle_btn" type="button"><img src="../public/images/icons/statistics.svg" alt="Compare"></button>
+                                </div>
+                                <button class="hover_add_cart_btn js-add-cart" type="button">Add to Cart</button>
+                            </div>
+                        </div>
+                        <div class="small_card_info">
+                            <span class="card_brand">SAMSUNG</span>
+                            <a href="./chosenProduct.html" class="card_title">Acer Aspire 5 15.6" Laptop - Silver (Intel Core i7-1165G7/512GB SSD/12GB RAM/Windows 11)</a>
+                            <div class="card_review">
+                                <img src="../public/images/icons/review.svg" alt="star"><img src="../public/images/icons/review.svg" alt="star"><img src="../public/images/icons/review.svg" alt="star"><img src="../public/images/icons/review.svg" alt="star"><img src="../public/images/icons/review.svg" alt="star">
+                                <span>3,014 reviews</span>
+                            </div>
+                            <div class="card_price"><strong>$32.50</strong><span>$45</span></div>
+                        </div>
+                    </div>
+
+                    <div class="small_product_card">
+                        <div class="small_card_img_wrap">
+                            <img class="prod_img" src="../public/images/products/nitro_laptop.png" alt="Acer Nitro 5">
+                            <div class="card_hover_overlay">
+                                <div class="card_hover_icons">
+                                    <button class="hover_circle_btn" type="button"><img src="../public/images/icons/like.svg" alt="Wishlist"></button>
+                                    <a href="./chosenProduct.html" class="hover_circle_btn"><img src="../public/images/icons/full-screen.svg" alt="View"></a>
+                                    <button class="hover_circle_btn" type="button"><img src="../public/images/icons/statistics.svg" alt="Compare"></button>
+                                </div>
+                                <button class="hover_add_cart_btn js-add-cart" type="button">Add to Cart</button>
+                            </div>
+                        </div>
+                        <div class="small_card_info">
+                            <span class="card_brand">SONY</span>
+                            <a href="./chosenProduct.html" class="card_title">Acer Nitro 5 15.6" Gaming Laptop - Black (Intel Core i5-10300H/512GB SSD/12GB RAM/GTX 1650/Windows 11)</a>
+                            <div class="card_review">
+                                <img src="../public/images/icons/review.svg" alt="star"><img src="../public/images/icons/review.svg" alt="star"><img src="../public/images/icons/review.svg" alt="star"><img src="../public/images/icons/review.svg" alt="star"><img src="../public/images/icons/review.svg" alt="star">
+                                <span>3,014 reviews</span>
+                            </div>
+                            <div class="card_price"><strong>$32.50</strong><span>$45</span></div>
+                        </div>
+                    </div>
+
+                    <div class="small_product_card">
+                        <div class="small_card_img_wrap">
+                            <img class="prod_img" src="../public/images/products/sony_laptop.png" alt="Surface Laptop Go">
+                            <div class="card_hover_overlay">
+                                <div class="card_hover_icons">
+                                    <button class="hover_circle_btn" type="button"><img src="../public/images/icons/like.svg" alt="Wishlist"></button>
+                                    <a href="./chosenProduct.html" class="hover_circle_btn"><img src="../public/images/icons/full-screen.svg" alt="View"></a>
+                                    <button class="hover_circle_btn" type="button"><img src="../public/images/icons/statistics.svg" alt="Compare"></button>
+                                </div>
+                                <button class="hover_add_cart_btn js-add-cart" type="button">Add to Cart</button>
+                            </div>
+                        </div>
+                        <div class="small_card_info">
+                            <span class="card_brand">SONY</span>
+                            <a href="./chosenProduct.html" class="card_title">Microsoft Surface Laptop Go 12.4" Multi-Touch - Intel Core i5, 8GB RAM, 128GB SSD, Windows 10 Home in S Mode</a>
+                            <div class="card_review">
+                                <img src="../public/images/icons/review.svg" alt="star"><img src="../public/images/icons/review.svg" alt="star"><img src="../public/images/icons/review.svg" alt="star"><img src="../public/images/icons/review.svg" alt="star"><img src="../public/images/icons/review.svg" alt="star">
+                                <span>3,014 reviews</span>
+                            </div>
+                            <div class="card_price"><strong>$399.00</strong><span>$45</span></div>
+                        </div>
+                    </div>
+
+                    <div class="small_product_card">
+                        <div class="small_card_img_wrap">
+                            <img class="prod_img" src="../public/images/products/acer_laptop.png" alt="Acer Aspire 5">
+                            <div class="card_hover_overlay">
+                                <div class="card_hover_icons">
+                                    <button class="hover_circle_btn" type="button"><img src="../public/images/icons/like.svg" alt="Wishlist"></button>
+                                    <a href="./chosenProduct.html" class="hover_circle_btn"><img src="../public/images/icons/full-screen.svg" alt="View"></a>
+                                    <button class="hover_circle_btn" type="button"><img src="../public/images/icons/statistics.svg" alt="Compare"></button>
+                                </div>
+                                <button class="hover_add_cart_btn js-add-cart" type="button">Add to Cart</button>
+                            </div>
+                        </div>
+                        <div class="small_card_info">
+                            <span class="card_brand">EASTSPORT</span>
+                            <a href="./chosenProduct.html" class="card_title">Acer Aspire 5 15.6" Laptop - Silver (Intel Core i5-1135G7/512GB SSD/8GB RAM/Windows 11)</a>
+                            <div class="card_review">
+                                <img src="../public/images/icons/review.svg" alt="star"><img src="../public/images/icons/review.svg" alt="star"><img src="../public/images/icons/review.svg" alt="star"><img src="../public/images/icons/review.svg" alt="star"><img src="../public/images/icons/review.svg" alt="star">
+                                <span>3,014 reviews</span>
+                            </div>
+                            <div class="card_price"><strong>$32.50</strong><span>$45</span></div>
+                        </div>
+                    </div>
+
+                    <div class="small_product_card">
+                        <div class="small_card_img_wrap">
+                            <img class="prod_img" src="../public/images/products/asus_laptop.png" alt="ASUS VivoBook">
+                            <div class="card_hover_overlay">
+                                <div class="card_hover_icons">
+                                    <button class="hover_circle_btn" type="button"><img src="../public/images/icons/like.svg" alt="Wishlist"></button>
+                                    <a href="./chosenProduct.html" class="hover_circle_btn"><img src="../public/images/icons/full-screen.svg" alt="View"></a>
+                                    <button class="hover_circle_btn" type="button"><img src="../public/images/icons/statistics.svg" alt="Compare"></button>
+                                </div>
+                                <button class="hover_add_cart_btn js-add-cart" type="button">Add to Cart</button>
+                            </div>
+                        </div>
+                        <div class="small_card_info">
+                            <span class="card_brand">ROLEX</span>
+                            <a href="./chosenProduct.html" class="card_title">ASUS VivoBook 15 X515 15.6" Laptop - Slate Grey (Intel Core i3-1005G1/256GB SSD/8GB RAM/Win 11 S)</a>
+                            <div class="card_review">
+                                <img src="../public/images/icons/review.svg" alt="star"><img src="../public/images/icons/review.svg" alt="star"><img src="../public/images/icons/review.svg" alt="star"><img src="../public/images/icons/review.svg" alt="star"><img src="../public/images/icons/review.svg" alt="star">
+                                <span>3,014 reviews</span>
+                            </div>
+                            <div class="card_price"><strong>$18.124</strong><span>$45</span></div>
+                        </div>
+                    </div>
+
+                    <div class="small_product_card">
+                        <div class="small_card_img_wrap">
+                            <img class="prod_img" src="../public/images/products/rolex_laptop.png" alt="ASUS ROG Strix">
+                            <div class="card_hover_overlay">
+                                <div class="card_hover_icons">
+                                    <button class="hover_circle_btn" type="button"><img src="../public/images/icons/like.svg" alt="Wishlist"></button>
+                                    <a href="./chosenProduct.html" class="hover_circle_btn"><img src="../public/images/icons/full-screen.svg" alt="View"></a>
+                                    <button class="hover_circle_btn" type="button"><img src="../public/images/icons/statistics.svg" alt="Compare"></button>
+                                </div>
+                                <button class="hover_add_cart_btn js-add-cart" type="button">Add to Cart</button>
+                            </div>
+                        </div>
+                        <div class="small_card_info">
+                            <span class="card_brand">ROLEX</span>
+                            <a href="./chosenProduct.html" class="card_title">ASUS ROG Strix G15 15.6" Gaming Laptop (AMD Ryzen 7 4800H/512GB SSD/16GB RAM/GeForce RTX 3050/Win 11)</a>
+                            <div class="card_review">
+                                <img src="../public/images/icons/review.svg" alt="star"><img src="../public/images/icons/review.svg" alt="star"><img src="../public/images/icons/review.svg" alt="star"><img src="../public/images/icons/review.svg" alt="star"><img src="../public/images/icons/review.svg" alt="star">
+                                <span>3,014 reviews</span>
+                            </div>
+                            <div class="card_price"><strong>$18.124</strong><span>$45</span></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="all_products_frame" id="laptops_grid">
+            <div class="container">
+                <div class="all_products_head">
+                    <h2>Laptops and Accessories</h2>
+                    <p>Shop laptops, desktops, monitors, tablets, PC gaming, hard drives and storage, accessories and more</p>
+                </div>
+
+                <div class="filter_bar">
+                    <div class="filter_select_wrap">
+                        <select id="priceFilter">
+                            <option value="all" selected>Price</option>
+                            <option value="under100">Under $100</option>
+                            <option value="100to500">$100 - $500</option>
+                            <option value="over500">$500+</option>
+                        </select>
+                        <img src="../public/images/icons/arrow_down.svg" alt="arrow">
+                    </div>
+
+                    <div class="filter_select_wrap">
+                        <select id="brandFilter">
+                            <option value="all" selected>Brand</option>
+                            <option value="apple">Apple</option>
+                            <option value="asus">Asus</option>
+                            <option value="lenovo">Lenovo</option>
+                            <option value="hp">HP</option>
+                            <option value="dell">Dell</option>
+                            <option value="samsung">Samsung</option>
+                            <option value="acer">Acer</option>
+                            <option value="sony">Sony</option>
+                            <option value="microsoft">Microsoft</option>
+                            <option value="lg">LG</option>
+                        </select>
+                        <img src="../public/images/icons/arrow_down.svg" alt="arrow">
+                    </div>
+
+                    <div class="filter_select_wrap">
+                        <select id="colorFilter">
+                            <option value="all" selected>Color</option>
+                            <option value="silver">Silver</option>
+                            <option value="grey">Space Grey</option>
+                            <option value="black">Black</option>
+                        </select>
+                        <img src="../public/images/icons/arrow_down.svg" alt="arrow">
+                    </div>
+                </div>
+
+                <div class="main_products_grid" id="mainProductsGrid">
+                    <div class="grid_product_card" data-brand="lenovo" data-color="silver" data-price="899.99">
+                        <div class="grid_card_img_wrap">
+                            <img class="prod_img" src="../public/images/products/acer_silver.png" alt="Lenovo IdeaPad 3">
+                            <div class="card_hover_overlay">
+                                <div class="card_hover_icons">
+                                    <button class="hover_circle_btn active" type="button"><img src="../public/images/icons/like.svg" alt="Wishlist"></button>
+                                    <a href="./chosenProduct.html" class="hover_circle_btn"><img src="../public/images/icons/full-screen.svg" alt="View"></a>
+                                    <button class="hover_circle_btn" type="button"><img src="../public/images/icons/statistics.svg" alt="Compare"></button>
+                                </div>
+                                <button class="hover_add_cart_btn js-add-cart" type="button">Add to Cart</button>
+                            </div>
+                        </div>
+                        <div class="grid_card_info">
+                            <span class="card_brand">LENOVO</span>
+                            <a href="./chosenProduct.html" class="card_title">Lenovo IdeaPad 3 15.6" Laptop - Sand (Intel Core i7-1165G7/512GB SSD/12GB RAM/Windows 11)</a>
+                            <div class="card_review"><img src="../public/images/icons/review.svg" alt="star"><img src="../public/images/icons/review.svg" alt="star"><img src="../public/images/icons/review.svg" alt="star"><img src="../public/images/icons/review.svg" alt="star"><img src="../public/images/icons/review.svg" alt="star"><span>3,014 reviews</span></div>
+                            <div class="card_price"><strong>$899.99</strong><span>$45</span></div>
+                        </div>
+                    </div>
+
+                    <div class="grid_product_card" data-brand="asus" data-color="grey" data-price="399">
+                        <div class="grid_card_img_wrap">
+                            <img class="prod_img" src="../public/images/products/asus_laptop.png" alt="ASUS TUF Dash 15">
+                            <div class="card_hover_overlay">
+                                <div class="card_hover_icons">
+                                    <button class="hover_circle_btn" type="button"><img src="../public/images/icons/like.svg" alt="Wishlist"></button>
+                                    <a href="./chosenProduct.html" class="hover_circle_btn"><img src="../public/images/icons/full-screen.svg" alt="View"></a>
+                                    <button class="hover_circle_btn" type="button"><img src="../public/images/icons/statistics.svg" alt="Compare"></button>
+                                </div>
+                                <button class="hover_add_cart_btn js-add-cart" type="button">Add to Cart</button>
+                            </div>
+                        </div>
+                        <div class="grid_card_info">
+                            <span class="card_brand">ASUS</span>
+                            <a href="./chosenProduct.html" class="card_title">ASUS TUF Dash 15 15.6" Gaming Laptop - Grey (Intel Core i7-11370H/512GB SSD/16GB RAM/RTX 3060/Win11)</a>
+                            <div class="card_review"><img src="../public/images/icons/review.svg" alt="star"><img src="../public/images/icons/review.svg" alt="star"><img src="../public/images/icons/review.svg" alt="star"><img src="../public/images/icons/review.svg" alt="star"><img src="../public/images/icons/review.svg" alt="star"><span>3,014 reviews</span></div>
+                            <div class="card_price"><strong>$399.00</strong><span>$45</span></div>
+                        </div>
+                    </div>
+
+                    <div class="grid_product_card" data-brand="apple" data-color="grey" data-price="32.5">
+                        <div class="grid_card_img_wrap">
+                            <img class="prod_img" src="../public/images/products/macbook_16.png" alt="Apple MacBook Air">
+                            <div class="card_hover_overlay">
+                                <div class="card_hover_icons">
+                                    <button class="hover_circle_btn" type="button"><img src="../public/images/icons/like.svg" alt="Wishlist"></button>
+                                    <a href="./chosenProduct.html" class="hover_circle_btn"><img src="../public/images/icons/full-screen.svg" alt="View"></a>
+                                    <button class="hover_circle_btn" type="button"><img src="../public/images/icons/statistics.svg" alt="Compare"></button>
+                                </div>
+                                <button class="hover_add_cart_btn js-add-cart" type="button">Add to Cart</button>
+                            </div>
+                        </div>
+                        <div class="grid_card_info">
+                            <span class="card_brand">EASTSPORT</span>
+                            <a href="./chosenProduct.html" class="card_title">Apple MacBook Air 13.3" w/ Touch ID (Fall 2020) - Space Grey (Apple M1 Chip / 256GB SSD / 8GB RAM) - En</a>
+                            <div class="card_review"><img src="../public/images/icons/review.svg" alt="star"><img src="../public/images/icons/review.svg" alt="star"><img src="../public/images/icons/review.svg" alt="star"><img src="../public/images/icons/review.svg" alt="star"><img src="../public/images/icons/review.svg" alt="star"><span>3,014 reviews</span></div>
+                            <div class="card_price"><strong>$32.50</strong><span>$45</span></div>
+                        </div>
+                    </div>
+
+                    <div class="grid_product_card" data-brand="hp" data-color="silver" data-price="18.12">
+                        <div class="grid_card_img_wrap">
+                            <img class="prod_img" src="../public/images/products/acer_laptop.png" alt="HP 14 Laptop">
+                            <div class="card_hover_overlay">
+                                <div class="card_hover_icons">
+                                    <button class="hover_circle_btn" type="button"><img src="../public/images/icons/like.svg" alt="Wishlist"></button>
+                                    <a href="./chosenProduct.html" class="hover_circle_btn"><img src="../public/images/icons/full-screen.svg" alt="View"></a>
+                                    <button class="hover_circle_btn" type="button"><img src="../public/images/icons/statistics.svg" alt="Compare"></button>
+                                </div>
+                                <button class="hover_add_cart_btn js-add-cart" type="button">Add to Cart</button>
+                            </div>
+                        </div>
+                        <div class="grid_card_info">
+                            <span class="card_brand">ROLEX</span>
+                            <a href="./chosenProduct.html" class="card_title">HP 14" Laptop - Silver (Intel Core i3-1115G4/512GB SSD/8GB RAM/Windows 10)</a>
+                            <div class="card_review"><img src="../public/images/icons/review.svg" alt="star"><img src="../public/images/icons/review.svg" alt="star"><img src="../public/images/icons/review.svg" alt="star"><img src="../public/images/icons/review.svg" alt="star"><img src="../public/images/icons/review.svg" alt="star"><span>3,014 reviews</span></div>
+                            <div class="card_price"><strong>$18.124</strong><span>$45</span></div>
+                        </div>
+                    </div>
+
+                    <div class="grid_product_card" data-brand="asus" data-color="grey" data-price="32.5">
+                        <div class="grid_card_img_wrap">
+                            <img class="prod_img" src="../public/images/products/rolex_laptop.png" alt="ASUS VivoBook 15">
+                            <div class="card_hover_overlay">
+                                <div class="card_hover_icons">
+                                    <button class="hover_circle_btn" type="button"><img src="../public/images/icons/like.svg" alt="Wishlist"></button>
+                                    <a href="./chosenProduct.html" class="hover_circle_btn"><img src="../public/images/icons/full-screen.svg" alt="View"></a>
+                                    <button class="hover_circle_btn" type="button"><img src="../public/images/icons/statistics.svg" alt="Compare"></button>
+                                </div>
+                                <button class="hover_add_cart_btn js-add-cart" type="button">Add to Cart</button>
+                            </div>
+                        </div>
+                        <div class="grid_card_info">
+                            <span class="card_brand">SONY</span>
+                            <a href="./chosenProduct.html" class="card_title">ASUS VivoBook 15 X515 15.6" Laptop - Slate Grey (Intel Core i3-1005G1/256GB SSD/8GB RAM/Win 11 S)</a>
+                            <div class="card_review"><img src="../public/images/icons/review.svg" alt="star"><img src="../public/images/icons/review.svg" alt="star"><img src="../public/images/icons/review.svg" alt="star"><img src="../public/images/icons/review.svg" alt="star"><img src="../public/images/icons/review.svg" alt="star"><span>3,014 reviews</span></div>
+                            <div class="card_price"><strong>$32.50</strong><span>$45</span></div>
+                        </div>
+                    </div>
+
+                    <div class="grid_product_card" data-brand="microsoft" data-color="silver" data-price="399">
+                        <div class="grid_card_img_wrap">
+                            <img class="prod_img" src="../public/images/products/sony_laptop.png" alt="Microsoft Surface Laptop Go">
+                            <div class="card_hover_overlay">
+                                <div class="card_hover_icons">
+                                    <button class="hover_circle_btn" type="button"><img src="../public/images/icons/like.svg" alt="Wishlist"></button>
+                                    <a href="./chosenProduct.html" class="hover_circle_btn"><img src="../public/images/icons/full-screen.svg" alt="View"></a>
+                                    <button class="hover_circle_btn" type="button"><img src="../public/images/icons/statistics.svg" alt="Compare"></button>
+                                </div>
+                                <button class="hover_add_cart_btn js-add-cart" type="button">Add to Cart</button>
+                            </div>
+                        </div>
+                        <div class="grid_card_info">
+                            <span class="card_brand">SONY</span>
+                            <a href="./chosenProduct.html" class="card_title">Microsoft Surface Laptop Go 12.4in Touchscreen Intel i5 Certified Refurbished</a>
+                            <div class="card_review"><img src="../public/images/icons/review.svg" alt="star"><img src="../public/images/icons/review.svg" alt="star"><img src="../public/images/icons/review.svg" alt="star"><img src="../public/images/icons/review.svg" alt="star"><img src="../public/images/icons/review.svg" alt="star"><span>3,014 reviews</span></div>
+                            <div class="card_price"><strong>$399.00</strong><span>$45</span></div>
+                        </div>
+                    </div>
+
+                    <div class="grid_product_card" data-brand="dell" data-color="silver" data-price="32.5">
+                        <div class="grid_card_img_wrap">
+                            <img class="prod_img" src="../public/images/products/sony_notebook.png" alt="Dell XPS 13.4">
+                            <div class="card_hover_overlay">
+                                <div class="card_hover_icons">
+                                    <button class="hover_circle_btn" type="button"><img src="../public/images/icons/like.svg" alt="Wishlist"></button>
+                                    <a href="./chosenProduct.html" class="hover_circle_btn"><img src="../public/images/icons/full-screen.svg" alt="View"></a>
+                                    <button class="hover_circle_btn" type="button"><img src="../public/images/icons/statistics.svg" alt="Compare"></button>
+                                </div>
+                                <button class="hover_add_cart_btn js-add-cart" type="button">Add to Cart</button>
+                            </div>
+                        </div>
+                        <div class="grid_card_info">
+                            <span class="card_brand">EASTSPORT</span>
+                            <a href="./chosenProduct.html" class="card_title">Dell XPS 13.4" Touchscreen Laptop - Silver (Intel Evo Core i7-1185G7/512GB SSD/16GB RAM/Windows 10)</a>
+                            <div class="card_review"><img src="../public/images/icons/review.svg" alt="star"><img src="../public/images/icons/review.svg" alt="star"><img src="../public/images/icons/review.svg" alt="star"><img src="../public/images/icons/review.svg" alt="star"><img src="../public/images/icons/review.svg" alt="star"><span>3,014 reviews</span></div>
+                            <div class="card_price"><strong>$32.50</strong><span>$45</span></div>
+                        </div>
+                    </div>
+
+                    <div class="grid_product_card" data-brand="apple" data-color="grey" data-price="18.12">
+                        <div class="grid_card_img_wrap">
+                            <img class="prod_img" src="../public/images/products/macbook_16.png" alt="MacBook Pro 16">
+                            <div class="card_hover_overlay">
+                                <div class="card_hover_icons">
+                                    <button class="hover_circle_btn" type="button"><img src="../public/images/icons/like.svg" alt="Wishlist"></button>
+                                    <a href="./chosenProduct.html" class="hover_circle_btn"><img src="../public/images/icons/full-screen.svg" alt="View"></a>
+                                    <button class="hover_circle_btn" type="button"><img src="../public/images/icons/statistics.svg" alt="Compare"></button>
+                                </div>
+                                <button class="hover_add_cart_btn js-add-cart" type="button">Add to Cart</button>
+                            </div>
+                        </div>
+                        <div class="grid_card_info">
+                            <span class="card_brand">ROLEX</span>
+                            <a href="./chosenProduct.html" class="card_title">Apple MacBook Pro 16" (2021) - Space Grey (Apple M1 Pro Chip / 512GB SSD / 16GB RAM) - English - Open Box</a>
+                            <div class="card_review"><img src="../public/images/icons/review.svg" alt="star"><img src="../public/images/icons/review.svg" alt="star"><img src="../public/images/icons/review.svg" alt="star"><img src="../public/images/icons/review.svg" alt="star"><img src="../public/images/icons/review.svg" alt="star"><span>3,014 reviews</span></div>
+                            <div class="card_price"><strong>$18.124</strong><span>$45</span></div>
+                        </div>
+                    </div>
+
+                    <div class="grid_product_card" data-brand="apple" data-color="grey" data-price="32.5">
+                        <div class="grid_card_img_wrap">
+                            <img class="prod_img" src="../public/images/products/macbook_16.png" alt="MacBook Pro 16">
+                            <div class="card_hover_overlay">
+                                <div class="card_hover_icons">
+                                    <button class="hover_circle_btn" type="button"><img src="../public/images/icons/like.svg" alt="Wishlist"></button>
+                                    <a href="./chosenProduct.html" class="hover_circle_btn"><img src="../public/images/icons/full-screen.svg" alt="View"></a>
+                                    <button class="hover_circle_btn" type="button"><img src="../public/images/icons/statistics.svg" alt="Compare"></button>
+                                </div>
+                                <button class="hover_add_cart_btn js-add-cart" type="button">Add to Cart</button>
+                            </div>
+                        </div>
+                        <div class="grid_card_info">
+                            <span class="card_brand">SONY</span>
+                            <a href="./chosenProduct.html" class="card_title">Apple MacBook Pro 16" (2021) - Space Grey (Apple M1 Pro Chip / 512GB SSD / 16GB RAM) - English</a>
+                            <div class="card_review"><img src="../public/images/icons/review.svg" alt="star"><img src="../public/images/icons/review.svg" alt="star"><img src="../public/images/icons/review.svg" alt="star"><img src="../public/images/icons/review.svg" alt="star"><img src="../public/images/icons/review.svg" alt="star"><span>3,014 reviews</span></div>
+                            <div class="card_price"><strong>$32.50</strong><span>$45</span></div>
+                        </div>
+                    </div>
+
+                    <div class="grid_product_card" data-brand="apple" data-color="grey" data-price="399">
+                        <div class="grid_card_img_wrap">
+                            <img class="prod_img" src="../public/images/products/nitro_laptop.png" alt="MacBook Air">
+                            <div class="card_hover_overlay">
+                                <div class="card_hover_icons">
+                                    <button class="hover_circle_btn" type="button"><img src="../public/images/icons/like.svg" alt="Wishlist"></button>
+                                    <a href="./chosenProduct.html" class="hover_circle_btn"><img src="../public/images/icons/full-screen.svg" alt="View"></a>
+                                    <button class="hover_circle_btn" type="button"><img src="../public/images/icons/statistics.svg" alt="Compare"></button>
+                                </div>
+                                <button class="hover_add_cart_btn js-add-cart" type="button">Add to Cart</button>
+                            </div>
+                        </div>
+                        <div class="grid_card_info">
+                            <span class="card_brand">SONY</span>
+                            <a href="./chosenProduct.html" class="card_title">Apple MacBook Air 13.3" w/ Touch ID (2020) - Space Grey (Intel Core i3 1.1GHz/256GB SSD/8GB RAM) - Certified Refurbished</a>
+                            <div class="card_review"><img src="../public/images/icons/review.svg" alt="star"><img src="../public/images/icons/review.svg" alt="star"><img src="../public/images/icons/review.svg" alt="star"><img src="../public/images/icons/review.svg" alt="star"><img src="../public/images/icons/review.svg" alt="star"><span>3,014 reviews</span></div>
+                            <div class="card_price"><strong>$399.00</strong><span>$45</span></div>
+                        </div>
+                    </div>
+
+                    <div class="grid_product_card" data-brand="hp" data-color="silver" data-price="32.5">
+                        <div class="grid_card_img_wrap">
+                            <img class="prod_img" src="../public/images/products/acer_silver.png" alt="HP 17.3 Laptop">
+                            <div class="card_hover_overlay">
+                                <div class="card_hover_icons">
+                                    <button class="hover_circle_btn" type="button"><img src="../public/images/icons/like.svg" alt="Wishlist"></button>
+                                    <a href="./chosenProduct.html" class="hover_circle_btn"><img src="../public/images/icons/full-screen.svg" alt="View"></a>
+                                    <button class="hover_circle_btn" type="button"><img src="../public/images/icons/statistics.svg" alt="Compare"></button>
+                                </div>
+                                <button class="hover_add_cart_btn js-add-cart" type="button">Add to Cart</button>
+                            </div>
+                        </div>
+                        <div class="grid_card_info">
+                            <span class="card_brand">EASTSPORT</span>
+                            <a href="./chosenProduct.html" class="card_title">HP 17.3" Laptop - Natural Silver (Intel Core i5-1135G7/1TB HDD/256GB SSD/16GB RAM/Windows 10)</a>
+                            <div class="card_review"><img src="../public/images/icons/review.svg" alt="star"><img src="../public/images/icons/review.svg" alt="star"><img src="../public/images/icons/review.svg" alt="star"><img src="../public/images/icons/review.svg" alt="star"><img src="../public/images/icons/review.svg" alt="star"><span>3,014 reviews</span></div>
+                            <div class="card_price"><strong>$32.50</strong><span>$45</span></div>
+                        </div>
+                    </div>
+
+                    <div class="grid_product_card" data-brand="dell" data-color="silver" data-price="18.12">
+                        <div class="grid_card_img_wrap">
+                            <img class="prod_img" src="../public/images/products/sony_laptop.png" alt="Dell XPS 13">
+                            <div class="card_hover_overlay">
+                                <div class="card_hover_icons">
+                                    <button class="hover_circle_btn" type="button"><img src="../public/images/icons/like.svg" alt="Wishlist"></button>
+                                    <a href="./chosenProduct.html" class="hover_circle_btn"><img src="../public/images/icons/full-screen.svg" alt="View"></a>
+                                    <button class="hover_circle_btn" type="button"><img src="../public/images/icons/statistics.svg" alt="Compare"></button>
+                                </div>
+                                <button class="hover_add_cart_btn js-add-cart" type="button">Add to Cart</button>
+                            </div>
+                        </div>
+                        <div class="grid_card_info">
+                            <span class="card_brand">ROLEX</span>
+                            <a href="./chosenProduct.html" class="card_title">Dell XPS 13 13.4" Touchscreen Laptop - Silver (Intel Evo i7-1195G7/512GB SSD/16GB RAM/Win 11 Pro)</a>
+                            <div class="card_review"><img src="../public/images/icons/review.svg" alt="star"><img src="../public/images/icons/review.svg" alt="star"><img src="../public/images/icons/review.svg" alt="star"><img src="../public/images/icons/review.svg" alt="star"><img src="../public/images/icons/review.svg" alt="star"><span>3,014 reviews</span></div>
+                            <div class="card_price"><strong>$18.124</strong><span>$45</span></div>
+                        </div>
+                    </div>
+
+                    <div class="grid_product_card" data-brand="samsung" data-color="silver" data-price="32.5">
+                        <div class="grid_card_img_wrap">
+                            <img class="prod_img" src="../public/images/products/sony_notebook.png" alt="Samsung Galaxy Book">
+                            <div class="card_hover_overlay">
+                                <div class="card_hover_icons">
+                                    <button class="hover_circle_btn" type="button"><img src="../public/images/icons/like.svg" alt="Wishlist"></button>
+                                    <a href="./chosenProduct.html" class="hover_circle_btn"><img src="../public/images/icons/full-screen.svg" alt="View"></a>
+                                    <button class="hover_circle_btn" type="button"><img src="../public/images/icons/statistics.svg" alt="Compare"></button>
+                                </div>
+                                <button class="hover_add_cart_btn js-add-cart" type="button">Add to Cart</button>
+                            </div>
+                        </div>
+                        <div class="grid_card_info">
+                            <span class="card_brand">SONY</span>
+                            <a href="./chosenProduct.html" class="card_title">Samsung Galaxy Book 15.6" Laptop - Silver (Intel Core i5-1135G7/256GB SSD/8GB RAM/Windows 11)</a>
+                            <div class="card_review"><img src="../public/images/icons/review.svg" alt="star"><img src="../public/images/icons/review.svg" alt="star"><img src="../public/images/icons/review.svg" alt="star"><img src="../public/images/icons/review.svg" alt="star"><img src="../public/images/icons/review.svg" alt="star"><span>3,014 reviews</span></div>
+                            <div class="card_price"><strong>$32.50</strong><span>$45</span></div>
+                        </div>
+                    </div>
+
+                    <div class="grid_product_card" data-brand="asus" data-color="grey" data-price="399">
+                        <div class="grid_card_img_wrap">
+                            <img class="prod_img" src="../public/images/products/asus_laptop.png" alt="ASUS VivoBook">
+                            <div class="card_hover_overlay">
+                                <div class="card_hover_icons">
+                                    <button class="hover_circle_btn" type="button"><img src="../public/images/icons/like.svg" alt="Wishlist"></button>
+                                    <a href="./chosenProduct.html" class="hover_circle_btn"><img src="../public/images/icons/full-screen.svg" alt="View"></a>
+                                    <button class="hover_circle_btn" type="button"><img src="../public/images/icons/statistics.svg" alt="Compare"></button>
+                                </div>
+                                <button class="hover_add_cart_btn js-add-cart" type="button">Add to Cart</button>
+                            </div>
+                        </div>
+                        <div class="grid_card_info">
+                            <span class="card_brand">SONY</span>
+                            <a href="./chosenProduct.html" class="card_title">ASUS VivoBook 15 X515 15.6" Laptop - Grey (Intel Pentium Silver N5030/256GB SSD/8GB RAM/Windows 11)</a>
+                            <div class="card_review"><img src="../public/images/icons/review.svg" alt="star"><img src="../public/images/icons/review.svg" alt="star"><img src="../public/images/icons/review.svg" alt="star"><img src="../public/images/icons/review.svg" alt="star"><img src="../public/images/icons/review.svg" alt="star"><span>3,014 reviews</span></div>
+                            <div class="card_price"><strong>$399.00</strong><span>$45</span></div>
+                        </div>
+                    </div>
+
+                    <div class="grid_product_card" data-brand="hp" data-color="silver" data-price="32.5">
+                        <div class="grid_card_img_wrap">
+                            <img class="prod_img" src="../public/images/products/acer_laptop.png" alt="HP ENVY 13.3">
+                            <div class="card_hover_overlay">
+                                <div class="card_hover_icons">
+                                    <button class="hover_circle_btn" type="button"><img src="../public/images/icons/like.svg" alt="Wishlist"></button>
+                                    <a href="./chosenProduct.html" class="hover_circle_btn"><img src="../public/images/icons/full-screen.svg" alt="View"></a>
+                                    <button class="hover_circle_btn" type="button"><img src="../public/images/icons/statistics.svg" alt="Compare"></button>
+                                </div>
+                                <button class="hover_add_cart_btn js-add-cart" type="button">Add to Cart</button>
+                            </div>
+                        </div>
+                        <div class="grid_card_info">
+                            <span class="card_brand">EASTSPORT</span>
+                            <a href="./chosenProduct.html" class="card_title">HP ENVY 13.3" Laptop - Natural Silver (Intel Evo i5-1135G7/512GB SSD/8GB RAM/Windows 10)</a>
+                            <div class="card_review"><img src="../public/images/icons/review.svg" alt="star"><img src="../public/images/icons/review.svg" alt="star"><img src="../public/images/icons/review.svg" alt="star"><img src="../public/images/icons/review.svg" alt="star"><img src="../public/images/icons/review.svg" alt="star"><span>3,014 reviews</span></div>
+                            <div class="card_price"><strong>$32.50</strong><span>$45</span></div>
+                        </div>
+                    </div>
+
+                    <div class="grid_product_card" data-brand="apple" data-color="silver" data-price="18.12">
+                        <div class="grid_card_img_wrap">
+                            <img class="prod_img" src="../public/images/products/macbook_16.png" alt="MacBook Pro 13.3">
+                            <div class="card_hover_overlay">
+                                <div class="card_hover_icons">
+                                    <button class="hover_circle_btn" type="button"><img src="../public/images/icons/like.svg" alt="Wishlist"></button>
+                                    <a href="./chosenProduct.html" class="hover_circle_btn"><img src="../public/images/icons/full-screen.svg" alt="View"></a>
+                                    <button class="hover_circle_btn" type="button"><img src="../public/images/icons/statistics.svg" alt="Compare"></button>
+                                </div>
+                                <button class="hover_add_cart_btn js-add-cart" type="button">Add to Cart</button>
+                            </div>
+                        </div>
+                        <div class="grid_card_info">
+                            <span class="card_brand">ROLEX</span>
+                            <a href="./chosenProduct.html" class="card_title">Apple MacBook Pro 13.3" Retina (Intel Core i5 2.7 GHz / 8GB RAM / 128GB SSD) 2015 - Certified Refurbished</a>
+                            <div class="card_review"><img src="../public/images/icons/review.svg" alt="star"><img src="../public/images/icons/review.svg" alt="star"><img src="../public/images/icons/review.svg" alt="star"><img src="../public/images/icons/review.svg" alt="star"><img src="../public/images/icons/review.svg" alt="star"><span>3,014 reviews</span></div>
+                            <div class="card_price"><strong>$18.124</strong><span>$45</span></div>
+                        </div>
+                    </div>
+
+                    <div class="grid_product_card" data-brand="apple" data-color="grey" data-price="32.5">
+                        <div class="grid_card_img_wrap">
+                            <img class="prod_img" src="../public/images/products/rolex_laptop.png" alt="MacBook Air">
+                            <div class="card_hover_overlay">
+                                <div class="card_hover_icons">
+                                    <button class="hover_circle_btn" type="button"><img src="../public/images/icons/like.svg" alt="Wishlist"></button>
+                                    <a href="./chosenProduct.html" class="hover_circle_btn"><img src="../public/images/icons/full-screen.svg" alt="View"></a>
+                                    <button class="hover_circle_btn" type="button"><img src="../public/images/icons/statistics.svg" alt="Compare"></button>
+                                </div>
+                                <button class="hover_add_cart_btn js-add-cart" type="button">Add to Cart</button>
+                            </div>
+                        </div>
+                        <div class="grid_card_info">
+                            <span class="card_brand">SONY</span>
+                            <a href="./chosenProduct.html" class="card_title">Apple MacBook Air 13.3" w/ Touch ID (2020) - Space Grey (Intel Core i3 1.1GHz/256GB SSD/8GB RAM)</a>
+                            <div class="card_review"><img src="../public/images/icons/review.svg" alt="star"><img src="../public/images/icons/review.svg" alt="star"><img src="../public/images/icons/review.svg" alt="star"><img src="../public/images/icons/review.svg" alt="star"><img src="../public/images/icons/review.svg" alt="star"><span>3,014 reviews</span></div>
+                            <div class="card_price"><strong>$32.50</strong><span>$45</span></div>
+                        </div>
+                    </div>
+
+                    <div class="grid_product_card" data-brand="dell" data-color="black" data-price="399">
+                        <div class="grid_card_img_wrap">
+                            <img class="prod_img" src="../public/images/products/nitro_laptop.png" alt="Dell Inspiron 3000">
+                            <div class="card_hover_overlay">
+                                <div class="card_hover_icons">
+                                    <button class="hover_circle_btn" type="button"><img src="../public/images/icons/like.svg" alt="Wishlist"></button>
+                                    <a href="./chosenProduct.html" class="hover_circle_btn"><img src="../public/images/icons/full-screen.svg" alt="View"></a>
+                                    <button class="hover_circle_btn" type="button"><img src="../public/images/icons/statistics.svg" alt="Compare"></button>
+                                </div>
+                                <button class="hover_add_cart_btn js-add-cart" type="button">Add to Cart</button>
+                            </div>
+                        </div>
+                        <div class="grid_card_info">
+                            <span class="card_brand">SONY</span>
+                            <a href="./chosenProduct.html" class="card_title">Dell Inspiron 3000 15.6" Touchscreen Laptop - Black (Intel Core i5-1035G1/256GB SSD/8GB RAM/Windows 11 S)</a>
+                            <div class="card_review"><img src="../public/images/icons/review.svg" alt="star"><img src="../public/images/icons/review.svg" alt="star"><img src="../public/images/icons/review.svg" alt="star"><img src="../public/images/icons/review.svg" alt="star"><img src="../public/images/icons/review.svg" alt="star"><span>3,014 reviews</span></div>
+                            <div class="card_price"><strong>$399.00</strong><span>$45</span></div>
+                        </div>
+                    </div>
+
+                    <div class="grid_product_card" data-brand="lg" data-color="black" data-price="32.5">
+                        <div class="grid_card_img_wrap">
+                            <img class="prod_img" src="../public/images/products/acer_laptop.png" alt="LG Gram 17">
+                            <div class="card_hover_overlay">
+                                <div class="card_hover_icons">
+                                    <button class="hover_circle_btn" type="button"><img src="../public/images/icons/like.svg" alt="Wishlist"></button>
+                                    <a href="./chosenProduct.html" class="hover_circle_btn"><img src="../public/images/icons/full-screen.svg" alt="View"></a>
+                                    <button class="hover_circle_btn" type="button"><img src="../public/images/icons/statistics.svg" alt="Compare"></button>
+                                </div>
+                                <button class="hover_add_cart_btn js-add-cart" type="button">Add to Cart</button>
+                            </div>
+                        </div>
+                        <div class="grid_card_info">
+                            <span class="card_brand">EASTSPORT</span>
+                            <a href="./chosenProduct.html" class="card_title">LG Gram 17" Laptop - Obsidian Black (Intel Evo Core i7-1165G7/1TB SSD/16GB RAM) - Only at Best Buy</a>
+                            <div class="card_review"><img src="../public/images/icons/review.svg" alt="star"><img src="../public/images/icons/review.svg" alt="star"><img src="../public/images/icons/review.svg" alt="star"><img src="../public/images/icons/review.svg" alt="star"><img src="../public/images/icons/review.svg" alt="star"><span>3,014 reviews</span></div>
+                            <div class="card_price"><strong>$32.50</strong><span>$45</span></div>
+                        </div>
+                    </div>
+
+                    <div class="grid_product_card" data-brand="hp" data-color="silver" data-price="18.12">
+                        <div class="grid_card_img_wrap">
+                            <img class="prod_img" src="../public/images/products/acer_silver.png" alt="HP 15.6 Touchscreen">
+                            <div class="card_hover_overlay">
+                                <div class="card_hover_icons">
+                                    <button class="hover_circle_btn" type="button"><img src="../public/images/icons/like.svg" alt="Wishlist"></button>
+                                    <a href="./chosenProduct.html" class="hover_circle_btn"><img src="../public/images/icons/full-screen.svg" alt="View"></a>
+                                    <button class="hover_circle_btn" type="button"><img src="../public/images/icons/statistics.svg" alt="Compare"></button>
+                                </div>
+                                <button class="hover_add_cart_btn js-add-cart" type="button">Add to Cart</button>
+                            </div>
+                        </div>
+                        <div class="grid_card_info">
+                            <span class="card_brand">ROLEX</span>
+                            <a href="./chosenProduct.html" class="card_title">HP 15.6" Touchscreen Laptop - Natural Silver (AMD Ryzen 5 5625U/1TB SSD/12GB RAM/Windows 11)</a>
+                            <div class="card_review"><img src="../public/images/icons/review.svg" alt="star"><img src="../public/images/icons/review.svg" alt="star"><img src="../public/images/icons/review.svg" alt="star"><img src="../public/images/icons/review.svg" alt="star"><img src="../public/images/icons/review.svg" alt="star"><span>3,014 reviews</span></div>
+                            <div class="card_price"><strong>$18.124</strong><span>$45</span></div>
+                        </div>
+                    </div>
+                </div>
+
+                <p class="filter_empty_state" id="filterEmptyState" role="status" hidden>No products match these filters. Try changing your selections.</p>
+
+                <div class="numbered_pagination">
+                    <div class="pagination_controls">
+                        <button class="page_arrow_btn" type="button" aria-label="Previous page">
+                            <img src="../public/images/icons/arrow-prev_next.svg" alt="Previous">
+                        </button>
+
+                        <div class="page_numbers">
+                            <button class="page_num_btn" type="button">1</button>
+                            <button class="page_num_btn active" type="button">2</button>
+                            <button class="page_num_btn" type="button">3</button>
+                            <button class="page_num_btn soft_bg" type="button">4</button>
+                            <button class="page_num_btn" type="button">5</button>
+                            <span class="page_num_dots">...</span>
+                            <button class="page_num_btn" type="button">20</button>
+                        </div>
+
+                        <button class="page_arrow_btn next_btn" type="button" aria-label="Next page">
+                            <img src="../public/images/icons/arrow-prev_next.svg" alt="Next" style="transform: scaleX(-1);">
+                        </button>
+                    </div>
+                    <span class="pagination_summary" id="productResultsSummary" aria-live="polite">20 products shown</span>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="footer_frame">
+        <div class="container">
+            <div class="footer_top">
+                <div class="footer_contact_box">
+                    <span class="footer_contact_title">Contact Us</span>
+                    <div class="footer_contact_main">
+                        <img src="../public/images/icons/phone-call.svg" alt="Phone">
+                        <div>
+                            <strong>Monday-Friday: 08am-9pm</strong>
+                            <span>+(1) 123 456 7890</span>
+                        </div>
+                    </div>
+                    <div class="footer_contact_main">
+                        <img src="../public/images/icons/email.svg" alt="Email">
+                        <div>
+                            <strong>Need help with your order?</strong>
+                            <span>support@zenmart.com</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="footer_support_box">
+                    <span class="footer_contact_title">Services</span>
+                    <a href="../other/about.html">Geek Squad</a>
+                    <a href="../other/about.html">In-Home Advisor</a>
+                    <a href="../other/about.html">Trade-In Program</a>
+                    <a href="../other/about.html">Electronics Recycling</a>
+                    <a href="../other/about.html">Best Buy Health</a>
+                </div>
+                <div class="footer_support_box">
+                    <span class="footer_contact_title">Customer Support</span>
+                    <a href="../other/contact.html">Contact Us</a>
+                    <a href="../other/contact.html">Help Centre</a>
+                    <a href="../Order/card.html">Returns &amp; Exchanges</a>
+                    <a href="../other/about.html">Best Buy Financing</a>
+                    <a href="../other/about.html">Best Buy Gift Card</a>
+                </div>
+                <div class="footer_media_box">
+                    <div class="footer_media_main">
+                        <span class="footer_contact_title">Follow us</span>
+                        <div>
+                            <i class="fa-brands fa-facebook"></i>
+                            <i class="fa-brands fa-twitter"></i>
+                            <i class="fa-brands fa-instagram"></i>
+                            <i class="fa-brands fa-linkedin"></i>
+                        </div>
+                    </div>
+                    <div class="footer_media_main">
+                        <span class="footer_contact_title">Mobile Apps</span>
+                        <div class="mobile_app_box">
+                            <i class="fa-brands fa-apple"></i>
+                            <span>iOS App</span>
+                        </div>
+                        <div class="mobile_app_box">
+                            <i class="fa-brands fa-android"></i>
+                            <span>Android App</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="footer_media_box" style="justify-content: flex-end;">
+                    <div class="footer_media_main">
+                        <span class="footer_contact_title">We accept</span>
+                        <div class="card_box">
+                            <img src="../public/images/icons/visa.png" alt="Visa">
+                            <img src="../public/images/icons/master_card.png" alt="Mastercard">
+                            <img src="../public/images/icons/apple_pay.png" alt="Apple Pay">
+                            <img src="../public/images/icons/dicvover.png" alt="Discover">
+                            <img src="../public/images/icons/paypal.png" alt="PayPal">
+                            <img src="../public/images/icons/amex.png" alt="Amex">
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="footer_bottom">
+                <div class="footer_main">
+                    <div class="footer_bottom_left">
+                        <span>© 2022 Zenmart. All Rights Reserved</span>
+                        <span style="margin-left: 66px;">Privacy · Terms · Sitemap</span>
+                    </div>
+
+                    <div class="footer_bottom_right">
+                        <div class="footer_select_box">
+                            <span>Currency</span>
+                            <select name="currency">
+                                <option value="usd" selected>USD</option>
+                            </select>
+                        </div>
+                        <div class="footer_select_box" style="margin-left: 25px;">
+                            <span>Language</span>
+                            <select name="language">
+                                <option value="en" selected>English</option>
+                            </select>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        (function () {
+            const STORAGE_KEY = "zenmart-cart";
+            const basketCount = document.getElementById("navBasketCount");
+            const basketTotal = document.getElementById("navBasketTotal");
+
+            function readCart() {
+                try {
+                    const cart = JSON.parse(localStorage.getItem(STORAGE_KEY) || "[]");
+                    return Array.isArray(cart) ? cart : [];
+                } catch {
+                    return [];
+                }
+            }
+
+            function syncCartSummary() {
+                const cart = readCart();
+                const count = cart.reduce((sum, item) => sum + (Number(item.quantity) || 1), 0);
+                const total = cart.reduce((sum, item) => sum + (Number(item.price) || 0) * (Number(item.quantity) || 1), 0);
+                basketCount.textContent = String(count);
+                basketTotal.textContent = "$" + total.toLocaleString("en-US", { minimumFractionDigits: 2, maximumFractionDigits: 2 });
+            }
+
+            function addCartItem(item) {
+                const cart = readCart();
+                const existing = cart.find((entry) => entry.id === item.id);
+                if (existing) existing.quantity = (Number(existing.quantity) || 1) + 1;
+                else cart.push({ ...item, quantity: 1 });
+                try {
+                    localStorage.setItem(STORAGE_KEY, JSON.stringify(cart));
+                } catch {
+                    // Keep the page usable if storage is blocked by the browser.
+                }
+                syncCartSummary();
+            }
+
+            syncCartSummary();
+            window.addEventListener("storage", (event) => {
+                if (event.key === STORAGE_KEY) syncCartSummary();
+            });
+
+            const brandButtons = document.querySelectorAll("#brandFilterButtons .brand_pill");
+            const priceFilter = document.getElementById("priceFilter");
+            const brandFilter = document.getElementById("brandFilter");
+            const colorFilter = document.getElementById("colorFilter");
+            const cards = document.querySelectorAll("#mainProductsGrid .grid_product_card");
+            const emptyState = document.getElementById("filterEmptyState");
+            const resultsSummary = document.getElementById("productResultsSummary");
+
+            function applyFilters() {
+                const pVal = priceFilter.value;
+                const bVal = brandFilter.value;
+                const cVal = colorFilter.value;
+
+                let visibleCount = 0;
+                cards.forEach((card) => {
+                    const visiblePrice = card.querySelector(".card_price strong")?.textContent || "0";
+                    const price = Number(visiblePrice.replace(/[^0-9.]/g, "")) || 0;
+                    const brand = card.getAttribute("data-brand");
+                    const color = card.getAttribute("data-color");
+
+                    let matchPrice = true;
+                    if (pVal === "under100") matchPrice = price < 100;
+                    else if (pVal === "100to500") matchPrice = price >= 100 && price <= 500;
+                    else if (pVal === "over500") matchPrice = price > 500;
+
+                    const matchBrand = bVal === "all" || brand === bVal;
+                    const matchColor = cVal === "all" || color === cVal;
+
+                    const isVisible = matchPrice && matchBrand && matchColor;
+                    card.classList.toggle("hidden_card", !isVisible);
+                    if (isVisible) visibleCount += 1;
+                });
+                emptyState.hidden = visibleCount > 0;
+                resultsSummary.textContent = `${visibleCount} ${visibleCount === 1 ? "product" : "products"} shown`;
+                brandButtons.forEach((btn) => {
+                    const isActive = btn.dataset.brand === bVal;
+                    btn.classList.toggle("active", isActive);
+                    btn.setAttribute("aria-pressed", String(isActive));
+                });
+            }
+
+            brandButtons.forEach((btn) => {
+                btn.addEventListener("click", () => {
+                    const selected = btn.getAttribute("data-brand");
+                    brandFilter.value = selected;
+                    applyFilters();
+                });
+            });
+
+            [priceFilter, brandFilter, colorFilter].forEach((sel) => {
+                sel.addEventListener("change", applyFilters);
+            });
+
+            const pageBtns = document.querySelectorAll(".page_num_btn");
+            pageBtns.forEach((btn) => {
+                btn.addEventListener("click", () => {
+                    pageBtns.forEach((b) => b.classList.remove("active"));
+                    btn.classList.add("active");
+                });
+            });
+
+            document.querySelectorAll(".js-add-cart").forEach((btn) => {
+                btn.addEventListener("click", () => {
+                    const card = btn.closest(".grid_product_card, .small_product_card");
+                    const priceText = card?.querySelector(".card_price strong")?.textContent || "0";
+                    const title = card?.querySelector(".card_title")?.textContent.trim() || "Zenmart product";
+                    const brand = card?.querySelector(".card_brand")?.textContent.trim() || "";
+                    const image = card?.querySelector("img.prod_img")?.getAttribute("src") || "../public/images/products/macbook_16.png";
+                    const id = title.toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "");
+                    addCartItem({ id, title, brand, image, price: Number(priceText.replace(/[^0-9.]/g, "")) || 0 });
+                });
+            });
+        })();
+    </script>
+</body>
+</html>

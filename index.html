@@ -40,7 +40,7 @@
             </div>
 
             <div class="nav_top_menu">
-                <div class="top_menu_box">
+                <a href="./Mypage/index.html" class="top_menu_box">
                     <div class="box_icon_box">
                         <img src="./public/images/icons/heart.svg">
                     </div>
@@ -48,8 +48,8 @@
                        <span>Wishlist</span>
                        <strong>My Items</strong>
                     </div>
-                </div>
-                 <div class="top_menu_box">
+                </a>
+                 <a href="./other/login.html" class="top_menu_box">
                     <div class="box_icon_box">
                         <img src="./public/images/icons/profile.svg">
                     </div>
@@ -57,17 +57,17 @@
                        <span>Sign In</span>
                        <strong>Account</strong>
                     </div>
-                </div>
-                 <div class="top_menu_box">
+                </a>
+                 <a href="./Order/card.html" class="top_menu_box">
                     <div class="box_icon_box">
-                        <div class="basket_count">2</div>
+                        <div class="basket_count" id="navBasketCount">0</div>
                         <img src="./public/images/icons/shopping-cart.svg">
                     </div>
                     <div class="box_info_box">
-                       <span>$200.99</span>
+                       <span id="navBasketTotal">$0.00</span>
                        <strong>Total</strong>
                     </div>
-                </div>
+                </a>
             </div>    
             </div>
             <div class="navbarbott">
@@ -78,11 +78,11 @@
                     </div>
 
                     <div class="navbar_route_menu">
-                        <a href="" class="title">Home</a>
-                        <a href="">Shope</a>
-                        <a href="">Order</a>
-                        <a href="">About</a>
-                        <a href="">Contact</a>
+                        <a href="./index.html" class="title">Home</a>
+                        <a href="./Product/all.html">Shop</a>
+                        <a href="./Order/card.html">Order</a>
+                        <a href="./other/about.html">About</a>
+                        <a href="./other/contact.html">Contact</a>
                     </div>
 
                     <div class="sorting_menu">
@@ -106,7 +106,7 @@
                         </div>
                         <span>Immersive Entertainment</span>
                         <p>Discover our new items. Up to 25% Off !</p>
-                        <a href=""> Shop now</a>
+                        <a href="./Product/all.html"> Shop now</a>
                         <img src="./public/images/icons/header_img.svg">
                     </div>
                 </div>
@@ -115,7 +115,7 @@
                         <div class="box_left">
                             <span>Starting from $899</span>
                             <p>Health care Monitor</p>
-                            <a href="">Shop now</a>
+                            <a href="./Product/chosenProduct.html">Shop now</a>
                             <div class="hover_border"></div>
                         </div>
                         <div class="box_right">
@@ -126,7 +126,7 @@
                         <div class="box_left">
                             <span>Starting from $899</span>
                             <p>Hanpicked Headphones</p>
-                            <a href="">Shop now</a>
+                            <a href="./Product/chosenProduct.html">Shop now</a>
                             <div class="hover_border"></div>
                         </div>
                         <div class="box_right">
@@ -172,7 +172,7 @@
             <div class="container">
                 <div class="category_top">
                     <span>Shop Category</span>
-                    <a href="">View All Categories</a>
+                    <a href="./Product/all.html">View All Categories</a>
                 </div>
                 <div class="category_wrapper">
                     <div class="category_box">
@@ -219,7 +219,7 @@
             <div class="container">
                 <div class="category_top">
                     <span>Top Selling Product</span>
-                    <a href="">View All </a>
+                    <a href="./Product/all.html">View All </a>
                 </div>
                 <div class="product_wrapper">
                     <div class="next_prev_box">
@@ -227,7 +227,7 @@
                     </div>
                     <div class="product_boxes">
                         <div class="product_box">
-                            <a href="">
+                            <a href="./Product/chosenProduct.html">
                                 <div class="product_img_box" style="background: url(./public/images/products/watch.png); background-size: cover;">
                                     <div class="hover_box">
                                         <button>Add to Cart</button>
@@ -236,7 +236,7 @@
                             </a>
                             <div class="product_content_box">
                                 <span class="product_title">SAMSUNG</span>
-                                <a href="">
+                                <a href="./Product/chosenProduct.html">
                                     <p class="product_desc">Apple Watch SE (GPS) 40mm Space Grey Aluminum Case with</p>
                                 </a>
                                 <div class="review_box">
@@ -254,7 +254,7 @@
                             </div>
                         </div>
                         <div class="product_box">
-                            <a href="">
+                            <a href="./Product/chosenProduct.html">
                                 <div class="product_img_box" style="background: url(./public/images/products/phone.png); background-size: cover;">
                                     <div class="hover_box">
                                         <button>Add to Cart</button>
@@ -263,7 +263,7 @@
                             </a>
                             <div class="product_content_box">
                                 <span class="product_title">SONY</span>
-                                <a href="">
+                                <a href="./Product/chosenProduct.html">
                                     <p class="product_desc">Apple iPhone 11 64GB Smartphone - Black.</p>
                                 </a>
                                 <div class="review_box">
@@ -281,7 +281,7 @@
                             </div>
                         </div>
                         <div class="product_box">
-                            <a href="">
+                            <a href="./Product/chosenProduct.html">
                                 <div class="product_img_box" style="background: url(./public/images/products/iRobot.png); background-size: cover;">
                                     <div class="hover_box">
                                         <button>Add to Cart</button>
@@ -290,7 +290,7 @@
                             </a>
                             <div class="product_content_box">
                                 <span class="product_title">SONY</span>
-                                <a href="">
+                                <a href="./Product/chosenProduct.html">
                                     <p class="product_desc">Shure SRH440 Professional Studio Headphones</p>
                                 </a>
                                 <div class="review_box">
@@ -308,7 +308,7 @@
                             </div>
                         </div>
                         <div class="product_box">
-                            <a href="">
+                            <a href="./Product/chosenProduct.html">
                                 <div class="product_img_box" style="background: url(./public/images/products/dyson.png); background-size: cover;">
                                     <div class="hover_box">
                                         <button>Add to Cart</button>
@@ -317,7 +317,7 @@
                             </a>
                             <div class="product_content_box">
                                 <span class="product_title">EATSPORT</span>
-                                <a href="">
+                                <a href="./Product/chosenProduct.html">
                                     <p class="product_desc">Shure SRH440 Professional Studio Headphones</p>
                                 </a>
                                 <div class="review_box">
@@ -375,14 +375,14 @@
             <div class="container">
                 <div class="category_top">
                     <span>Haedphones</span>
-                    <a href="">View All </a>
+                    <a href="./Product/all.html">View All </a>
                 </div>
                 <div class="spec_product_wrapper">
                     <div class="big_product_box">
                         <div class="big_product_content">
                             <span>New in moon gray</span>
                             <p>Beats Studio Buds</p>
-                            <a href="">Shop now</a>
+                            <a href="./Product/chosenProduct.html">Shop now</a>
                             <div class="hover_border"></div>
                         </div>
                         <img src="./public/images/products/headphone_big.png" alt="">
@@ -425,10 +425,10 @@
                 <div class="category_top">
                     <span>TV & Home Theatre</span>
                     <div>
-                        <a href="">Televisions </a>
-                        <a href="">Digital Cable </a>
-                        <a href=""> Media Streamers </a>
-                        <a href="">Remote Controls </a>
+                        <a href="./Product/all.html">Televisions </a>
+                        <a href="./Product/all.html">Digital Cable </a>
+                        <a href="./Product/all.html"> Media Streamers </a>
+                        <a href="./Product/all.html">Remote Controls </a>
                     </div>
                 </div>
                 <div class="tv_wrapper">
@@ -438,13 +438,13 @@
                     <div class="tv_product_boxes">
                         <div class="tv_product_box">
                             <div class="product_image">
-                                <a href="">
+                                <a href="./Product/chosenProduct.html">
                                     <img src="./public/images/products/samsung_tv.png" alt="">
                                 </a>
                             </div>
                            <div class="product_content_box">
                                 <span class="product_title">SAMSUNG</span>
-                                <a href="">
+                                <a href="./Product/chosenProduct.html">
                                     <p class="product_desc">Apple Watch SE (GPS) 40mm Space Grey Aluminum Case with</p>
                                 </a>
                                 <div class="review_box">
@@ -463,13 +463,13 @@
                         </div>
                         <div class="tv_product_box">
                             <div class="product_image">
-                                <a href="">
+                                <a href="./Product/chosenProduct.html">
                                     <img src="./public/images/products/tcl.png" alt="">
                                 </a>
                             </div>
                            <div class="product_content_box">
                                 <span class="product_title">TCL</span>
-                                <a href="">
+                                <a href="./Product/chosenProduct.html">
                                     <p class="product_desc">TCL 3-Series 40" 1080p HD LED Android Smart TV (40S334-CA)</p>
                                 </a>
                                 <div class="review_box">
@@ -488,13 +488,13 @@
                         </div>
                         <div class="tv_product_box">
                             <div class="product_image">
-                                <a href="">
+                                <a href="./Product/chosenProduct.html">
                                     <img src="./public/images/products/LG-UHD.png" alt="">
                                 </a>
                             </div>
                            <div class="product_content_box">
                                 <span class="product_title">LG</span>
-                                <a href="">
+                                <a href="./Product/chosenProduct.html">
                                     <p class="product_desc">LG 65" 4K UHD HDR LED webOS Smart TV</p>
                                 </a>
                                 <div class="review_box">
@@ -513,13 +513,13 @@
                         </div>
                         <div class="tv_product_box">
                             <div class="product_image">
-                                <a href="">
+                                <a href="./Product/chosenProduct.html">
                                     <img src="./public/images/products/LG-OLED.png" alt="">
                                 </a>
                             </div>
                            <div class="product_content_box">
                                 <span class="product_title">LG</span>
-                                <a href="">
+                                <a href="./Product/chosenProduct.html">
                                     <p class="product_desc">LG 55" 4K UHD HDR OLED webOS Smart TV </p>
                                 </a>
                                 <div class="review_box">
@@ -538,13 +538,13 @@
                         </div>
                         <div class="tv_product_box">
                             <div class="product_image">
-                                <a href="">
+                                <a href="./Product/chosenProduct.html">
                                     <img src="./public/images/products/SONY-TV.png" alt="">
                                 </a>
                             </div>
                            <div class="product_content_box">
                                 <span class="product_title">SONY</span>
-                                <a href="">
+                                <a href="./Product/chosenProduct.html">
                                     <p class="product_desc">Sony X85J 65" 4K UHD HDR LED Smart Google TV (KD65X85J)</p>
                                 </a>
                                 <div class="review_box">
@@ -620,7 +620,7 @@
                             <span>Seconds</span>
                         </div>
                     </div>
-                    <a href="">Show More</a>
+                    <a href="./Product/all.html">Show More</a>
                 </div>      
                 <div class="event_product_wrapper">
                     <div class="next_prev_box">
@@ -629,13 +629,13 @@
                     <div class="event_product_boxes">
                         <div class="event_product_box">
                             <div class="event_product_image">
-                                <a href="">
+                                <a href="./Product/chosenProduct.html">
                                     <img src="./public/images/products/sony_notebook.png" alt="">
                                 </a>
                             </div>
                             <div class="product_content_box">
                                 <span class="product_title">TCL</span>
-                                <a href="">
+                                <a href="./Product/chosenProduct.html">
                                     <p class="product_desc">TCL 3-Series 40" 1080p HD LED Android Smart TV (40S334-CA)</p>
                                 </a>
                                 <div class="review_box">
@@ -654,13 +654,13 @@
                         </div>
                         <div class="event_product_box">
                             <div class="event_product_image">
-                               <a href="">
+                               <a href="./Product/chosenProduct.html">
                                  <img src="./public/images/products/sony_playstation.png" alt="">
                                </a>
                             </div>
                             <div class="product_content_box">
                                 <span class="product_title">Sony</span>
-                                <a href="">
+                                <a href="./Product/chosenProduct.html">
                                     <p class="product_desc">Sony PlayStation 5 Video Game Console</p>
                                 </a>
                                 <div class="review_box">
@@ -679,13 +679,13 @@
                         </div>
                         <div class="event_product_box">
                             <div class="event_product_image">
-                                <a href="">
+                                <a href="./Product/chosenProduct.html">
                                     <img src="./public/images/products/apple_watch.png" alt="">
                                 </a>
                             </div>
                             <div class="product_content_box">
                                 <span class="product_title">EASTSPORT</span>
-                                <a href="">
+                                <a href="./Product/chosenProduct.html">
                                     <p class="product_desc">Apple Watch Series 3 GPS Space Gray - 38mm - Black</p>
                                 </a>
                                 <div class="review_box">
@@ -704,13 +704,13 @@
                         </div>
                         <div class="event_product_box">
                             <div class="event_product_image">
-                               <a href="">
+                               <a href="./Product/chosenProduct.html">
                                  <img src="./public/images/products/canon_camera.png" alt="">
                                </a>
                             </div>
                             <div class="product_content_box">
                                 <span class="product_title">EASTSPORT</span>
-                                <a href="">
+                                <a href="./Product/chosenProduct.html">
                                     <p class="product_desc">Canon EOS Rebel T100 Digital SLR Camera with.</p>
                                 </a>
                                 <div class="review_box">
@@ -758,19 +758,19 @@
                 </div>
                 <div class="footer_support_box">
                      <span class="footer_contact_title">Sevices  </span>
-                     <a href="">Geek Squad</a>
-                     <a href=""> In-Home Advisor </a>
-                     <a href="">Trade-In Program </a>
-                     <a href="">Electronics Recycling</a>
-                     <a href="">Best Buy Health</a>
+                     <a href="./other/about.html">Geek Squad</a>
+                     <a href="./other/about.html"> In-Home Advisor </a>
+                     <a href="./other/about.html">Trade-In Program </a>
+                     <a href="./other/about.html">Electronics Recycling</a>
+                     <a href="./other/about.html">Best Buy Health</a>
                 </div>
                 <div class="footer_support_box">
                      <span class="footer_contact_title">Customer Support</span>
-                     <a href="">Contact Us Best</a>
-                     <a href=""> Help Centre</a>
-                     <a href="">Returns & Exchanges </a>
-                     <a href="">Best Buy </a>
-                     <a href="">Gift Card</a>
+                     <a href="./other/contact.html">Contact Us Best</a>
+                     <a href="./other/contact.html"> Help Centre</a>
+                     <a href="./Order/card.html">Returns & Exchanges </a>
+                     <a href="./other/about.html">Best Buy </a>
+                     <a href="./other/about.html">Gift Card</a>
                 </div>
                 <div class="footer_media_box">
                     <div class="footer_media_main">
@@ -834,6 +834,64 @@
             </div>
         </div>
     </div>
-    
+    <script>
+        (() => {
+            const STORAGE_KEY = "zenmart-cart";
+            const countNode = document.getElementById("navBasketCount");
+            const totalNode = document.getElementById("navBasketTotal");
+
+            function readCart() {
+                try {
+                    const cart = JSON.parse(localStorage.getItem(STORAGE_KEY) || "[]");
+                    return Array.isArray(cart) ? cart : [];
+                } catch {
+                    return [];
+                }
+            }
+
+            function syncCartSummary() {
+                const cart = readCart();
+                const count = cart.reduce((sum, item) => sum + (Number(item.quantity) || 1), 0);
+                const total = cart.reduce((sum, item) => sum + (Number(item.price) || 0) * (Number(item.quantity) || 1), 0);
+                countNode.textContent = String(count);
+                totalNode.textContent = "$" + total.toLocaleString("en-US", { minimumFractionDigits: 2, maximumFractionDigits: 2 });
+            }
+
+            function addToCart(item) {
+                const cart = readCart();
+                const existing = cart.find((entry) => entry.id === item.id);
+                if (existing) existing.quantity = (Number(existing.quantity) || 1) + 1;
+                else cart.push({ ...item, quantity: 1 });
+                try {
+                    localStorage.setItem(STORAGE_KEY, JSON.stringify(cart));
+                } catch {
+                    return;
+                }
+                syncCartSummary();
+            }
+
+            syncCartSummary();
+            window.addEventListener("storage", (event) => {
+                if (event.key === STORAGE_KEY) syncCartSummary();
+            });
+
+            document.querySelectorAll(".product_box .hover_box button").forEach((button) => {
+                button.addEventListener("click", (event) => {
+                    event.preventDefault();
+                    event.stopPropagation();
+                    const card = button.closest(".product_box");
+                    const title = card?.querySelector(".product_desc")?.textContent.trim() || "Zenmart product";
+                    const brand = card?.querySelector(".product_title")?.textContent.trim() || "";
+                    const imageStyle = card?.querySelector(".product_img_box")?.style.backgroundImage || "";
+                    const imageMatch = imageStyle.match(/url\(["']?(.*?)["']?\)/);
+                    const image = imageMatch?.[1] || "./public/images/products/macbook_16.png";
+                    const priceText = card?.querySelector(".price_box strong")?.textContent || "0";
+                    const id = title.toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "");
+                    addToCart({ id, title, brand, image, price: Number(priceText.replace(/[^0-9.]/g, "")) || 0 });
+                });
+            });
+        })();
+    </script>
+
 </body>
 </html>
