@@ -697,6 +697,11 @@
     border-color: #112137;
 }
 
+.page_arrow_btn:disabled {
+    opacity: .35;
+    cursor: not-allowed;
+}
+
 .page_numbers {
     display: flex;
     flex-direction: row;

@@ -1,0 +1,13 @@
+.carousel_viewport { min-width:0; flex:1 1 auto; overflow-x:auto; overflow-y:hidden; scroll-behavior:smooth; scroll-snap-type:x mandatory; scrollbar-width:none; overscroll-behavior-x:contain; }
+.carousel_viewport::-webkit-scrollbar { display:none; }
+.carousel_track { width:max-content !important; flex:0 0 auto; }
+.carousel_track > * { flex:0 0 auto; scroll-snap-align:start; }
+.next_prev_box[role="button"] { flex:0 0 25px; cursor:pointer; }
+.next_prev_box[aria-disabled="true"] { opacity:.35; cursor:default; }
+.pagination_main > img[role="button"] { cursor:pointer; }
+.pagination_main > img[aria-disabled="true"] { opacity:.35; cursor:default; }
+.pagination_dot .dot[role="button"] { padding:0; border:0; background:transparent; cursor:pointer; }
+.pagination_dot .dot[role="button"].active { border:2px solid #112137; background:transparent; }
+.pagination_dot .dot:focus-visible,
+.next_prev_box[role="button"]:focus-visible,
+.pagination_main > img[role="button"]:focus-visible { outline:2px solid #0053f6; outline-offset:3px; }

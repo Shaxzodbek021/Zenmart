@@ -981,18 +981,81 @@
             const cards = document.querySelectorAll("#mainProductsGrid .grid_product_card");
             const emptyState = document.getElementById("filterEmptyState");
             const resultsSummary = document.getElementById("productResultsSummary");
+            const pageNumbers = document.querySelector(".page_numbers");
+            const pageArrows = document.querySelectorAll(".page_arrow_btn");
+            const searchInput = document.querySelector(".navbar_frame .nav_search_frame .search_box input");
+            const searchButton = document.querySelector(".navbar_frame .nav_search_frame .search_icon_box");
+            const pageSize = 8;
+            let filteredCards = [];
+            let currentPage = 1;
+
+            const readStoredIds = (key) => {
+                try {
+                    const values = JSON.parse(localStorage.getItem(key) || "[]");
+                    return Array.isArray(values) ? values : [];
+                } catch {
+                    return [];
+                }
+            };
+
+            const saveStoredIds = (key, values) => {
+                try {
+                    localStorage.setItem(key, JSON.stringify([...values]));
+                } catch {
+                    // Keep the visible toggle usable when browser storage is unavailable.
+                }
+            };
+
+            const cardId = (card) => card.querySelector(".card_title")?.textContent.trim().toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "") || "zenmart-product";
+
+            function renderPagination() {
+                const pageCount = Math.max(1, Math.ceil(filteredCards.length / pageSize));
+                currentPage = Math.min(currentPage, pageCount);
+                pageNumbers.replaceChildren();
+
+                for (let page = 1; page <= pageCount; page += 1) {
+                    const button = document.createElement("button");
+                    button.type = "button";
+                    button.className = `page_num_btn${page === currentPage ? " active" : ""}`;
+                    button.textContent = String(page);
+                    button.setAttribute("aria-label", `Page ${page}`);
+                    if (page === currentPage) button.setAttribute("aria-current", "page");
+                    button.addEventListener("click", () => {
+                        currentPage = page;
+                        renderPage();
+                    });
+                    pageNumbers.append(button);
+                }
+
+                pageArrows[0].disabled = currentPage <= 1;
+                pageArrows[1].disabled = currentPage >= pageCount;
+            }
+
+            function renderPage() {
+                const pageCount = Math.max(1, Math.ceil(filteredCards.length / pageSize));
+                const start = (currentPage - 1) * pageSize;
+                const end = Math.min(start + pageSize, filteredCards.length);
+                cards.forEach((card) => card.classList.add("hidden_card"));
+                filteredCards.slice(start, end).forEach((card) => card.classList.remove("hidden_card"));
+                emptyState.hidden = filteredCards.length > 0;
+                resultsSummary.textContent = filteredCards.length
+                    ? `Showing ${start + 1}–${end} of ${filteredCards.length} products`
+                    : "No products match these filters";
+                renderPagination();
+            }
 
             function applyFilters() {
                 const pVal = priceFilter.value;
                 const bVal = brandFilter.value;
                 const cVal = colorFilter.value;
-
-                let visibleCount = 0;
+                const query = searchInput?.value.trim().toLowerCase() || "";
+                filteredCards = [];
                 cards.forEach((card) => {
                     const visiblePrice = card.querySelector(".card_price strong")?.textContent || "0";
                     const price = Number(visiblePrice.replace(/[^0-9.]/g, "")) || 0;
                     const brand = card.getAttribute("data-brand");
                     const color = card.getAttribute("data-color");
+                    const searchable = `${card.querySelector(".card_title")?.textContent || ""} ${card.querySelector(".card_brand")?.textContent || ""}`.toLowerCase();
 
                     let matchPrice = true;
                     if (pVal === "under100") matchPrice = price < 100;
@@ -1001,13 +1064,11 @@
 
                     const matchBrand = bVal === "all" || brand === bVal;
                     const matchColor = cVal === "all" || color === cVal;
-
-                    const isVisible = matchPrice && matchBrand && matchColor;
-                    card.classList.toggle("hidden_card", !isVisible);
-                    if (isVisible) visibleCount += 1;
+                    const matchSearch = !query || searchable.includes(query);
+                    if (matchPrice && matchBrand && matchColor && matchSearch) filteredCards.push(card);
                 });
-                emptyState.hidden = visibleCount > 0;
-                resultsSummary.textContent = `${visibleCount} ${visibleCount === 1 ? "product" : "products"} shown`;
+                currentPage = 1;
+                renderPage();
                 brandButtons.forEach((btn) => {
                     const isActive = btn.dataset.brand === bVal;
                     btn.classList.toggle("active", isActive);
@@ -1027,11 +1088,50 @@
                 sel.addEventListener("change", applyFilters);
             });
 
-            const pageBtns = document.querySelectorAll(".page_num_btn");
-            pageBtns.forEach((btn) => {
-                btn.addEventListener("click", () => {
-                    pageBtns.forEach((b) => b.classList.remove("active"));
-                    btn.classList.add("active");
+            searchInput?.addEventListener("input", applyFilters);
+            searchButton?.addEventListener("click", applyFilters);
+            searchButton?.setAttribute("role", "button");
+            searchButton?.setAttribute("tabindex", "0");
+            searchButton?.setAttribute("aria-label", "Search products");
+            searchButton?.addEventListener("keydown", (event) => {
+                if (event.key === "Enter" || event.key === " ") {
+                    event.preventDefault();
+                    applyFilters();
+                }
+            });
+
+            pageArrows[0].addEventListener("click", () => { currentPage = Math.max(1, currentPage - 1); renderPage(); });
+            pageArrows[1].addEventListener("click", () => {
+                const pageCount = Math.max(1, Math.ceil(filteredCards.length / pageSize));
+                currentPage = Math.min(pageCount, currentPage + 1);
+                renderPage();
+            });
+
+            const wishlistIds = new Set(readStoredIds("zenmart-wishlist"));
+            const compareIds = new Set(readStoredIds("zenmart-compare"));
+            cards.forEach((card) => {
+                const id = cardId(card);
+                card.querySelectorAll(".hover_circle_btn").forEach((button) => {
+                    const action = button.querySelector("img")?.alt;
+                    if (action === "Wishlist") {
+                        button.classList.toggle("active", wishlistIds.has(id));
+                        button.setAttribute("aria-pressed", String(wishlistIds.has(id)));
+                        button.addEventListener("click", () => {
+                            if (wishlistIds.has(id)) wishlistIds.delete(id); else wishlistIds.add(id);
+                            button.classList.toggle("active", wishlistIds.has(id));
+                            button.setAttribute("aria-pressed", String(wishlistIds.has(id)));
+                            saveStoredIds("zenmart-wishlist", wishlistIds);
+                        });
+                    } else if (action === "Compare") {
+                        button.classList.toggle("active", compareIds.has(id));
+                        button.setAttribute("aria-pressed", String(compareIds.has(id)));
+                        button.addEventListener("click", () => {
+                            if (compareIds.has(id)) compareIds.delete(id); else compareIds.add(id);
+                            button.classList.toggle("active", compareIds.has(id));
+                            button.setAttribute("aria-pressed", String(compareIds.has(id)));
+                            saveStoredIds("zenmart-compare", compareIds);
+                        });
+                    }
                 });
             });
 
@@ -1046,6 +1146,10 @@
                     addCartItem({ id, title, brand, image, price: Number(priceText.replace(/[^0-9.]/g, "")) || 0 });
                 });
             });
+
+            const initialQuery = new URLSearchParams(window.location.search).get("q");
+            if (initialQuery && searchInput) searchInput.value = initialQuery;
+            applyFilters();
         })();
     </script>
 </body>
