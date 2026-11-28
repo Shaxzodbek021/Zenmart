@@ -1,0 +1,379 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Manage your Zenmart account, orders, addresses, and preferences.">
+    <title>Zenmart - My Account</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" referrerpolicy="no-referrer">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Jost:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../public/css/command.css">
+    <link rel="stylesheet" href="../public/css/mypage.css">
+    <link rel="stylesheet" href="../public/css/footer.css">
+</head>
+<body>
+<header class="navbar_frame">
+        <div class="container">
+            <div class="navbartop">
+                <a href="../index.html" aria-label="Zenmart home">
+                    <img src="../public/images/icons/logo.png" alt="Zenmart">
+                </a>
+                <div class="nav_search_frame">
+                    <div class="search_box">
+                        <div class="category_list">
+                            <select aria-label="Search category">
+                                <option value="all" selected>All Categories</option>
+                                <option value="computer">Computer</option>
+                            </select>
+                        </div>
+                        <input type="search" placeholder="Search products…" aria-label="Search products">
+                    </div>
+                    <button class="search_icon_box" type="button" aria-label="Search">
+                        <img src="../public/images/icons/search.svg" alt="">
+                    </button>
+                </div>
+
+                <div class="nav_top_menu">
+                    <a href="../Mypage/index.html" class="top_menu_box">
+                        <span class="box_icon_box"><img src="../public/images/icons/heart.svg" alt=""></span>
+                        <span class="box_info_box"><span>Wishlist</span><strong>My Items</strong></span>
+                    </a>
+                    <a href="../other/login.html" class="top_menu_box">
+                        <span class="box_icon_box"><img src="../public/images/icons/profile.svg" alt=""></span>
+                        <span class="box_info_box"><span>Sign In</span><strong>Account</strong></span>
+                    </a>
+                    <a href="./card.html" class="top_menu_box" aria-label="Shopping cart">
+                        <span class="box_icon_box">
+                            <span class="basket_count" id="navBasketCount">0</span>
+                            <img src="../public/images/icons/shopping-cart.svg" alt="">
+                        </span>
+                        <span class="box_info_box"><span id="navBasketTotal">$0.00</span><strong>Total</strong></span>
+                    </a>
+                </div>
+            </div>
+
+            <div class="navbarbott">
+                <div class="navbar_bot_menu_box">
+                    <div class="browse_box">
+                        <img src="../public/images/icons/browse.svg" alt="">
+                        <span>Browse Categories</span>
+                    </div>
+                    <nav class="navbar_route_menu" aria-label="Main navigation">
+                        <a href="../index.html">Home</a>
+                        <a href="../Product/all.html">Shop</a>
+                        <a href="./card.html">Cart</a>
+                        <a href="../other/about.html">About</a>
+                        <a href="../other/contact.html">Contact</a>
+                    </nav>
+                    <div class="sorting_menu">
+                        <span>Deal of the Day</span>
+                        <span>Hot Deals</span>
+                        <span>Best Sellers</span>
+                        <span>New Arrivals</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </header>
+<main class="account_page">
+    <div class="account_breadcrumb container"><a href="../index.html">Home</a><span>/</span><span aria-current="page">My Account</span></div>
+    <section class="account_section container" aria-label="My account">
+        <aside class="account_sidebar">
+            <div class="account_identity">
+                <div class="account_avatar" id="accountAvatar" aria-hidden="true">AR</div>
+                <div><strong id="accountName">Alex Rofan</strong><span id="accountEmail">alex.rofan@example.com</span></div>
+            </div>
+            <nav class="account_navigation" aria-label="Account sections">
+                <button type="button" class="account_nav_item is_active" data-panel-target="account"><i class="fa-regular fa-user"></i><span>Account Details</span></button>
+                <button type="button" class="account_nav_item" data-panel-target="orders"><i class="fa-solid fa-box-open"></i><span>Order</span></button>
+                <button type="button" class="account_nav_item" data-panel-target="address"><i class="fa-solid fa-location-dot"></i><span>Address</span></button>
+                <button type="button" class="account_nav_item" data-panel-target="wishlist"><i class="fa-regular fa-heart"></i><span>Wishlist</span></button>
+                <button type="button" class="account_nav_item" data-panel-target="invoices"><i class="fa-regular fa-file-lines"></i><span>Invoices</span></button>
+                <a class="account_nav_item" href="../other/login.html"><i class="fa-solid fa-arrow-right-from-bracket"></i><span>Logout</span></a>
+            </nav>
+        </aside>
+
+        <div class="account_content">
+            <section class="account_panel is_visible" id="panel-account" data-panel="account" aria-labelledby="accountTitle">
+                <h1 id="accountTitle">Account Details</h1>
+                <form class="account_form profile_form" id="profileForm">
+                    <div class="account_tabbar" aria-label="Profile settings sections">
+                        <a class="is_active" href="#profileInformation">Profile Information</a>
+                        <a href="#passwordSettings">Password</a>
+                        <a href="#accountPermissions">Permissions</a>
+                    </div>
+                    <div class="account_form_fields" id="profileInformation">
+                        <div class="account_field"><label for="profileFirstName">First Name</label><input id="profileFirstName" name="firstName" autocomplete="given-name" placeholder="Your Name" required></div>
+                        <div class="account_field"><label for="profileLastName">Last Name</label><input id="profileLastName" name="lastName" autocomplete="family-name" placeholder="Your Name"></div>
+                        <div class="account_field account_field_full"><label for="profileEmail">Email</label><input id="profileEmail" name="email" type="email" autocomplete="email" placeholder="Your Email" required></div>
+                        <div class="account_field account_field_full"><label for="profilePhone">Phone</label><input id="profilePhone" name="phone" type="tel" autocomplete="tel" placeholder="Your Phone"></div>
+                    </div>
+                    <div class="account_form_actions"><button class="account_primary_button" type="submit">Update</button><button class="account_text_button" type="reset">Cancel</button><span class="account_message" id="profileMessage" role="status"></span></div>
+                </form>
+
+                <form class="account_form password_form" id="passwordForm">
+                    <div class="account_tabbar" aria-label="Password settings sections">
+                        <a href="#profileInformation">Profile Information</a>
+                        <a class="is_active" href="#passwordSettings">Password</a>
+                        <a href="#accountPermissions">Permissions</a>
+                    </div>
+                    <div class="account_form_fields" id="passwordSettings">
+                        <h2 class="account_subtitle">Change password</h2>
+                        <div class="account_field account_field_full"><label for="currentPassword">Current password</label><input id="currentPassword" name="currentPassword" type="password" autocomplete="current-password" placeholder="Your Password" required></div>
+                        <div class="account_field account_field_full"><label for="newPassword">New password</label><input id="newPassword" name="newPassword" type="password" autocomplete="new-password" placeholder="New Password" minlength="8" required></div>
+                        <div class="account_field account_field_full"><label for="confirmPassword">Confirm New Password</label><input id="confirmPassword" name="confirmPassword" type="password" autocomplete="new-password" placeholder="Confirm New Password" minlength="8" required></div>
+                    </div>
+                    <div class="account_form_actions"><button class="account_primary_button" type="submit">Update</button><button class="account_text_button" type="reset">Cancel</button><span class="account_message" id="passwordMessage" role="status"></span></div>
+                </form>
+
+                <form class="account_form permissions_form" id="permissionsForm">
+                    <div class="account_tabbar" aria-label="Permission settings sections">
+                        <a href="#profileInformation">Profile Information</a>
+                        <a href="#passwordSettings">Password</a>
+                        <a class="is_active" href="#accountPermissions">Permissions</a>
+                    </div>
+                    <div class="account_form_fields" id="accountPermissions">
+                        <h2 class="account_subtitle">Contact preferences</h2>
+                        <p class="account_help_text">Choose which updates you would like to receive from Zenmart.</p>
+                        <label class="account_check_row"><input type="checkbox" name="orderUpdates" value="yes"><span>Send me updates about my orders</span></label>
+                        <label class="account_check_row"><input type="checkbox" name="offers" value="yes"><span>Send me offers and product news</span></label>
+                    </div>
+                    <div class="account_form_actions"><button class="account_primary_button" type="submit">Update</button><button class="account_text_button" type="reset">Cancel</button><span class="account_message" id="permissionsMessage" role="status"></span></div>
+                </form>
+            </section>
+
+            <section class="account_panel" id="panel-orders" data-panel="orders" aria-labelledby="ordersTitle" hidden>
+                <h1 id="ordersTitle">My Orders</h1>
+                <div class="account_data_card" id="ordersContent"></div>
+            </section>
+            <section class="account_panel" id="panel-address" data-panel="address" aria-labelledby="addressTitle" hidden>
+                <h1 id="addressTitle">Address</h1>
+                <p class="account_panel_intro">Manage the address used for your Zenmart orders.</p>
+                <form class="account_form address_form" id="addressForm">
+                    <div class="account_form_fields">
+                        <div class="account_field"><label for="addressFirstName">First Name</label><input id="addressFirstName" name="firstName" autocomplete="given-name" required></div>
+                        <div class="account_field"><label for="addressLastName">Last Name</label><input id="addressLastName" name="lastName" autocomplete="family-name" required></div>
+                        <div class="account_field account_field_full"><label for="addressStreet">Street address</label><input id="addressStreet" name="street" autocomplete="street-address" required></div>
+                        <div class="account_field"><label for="addressCity">Town / City</label><input id="addressCity" name="city" autocomplete="address-level2" required></div>
+                        <div class="account_field"><label for="addressZip">ZIP Code</label><input id="addressZip" name="zip" autocomplete="postal-code" required></div>
+                        <div class="account_field account_field_full"><label for="addressCountry">Country / Region</label><select id="addressCountry" name="country" autocomplete="country-name" required><option value="">Select a country</option><option>United States</option><option>United Kingdom</option><option>Canada</option><option>Australia</option><option>Uzbekistan</option></select></div>
+                    </div>
+                    <div class="account_form_actions"><button class="account_primary_button" type="submit">Save Address</button><span class="account_message" id="addressMessage" role="status"></span></div>
+                </form>
+            </section>
+            <section class="account_panel" id="panel-wishlist" data-panel="wishlist" aria-labelledby="wishlistTitle" hidden>
+                <h1 id="wishlistTitle">Wishlist</h1>
+                <div class="account_data_card" id="wishlistContent"></div>
+            </section>
+            <section class="account_panel" id="panel-invoices" data-panel="invoices" aria-labelledby="invoicesTitle" hidden>
+                <h1 id="invoicesTitle">Invoices</h1>
+                <div class="account_data_card" id="invoicesContent"></div>
+            </section>
+        </div>
+    </section>
+</main>
+<footer class="footer_frame">
+    <div class="container">
+        <div class="footer_top">
+            <div class="footer_contact_box">
+                <span class="footer_contact_title">Contact Us</span>
+                <div class="footer_contact_main">
+                    <img src="../public/images/icons/phone-call.svg" alt="">
+                    <div><strong>Monday-Friday: 08am-9pm</strong><span>+(1) 123 456 7890</span></div>
+                </div>
+                <div class="footer_contact_main">
+                    <img src="../public/images/icons/email.svg" alt="">
+                    <div><strong>Need help with your order?</strong><span>support@zenmart.com</span></div>
+                </div>
+            </div>
+            <div class="footer_support_box">
+                <span class="footer_contact_title">Customer Support</span>
+                <a href="../other/contact.html">Contact Us</a>
+                <a href="../other/contact.html">Help Centre</a>
+                <a href="../Order/card.html">Returns &amp; Exchanges</a>
+                <a href="../other/about.html">About Zenmart</a>
+                <a href="../other/about.html">Gift Card</a>
+            </div>
+            <div class="footer_support_box">
+                <span class="footer_contact_title">Services</span>
+                <a href="../other/about.html">Geek Squad</a>
+                <a href="../other/about.html">In-Home Advisor</a>
+                <a href="../other/about.html">Trade-In Program</a>
+                <a href="../other/about.html">Electronics Recycling</a>
+                <a href="../other/about.html">Best Buy Health</a>
+            </div>
+            <div class="footer_media_box">
+                <div class="footer_media_main">
+                    <span class="footer_contact_title">Follow us</span>
+                    <div>
+                        <i class="fa-brands fa-facebook" aria-hidden="true"></i>
+                        <i class="fa-brands fa-twitter" aria-hidden="true"></i>
+                        <i class="fa-brands fa-instagram" aria-hidden="true"></i>
+                        <i class="fa-brands fa-linkedin" aria-hidden="true"></i>
+                    </div>
+                </div>
+                <div class="footer_media_main">
+                    <span class="footer_contact_title">Mobile Apps</span>
+                    <div class="mobile_app_box"><i class="fa-brands fa-apple" aria-hidden="true"></i><span>iOS App</span></div>
+                    <div class="mobile_app_box"><i class="fa-brands fa-android" aria-hidden="true"></i><span>Android App</span></div>
+                </div>
+            </div>
+            <div class="footer_media_box">
+                <div class="footer_media_main">
+                    <span class="footer_contact_title">We Accept</span>
+                    <div class="card_box">
+                        <img src="../public/images/icons/visa.png" alt="Visa">
+                        <img src="../public/images/icons/master_card.png" alt="Mastercard">
+                        <img src="../public/images/icons/apple_pay.png" alt="Apple Pay">
+                        <img src="../public/images/icons/dicvover.png" alt="Discover">
+                        <img src="../public/images/icons/paypal.png" alt="PayPal">
+                        <img src="../public/images/icons/amex.png" alt="American Express">
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="footer_bottom">
+            <div class="footer_main">
+                <div class="footer_bottom_left">
+                    <span>© 2022 Zenmart. All Rights Reserved</span>
+                    <span>Privacy · Terms · Sitemap</span>
+                </div>
+                <div class="footer_bottom_right">
+                    <div class="footer_select_box"><span>Currency</span><select name="currency" aria-label="Currency"><option value="usd" selected>USD</option></select></div>
+                    <div class="footer_select_box"><span>Language</span><select name="language" aria-label="Language"><option value="en" selected>English</option></select></div>
+                </div>
+            </div>
+        </div>
+    </div>
+</footer>
+<script>
+(() => {
+    const CART_KEY = "zenmart-cart";
+    const ORDER_KEY = "zenmart-order";
+    const PROFILE_KEY = "zenmart-profile";
+    const ADDRESS_KEY = "zenmart-address";
+    const PERMISSIONS_KEY = "zenmart-permissions";
+    const panels = [...document.querySelectorAll(".account_panel")];
+    const navItems = [...document.querySelectorAll("[data-panel-target]")];
+
+    function getJSON(key, fallback) {
+        try { const value = JSON.parse(localStorage.getItem(key) || "null"); return value ?? fallback; }
+        catch { return fallback; }
+    }
+    function money(value) { return new Intl.NumberFormat("en-US", { style: "currency", currency: "USD" }).format(value); }
+    function getOrder() { return getJSON(ORDER_KEY, null); }
+    function setIdentity(profile) {
+        const first = profile?.firstName || "Alex";
+        const last = profile?.lastName || "Rofan";
+        const email = profile?.email || "alex.rofan@example.com";
+        document.getElementById("accountName").textContent = `${first} ${last}`.trim();
+        document.getElementById("accountEmail").textContent = email;
+        document.getElementById("accountAvatar").textContent = `${first.charAt(0)}${last.charAt(0)}`.toUpperCase();
+    }
+    function showPanel(name) {
+        panels.forEach((panel) => {
+            const active = panel.dataset.panel === name;
+            panel.hidden = !active;
+            panel.classList.toggle("is_visible", active);
+        });
+        navItems.forEach((item) => item.classList.toggle("is_active", item.dataset.panelTarget === name));
+        window.scrollTo({ top: 0, behavior: "smooth" });
+    }
+    function addEmptyMessage(container, message, href, linkText) {
+        const p = document.createElement("p"); p.className = "account_empty_text"; p.textContent = message; container.append(p);
+        if (href) { const a = document.createElement("a"); a.href = href; a.className = "account_inline_link"; a.textContent = linkText; container.append(a); }
+    }
+    function renderOrders() {
+        const container = document.getElementById("ordersContent"); container.replaceChildren();
+        const order = getOrder();
+        if (!order?.items?.length) { addEmptyMessage(container, "You have not placed an order yet.", "../Product/all.html", "Start Shopping"); return; }
+        const table = document.createElement("table"); table.className = "account_table";
+        table.innerHTML = "<thead><tr><th>Order</th><th>Date</th><th>Items</th><th>Total</th><th>Status</th></tr></thead>";
+        const tbody = document.createElement("tbody"); const row = document.createElement("tr");
+        const number = document.createElement("td"); number.textContent = `#${order.orderNumber || "—"}`;
+        const date = document.createElement("td"); date.textContent = order.createdAt ? new Intl.DateTimeFormat("en-GB").format(new Date(order.createdAt)) : "—";
+        const count = document.createElement("td"); count.textContent = String(order.items.reduce((sum, item) => sum + Math.max(1, Number(item.quantity) || 1), 0));
+        const total = document.createElement("td"); total.textContent = money(Number(order.totals?.total) || 0);
+        const status = document.createElement("td"); status.textContent = "Received";
+        row.append(number, date, count, total, status); tbody.append(row); table.append(tbody); container.append(table);
+    }
+    function renderWishlist() {
+        const container = document.getElementById("wishlistContent"); container.replaceChildren();
+        const items = getJSON("zenmart-wishlist", []);
+        if (!Array.isArray(items) || !items.length) { addEmptyMessage(container, "Your wishlist is empty.", "../Product/all.html", "Browse Products"); return; }
+        const list = document.createElement("ul"); list.className = "account_wishlist_list";
+        items.forEach((item) => { const li = document.createElement("li"); li.textContent = String(item.title || item.name || "Saved product"); list.append(li); });
+        container.append(list);
+    }
+    function renderInvoices() {
+        const container = document.getElementById("invoicesContent"); container.replaceChildren();
+        const order = getOrder();
+        if (!order?.items?.length) { addEmptyMessage(container, "There are no invoices to show yet.", "../Order/card.html", "View Cart"); return; }
+        const p = document.createElement("p"); p.className = "account_invoice_line";
+        p.textContent = `Invoice for order #${order.orderNumber || "—"} · ${money(Number(order.totals?.total) || 0)}`;
+        container.append(p);
+    }
+    function setCartSummary() {
+        const items = getJSON(CART_KEY, []);
+        const safeItems = Array.isArray(items) ? items : [];
+        const count = safeItems.reduce((sum, item) => sum + Math.max(1, Number(item.quantity) || 1), 0);
+        const subtotal = safeItems.reduce((sum, item) => sum + Math.max(0, Number(item.price) || 0) * Math.max(1, Number(item.quantity) || 1), 0);
+        document.getElementById("navBasketCount").textContent = String(count);
+        document.getElementById("navBasketTotal").textContent = money(subtotal);
+    }
+
+    const profile = getJSON(PROFILE_KEY, {});
+    setIdentity(profile);
+    for (const [fieldId, property] of [["profileFirstName", "firstName"], ["profileLastName", "lastName"], ["profileEmail", "email"], ["profilePhone", "phone"]]) {
+        const field = document.getElementById(fieldId);
+        if (profile[property]) field.value = profile[property];
+        field.defaultValue = field.value;
+    }
+    const savedAddress = getJSON(ADDRESS_KEY, {});
+    for (const [fieldId, property] of [["addressFirstName", "firstName"], ["addressLastName", "lastName"], ["addressStreet", "street"], ["addressCity", "city"], ["addressZip", "zip"], ["addressCountry", "country"]]) {
+        const field = document.getElementById(fieldId);
+        if (savedAddress[property]) field.value = savedAddress[property];
+        field.defaultValue = field.value;
+    }
+    const permissions = getJSON(PERMISSIONS_KEY, {});
+    document.querySelector('[name="orderUpdates"]').checked = Boolean(permissions.orderUpdates);
+    document.querySelector('[name="offers"]').checked = Boolean(permissions.offers);
+
+    navItems.forEach((item) => item.addEventListener("click", () => showPanel(item.dataset.panelTarget)));
+    document.querySelectorAll(".account_tabbar a").forEach((tab) => tab.addEventListener("click", (event) => {
+        event.preventDefault();
+        const target = document.querySelector(tab.getAttribute("href"));
+        if (target) target.scrollIntoView({ behavior: "smooth", block: "center" });
+    }));
+    document.getElementById("profileForm").addEventListener("submit", (event) => {
+        event.preventDefault(); if (!event.currentTarget.reportValidity()) return;
+        const data = Object.fromEntries(new FormData(event.currentTarget).entries());
+        localStorage.setItem(PROFILE_KEY, JSON.stringify(data)); setIdentity(data);
+        event.currentTarget.querySelectorAll("input").forEach((field) => { field.defaultValue = field.value; });
+        document.getElementById("profileMessage").textContent = "Profile details saved.";
+    });
+    document.getElementById("profileForm").addEventListener("reset", () => setTimeout(() => { document.getElementById("profileMessage").textContent = ""; }, 0));
+    document.getElementById("passwordForm").addEventListener("submit", (event) => {
+        event.preventDefault(); if (!event.currentTarget.reportValidity()) return;
+        const next = document.getElementById("newPassword").value;
+        if (next !== document.getElementById("confirmPassword").value) { document.getElementById("passwordMessage").textContent = "The new passwords do not match."; return; }
+        event.currentTarget.reset(); document.getElementById("passwordMessage").textContent = "Password fields validated.";
+    });
+    document.getElementById("permissionsForm").addEventListener("submit", (event) => {
+        event.preventDefault();
+        localStorage.setItem(PERMISSIONS_KEY, JSON.stringify({ orderUpdates: event.currentTarget.elements.orderUpdates.checked, offers: event.currentTarget.elements.offers.checked }));
+        document.getElementById("permissionsMessage").textContent = "Preferences saved.";
+    });
+    document.getElementById("addressForm").addEventListener("submit", (event) => {
+        event.preventDefault(); if (!event.currentTarget.reportValidity()) return;
+        localStorage.setItem(ADDRESS_KEY, JSON.stringify(Object.fromEntries(new FormData(event.currentTarget).entries())));
+        event.currentTarget.querySelectorAll("input, select").forEach((field) => { if (field.tagName === "SELECT") { [...field.options].forEach((option) => { option.defaultSelected = option.selected; }); } else { field.defaultValue = field.value; } });
+        document.getElementById("addressMessage").textContent = "Address saved.";
+    });
+    renderOrders(); renderWishlist(); renderInvoices(); setCartSummary();
+})();
+</script>
+</body>
+</html>

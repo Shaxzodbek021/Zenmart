@@ -1,0 +1,45 @@
+/* Login and registration cards follow the auth frames in zenmart.fig. */
+.auth_body { min-width: 320px; min-height: 100vh; margin: 0; background: #f3f5f6; color: #041e42; font-family: "Jost", sans-serif; }
+.auth_body *, .auth_body *::before, .auth_body *::after { box-sizing: border-box; }
+.auth_page { min-height: 100vh; padding: 48px 20px; display: grid; place-items: center; }
+.auth_card { width: min(744px, 100%); min-height: 680px; padding: 58px 68px 48px; display: flex; flex-direction: column; border: 1px solid #e7e8eb; border-radius: 6px; background: #fff; box-shadow: 0 8px 28px rgb(4 30 66 / 4%); }
+.auth_card_register { min-height: 780px; }
+.auth_head { margin-bottom: 28px; }
+.auth_head h1 { margin: 0; color: #041e42; font-size: 22px; font-weight: 500; line-height: 1.35; }
+.auth_form { display: flex; flex-direction: column; gap: 18px; }
+.auth_field { min-width: 0; display: flex; flex-direction: column; gap: 7px; }
+.auth_field label { color: #041e42; font-size: 14px; font-weight: 400; }
+.auth_field input { width: 100%; min-height: 46px; padding: 10px 13px; border: 1px solid #dfe2e7; border-radius: 4px; outline: 0; background: #fff; color: #041e42; font: inherit; font-size: 14px; }
+.auth_field input::placeholder { color: #969da7; }
+.auth_field input:focus { border-color: #443297; box-shadow: 0 0 0 3px rgb(68 50 151 / 10%); }
+.auth_form_options { min-height: 24px; margin-top: -2px; display: flex; align-items: center; justify-content: space-between; gap: 14px; }
+.auth_check { display: inline-flex; align-items: center; gap: 8px; color: #626974; font-size: 13px; cursor: pointer; }
+.auth_check input { width: 15px; height: 15px; margin: 0; accent-color: #443297; }
+.auth_link_button { padding: 4px 0; border: 0; background: transparent; color: #443297; font: inherit; font-size: 13px; cursor: pointer; }
+.auth_link_button:hover, .auth_switch a:hover { text-decoration: underline; }
+.auth_primary_button { width: 100%; min-height: 48px; margin-top: 2px; padding: 0 18px; border: 1px solid #f5c34b; border-radius: 5px; background: #f5c34b; color: #041e42; font: inherit; font-size: 15px; font-weight: 500; cursor: pointer; transition: background-color .15s ease; }
+.auth_primary_button:hover { background: #f7ce68; }
+.auth_status { margin: 0; padding: 10px 12px; border-radius: 4px; background: #f5f3fb; color: #443297; font-size: 13px; line-height: 1.5; }
+.auth_status[hidden] { display: none; }
+.auth_switch { margin: 22px 0 0; color: #626974; font-size: 14px; text-align: center; }
+.auth_switch a { color: #443297; font-weight: 500; text-decoration: none; }
+.auth_divider { margin: 20px 0; display: flex; align-items: center; gap: 14px; color: #858b95; font-size: 13px; }
+.auth_divider::before, .auth_divider::after { height: 1px; flex: 1; background: #e7e8eb; content: ""; }
+.auth_social { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 14px; }
+.auth_social_button { min-height: 46px; display: grid; place-items: center; border: 1px solid #e2e5e9; border-radius: 5px; background: #fff; color: #041e42; font-size: 16px; cursor: pointer; }
+.auth_social_button:hover { border-color: #443297; background: #faf9fd; }
+.auth_social_button.auth_google { color: #db4437; }
+.auth_body button:focus-visible, .auth_body a:focus-visible, .auth_body input:focus-visible { outline: 3px solid #443297; outline-offset: 2px; }
+@media (max-width: 600px) {
+    .auth_page { padding: 18px 14px; }
+    .auth_card, .auth_card_register { min-height: 0; padding: 30px 22px 26px; }
+    .auth_head { margin-bottom: 22px; }
+    .auth_head h1 { font-size: 21px; }
+    .auth_form { gap: 15px; }
+    .auth_switch { margin-top: 20px; }
+    .auth_divider { margin: 17px 0; }
+    .auth_social { gap: 9px; }
+}
+@media (prefers-reduced-motion: reduce) {
+    .auth_primary_button { transition: none; }
+}

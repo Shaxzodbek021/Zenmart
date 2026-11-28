@@ -1,0 +1,80 @@
+/* About page based on the Zenmart About artboard. */
+.about_page { color: #041e42; font-family: "Jost", sans-serif; padding-bottom: 82px; }
+.about_page *, .about_page *::before, .about_page *::after { box-sizing: border-box; }
+.about_breadcrumb.container { width: min(1320px, calc(100% - 48px)); margin: 26px auto 0; display: flex; align-items: center; gap: 11px; color: #626974; font-size: 14px; }
+.about_breadcrumb a { color: #626974; }
+.about_breadcrumb span:last-child { color: #041e42; }
+.about_intro.container, .about_team.container, .about_benefits.container { width: min(1320px, calc(100% - 48px)); display: block; }
+.about_intro.container { margin: 30px auto 0; }
+.about_gallery { height: 430px; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 18px; overflow: hidden; }
+.about_gallery > img, .about_gallery .gallery_stack img { width: 100%; height: 100%; display: block; object-fit: cover; }
+.about_gallery .gallery_tall { min-height: 0; }
+.gallery_stack { min-height: 0; display: grid; grid-template-rows: repeat(2, minmax(0, 1fr)); gap: 18px; }
+.about_store_copy { max-width: 1120px; margin: 38px auto 0; }
+.about_store_copy h1 { margin: 0 0 14px; color: #041e42; font-size: 25px; font-weight: 500; }
+.about_store_copy p { margin: 0 0 12px; color: #626974; font-size: 14px; line-height: 1.8; }
+.about_values { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 48px; max-width: 1120px; margin: 32px auto 0; padding-bottom: 34px; border-bottom: 1px solid #e7e8eb; }
+.about_values h2 { margin: 0 0 10px; color: #041e42; font-size: 17px; font-weight: 500; }
+.about_values p { margin: 0; color: #626974; font-size: 13px; line-height: 1.7; }
+.about_reach { margin-top: 35px; padding: 28px 0 30px; background: #f3f5f6; }
+.about_reach .container { width: min(1120px, calc(100% - 48px)); margin: 0 auto; display: block; }
+.about_reach h2, .about_team h2, .about_benefits h2 { margin: 0 0 24px; color: #041e42; font-size: 21px; font-weight: 500; }
+.reach_stats { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 22px; }
+.reach_stats > div { display: flex; flex-direction: column; gap: 5px; }
+.reach_stats strong { color: #041e42; font-size: 29px; font-weight: 500; line-height: 1.15; }
+.reach_stats span { color: #626974; font-size: 12px; }
+.about_team.container { margin: 38px auto 0; }
+.leader_grid { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 22px; }
+.leader_card { min-width: 0; }
+.leader_card img { width: 100%; aspect-ratio: .94; display: block; object-fit: cover; }
+.leader_card h3 { margin: 11px 0 3px; color: #041e42; font-size: 15px; font-weight: 500; }
+.leader_card p { margin: 0; color: #626974; font-size: 12px; }
+.about_benefits.container { margin: 38px auto 0; text-align: center; }
+.about_benefits h2 { margin-bottom: 24px; text-align: left; }
+.benefit_grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 26px; }
+.benefit_grid article { min-height: 155px; padding: 19px 20px; border: 1px solid #e7e8eb; border-radius: 4px; background: #fff; text-align: center; }
+.benefit_grid img { width: 30px; height: 30px; object-fit: contain; }
+.benefit_grid h3 { margin: 10px 0 5px; color: #041e42; font-size: 15px; font-weight: 500; }
+.benefit_grid p { max-width: 280px; margin: 0 auto; color: #626974; font-size: 12px; line-height: 1.55; }
+.about_shop_button { min-height: 42px; margin: 22px auto 0; padding: 0 20px; display: inline-flex; align-items: center; justify-content: center; border: 1px solid #f5c34b; border-radius: 4px; background: #f5c34b; color: #041e42; font-size: 14px; font-weight: 500; text-decoration: none; }
+.about_page a:focus-visible { outline: 3px solid #443297; outline-offset: 2px; }
+.footer_frame { width: 100%; min-height: 390px; }
+.footer_frame > .container { width: min(1320px, calc(100% - 48px)); }
+.footer_frame .footer_top { display: grid; grid-template-columns: 1.2fr 1fr 1fr .8fr 1.2fr; gap: 24px; align-items: start; }
+.footer_frame .footer_contact_box, .footer_frame .footer_support_box, .footer_frame .footer_media_box { min-width: 0; margin-left: 0; }
+.footer_frame .footer_media_main .card_box { display: flex; flex-wrap: wrap; gap: 8px; margin-right: 0; }
+.footer_frame .footer_media_main .card_box img { max-width: 36px; height: auto; margin-right: 0; object-fit: contain; }
+.footer_frame .footer_bottom { margin-top: 54px; }
+@media (max-width: 1000px) {
+    .about_gallery { height: 360px; gap: 12px; }
+    .gallery_stack { gap: 12px; }
+    .leader_grid { gap: 16px; }
+    .footer_frame .footer_top { grid-template-columns: repeat(3, minmax(0, 1fr)); row-gap: 34px; }
+    .footer_frame .footer_bottom { margin-top: 40px; }
+}
+@media (max-width: 680px) {
+    .about_page { padding-bottom: 54px; }
+    .about_breadcrumb.container, .about_intro.container, .about_team.container, .about_benefits.container { width: calc(100% - 32px); }
+    .about_intro.container { margin-top: 22px; }
+    .about_gallery { height: 250px; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; }
+    .gallery_stack { gap: 10px; }
+    .about_store_copy { margin-top: 26px; }
+    .about_store_copy h1 { font-size: 22px; }
+    .about_values { grid-template-columns: 1fr; gap: 20px; margin-top: 24px; }
+    .about_reach { margin-top: 27px; padding: 25px 0; }
+    .about_reach .container { width: calc(100% - 32px); }
+    .reach_stats { grid-template-columns: repeat(2, minmax(0, 1fr)); row-gap: 23px; }
+    .reach_stats strong { font-size: 25px; }
+    .about_team.container, .about_benefits.container { margin-top: 30px; }
+    .leader_grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 22px 14px; }
+    .benefit_grid { grid-template-columns: 1fr; gap: 12px; }
+    .benefit_grid article { min-height: 130px; }
+    .footer_frame { min-height: 0; padding: 48px 0 20px; }
+    .footer_frame > .container { width: calc(100% - 32px); }
+    .footer_frame .footer_top { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 28px 18px; }
+    .footer_frame .footer_contact_box { grid-column: 1 / -1; }
+    .footer_frame .footer_contact_main div { margin-left: 16px; }
+    .footer_frame .footer_bottom { margin-top: 32px; }
+    .footer_frame .footer_bottom .footer_main, .footer_frame .footer_bottom .footer_bottom_left, .footer_frame .footer_bottom_right { width: 100%; flex-wrap: wrap; gap: 12px; }
+    .footer_frame .footer_bottom .footer_bottom_left span[style], .footer_frame .footer_bottom_right .footer_select_box[style] { margin-left: 0 !important; }
+}

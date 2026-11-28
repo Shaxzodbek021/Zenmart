@@ -176,11 +176,13 @@
 .container .product_content_box{
     padding: 5px 22px;
     width: 100%;
-    height: auto;
+    min-height: 172px;
+    flex: 0 0 172px;
     box-sizing: border-box;
 }
 
 .container .product_content_box .product_title{
+    display: block;
     color: rgba(98, 105, 116, 1);
     font-family: "Jost";
     font-style: normal;
@@ -192,8 +194,12 @@
 }
 
 .container .product_content_box .product_desc{
-    margin-top: 7px;
+    display: -webkit-box;
+    margin: 7px 0 16px;
     height: 56px;
+    overflow: hidden;
+    -webkit-box-orient: vertical;
+    -webkit-line-clamp: 2;
     color: rgba(4, 30, 66, 1);
 
     font-family: "Jost";
@@ -205,14 +211,21 @@
     }
 
 .container .product_content_box .review_box{
-        margin-top: 7px;
+        min-height: 22px;
+        margin-top: 0;
+        gap: 5px;
         display: flex;
         flex-direction: row;
+        flex-wrap: nowrap;
         align-items: center;
+        white-space: nowrap;
     }
 
   .container .review_box img{
-        margin-right: 5px;
+        width: 12px;
+        height: 10px;
+        flex: 0 0 12px;
+        margin-right: 0;
     }
     
    .container .review_box span{

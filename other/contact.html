@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Contact Zenmart customer support about products, orders, returns, and store locations.">
+    <title>Zenmart - Contact Us</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" referrerpolicy="no-referrer">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Jost:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../public/css/command.css">
+    <link rel="stylesheet" href="../public/css/contact.css">
+    <link rel="stylesheet" href="../public/css/footer.css">
+</head>
+<body>
+<header class="navbar_frame">
+        <div class="container">
+            <div class="navbartop">
+                <a href="../index.html" aria-label="Zenmart home">
+                    <img src="../public/images/icons/logo.png" alt="Zenmart">
+                </a>
+                <div class="nav_search_frame">
+                    <div class="search_box">
+                        <div class="category_list">
+                            <select aria-label="Search category">
+                                <option value="all" selected>All Categories</option>
+                                <option value="computer">Computer</option>
+                            </select>
+                        </div>
+                        <input type="search" placeholder="Search products…" aria-label="Search products">
+                    </div>
+                    <button class="search_icon_box" type="button" aria-label="Search">
+                        <img src="../public/images/icons/search.svg" alt="">
+                    </button>
+                </div>
+
+                <div class="nav_top_menu">
+                    <a href="../Mypage/index.html" class="top_menu_box">
+                        <span class="box_icon_box"><img src="../public/images/icons/heart.svg" alt=""></span>
+                        <span class="box_info_box"><span>Wishlist</span><strong>My Items</strong></span>
+                    </a>
+                    <a href="../other/login.html" class="top_menu_box">
+                        <span class="box_icon_box"><img src="../public/images/icons/profile.svg" alt=""></span>
+                        <span class="box_info_box"><span>Sign In</span><strong>Account</strong></span>
+                    </a>
+                    <a href="../Order/card.html" class="top_menu_box" aria-label="Shopping cart">
+                        <span class="box_icon_box">
+                            <span class="basket_count" id="navBasketCount">0</span>
+                            <img src="../public/images/icons/shopping-cart.svg" alt="">
+                        </span>
+                        <span class="box_info_box"><span id="navBasketTotal">$0.00</span><strong>Total</strong></span>
+                    </a>
+                </div>
+            </div>
+
+            <div class="navbarbott">
+                <div class="navbar_bot_menu_box">
+                    <div class="browse_box">
+                        <img src="../public/images/icons/browse.svg" alt="">
+                        <span>Browse Categories</span>
+                    </div>
+                    <nav class="navbar_route_menu" aria-label="Main navigation">
+                        <a href="../index.html">Home</a>
+                        <a href="../Product/all.html">Shop</a>
+                        <a href="../Order/card.html">Cart</a>
+                        <a href="../other/about.html">About</a>
+                        <a href="../other/contact.html" aria-current="page">Contact</a>
+                    </nav>
+                    <div class="sorting_menu">
+                        <span>Deal of the Day</span>
+                        <span>Hot Deals</span>
+                        <span>Best Sellers</span>
+                        <span>New Arrivals</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </header>
+<main class="contact_page">
+    <div class="contact_map" aria-hidden="true"><img src="../public/images/other/contact-map.jpg" alt=""></div>
+    <section class="contact_get_in contact_content container" aria-labelledby="contactTitle">
+        <div class="contact_info">
+            <span class="contact_eyebrow">CONTACT US</span>
+            <h1 id="contactTitle">Get in touch with us today</h1>
+            <p class="contact_intro">Have a question about a product or your order? Our customer support team is here to help you find the right answer.</p>
+            <h2>Contact information</h2>
+            <div class="contact_channels">
+                <a class="contact_channel" href="tel:+11234567890"><img src="../public/images/icons/phone-call.svg" alt=""><span><strong>Monday to Friday, 09am–7pm</strong><small>+(1) 123 456 7890</small></span></a>
+                <a class="contact_channel" href="mailto:support@zenmart.com"><img src="../public/images/icons/email.svg" alt=""><span><strong>Need help with your order?</strong><small>support@zenmart.com</small></span></a>
+            </div>
+            <div class="contact_social"><span>Follow us</span><span class="contact_social_icon" role="img" aria-label="Facebook"><i class="fa-brands fa-facebook-f" aria-hidden="true"></i></span><span class="contact_social_icon" role="img" aria-label="Twitter"><i class="fa-brands fa-twitter" aria-hidden="true"></i></span><span class="contact_social_icon" role="img" aria-label="Instagram"><i class="fa-brands fa-instagram" aria-hidden="true"></i></span><span class="contact_social_icon" role="img" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in" aria-hidden="true"></i></span></div>
+        </div>
+        <form class="contact_form" id="contactForm">
+            <h2>Send us a message</h2>
+            <div class="contact_fields">
+                <div class="contact_field"><label for="contactName">Name <span>*</span></label><input id="contactName" name="name" autocomplete="name" placeholder="Your name" required></div>
+                <div class="contact_field"><label for="contactEmail">Email <span>*</span></label><input id="contactEmail" name="email" type="email" autocomplete="email" placeholder="Your email" required></div>
+                <div class="contact_field"><label for="contactMessage">Message <span>*</span></label><textarea id="contactMessage" name="message" rows="5" placeholder="Type your message here" required></textarea></div>
+            </div>
+            <button class="contact_submit" type="submit">Send Message <span aria-hidden="true">→</span></button>
+            <p class="contact_form_note" id="contactFormNote" role="status" aria-live="polite" hidden></p>
+        </form>
+    </section>
+    <section class="contact_offices container" aria-labelledby="officesTitle">
+        <div class="office_intro"><span class="contact_eyebrow">OUR LOCATIONS</span><h2 id="officesTitle">Come and visit one of our offices around the world</h2><p>Our teams are ready to help with product questions, orders, and customer support.</p></div>
+        <div class="office_grid">
+            <article><h3>London Shop</h3><p>Customer support and product advice</p><a href="mailto:support@zenmart.com">support@zenmart.com</a></article>
+            <article><h3>New York Shop</h3><p>Customer support and product advice</p><a href="tel:+11234567890">+(1) 123 456 7890</a></article>
+            <article><h3>Istanbul Shop</h3><p>Customer support and product advice</p><a href="mailto:support@zenmart.com">support@zenmart.com</a></article>
+            <article><h3>Paris Shop</h3><p>Customer support and product advice</p><a href="tel:+11234567890">+(1) 123 456 7890</a></article>
+        </div>
+    </section>
+    <section class="contact_faq container" aria-labelledby="faqTitle">
+        <header><span class="contact_eyebrow">CUSTOMER SUPPORT</span><h2 id="faqTitle">Frequently Asked Questions</h2></header>
+        <div class="contact_faq_list">
+            <details><summary>What is the return policy?</summary><p>Contact our support team with your order details and we’ll help you understand the available return options.</p></details>
+            <details><summary>Do you have any local branches?</summary><p>See our office locations above or contact us to find the support option that works best for you.</p></details>
+            <details><summary>What do I need to place an order?</summary><p>Choose your products, add them to your cart, and follow the checkout steps to complete your order.</p></details>
+            <details><summary>Do you have iOS and Android apps?</summary><p>For help with mobile shopping, reach our customer support team by phone or email.</p></details>
+            <details><summary>How can I create an account?</summary><p>Use the Account link in the top navigation and follow the sign-up steps.</p></details>
+        </div>
+    </section>
+</main>
+<footer class="footer_frame">
+    <div class="container">
+        <div class="footer_top">
+            <div class="footer_contact_box">
+                <span class="footer_contact_title">Contact Us</span>
+                <div class="footer_contact_main">
+                    <img src="../public/images/icons/phone-call.svg" alt="">
+                    <div><strong>Monday-Friday: 08am-9pm</strong><span>+(1) 123 456 7890</span></div>
+                </div>
+                <div class="footer_contact_main">
+                    <img src="../public/images/icons/email.svg" alt="">
+                    <div><strong>Need help with your order?</strong><span>support@zenmart.com</span></div>
+                </div>
+            </div>
+            <div class="footer_support_box">
+                <span class="footer_contact_title">Customer Support</span>
+                <a href="./contact.html">Contact Us</a>
+                <a href="./contact.html">Help Centre</a>
+                <a href="../Order/card.html">Returns &amp; Exchanges</a>
+                <a href="./about.html">About Zenmart</a>
+                <a href="./about.html">Gift Card</a>
+            </div>
+            <div class="footer_support_box">
+                <span class="footer_contact_title">Services</span>
+                <a href="./about.html">Geek Squad</a>
+                <a href="./about.html">In-Home Advisor</a>
+                <a href="./about.html">Trade-In Program</a>
+                <a href="./about.html">Electronics Recycling</a>
+                <a href="./about.html">Best Buy Health</a>
+            </div>
+            <div class="footer_media_box">
+                <div class="footer_media_main">
+                    <span class="footer_contact_title">Follow us</span>
+                    <div>
+                        <i class="fa-brands fa-facebook" aria-hidden="true"></i>
+                        <i class="fa-brands fa-twitter" aria-hidden="true"></i>
+                        <i class="fa-brands fa-instagram" aria-hidden="true"></i>
+                        <i class="fa-brands fa-linkedin" aria-hidden="true"></i>
+                    </div>
+                </div>
+                <div class="footer_media_main">
+                    <span class="footer_contact_title">Mobile Apps</span>
+                    <div class="mobile_app_box"><i class="fa-brands fa-apple" aria-hidden="true"></i><span>iOS App</span></div>
+                    <div class="mobile_app_box"><i class="fa-brands fa-android" aria-hidden="true"></i><span>Android App</span></div>
+                </div>
+            </div>
+            <div class="footer_media_box">
+                <div class="footer_media_main">
+                    <span class="footer_contact_title">We Accept</span>
+                    <div class="card_box">
+                        <img src="../public/images/icons/visa.png" alt="Visa">
+                        <img src="../public/images/icons/master_card.png" alt="Mastercard">
+                        <img src="../public/images/icons/apple_pay.png" alt="Apple Pay">
+                        <img src="../public/images/icons/dicvover.png" alt="Discover">
+                        <img src="../public/images/icons/paypal.png" alt="PayPal">
+                        <img src="../public/images/icons/amex.png" alt="American Express">
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="footer_bottom">
+            <div class="footer_main">
+                <div class="footer_bottom_left">
+                    <span>© 2022 Zenmart. All Rights Reserved</span>
+                    <span>Privacy · Terms · Sitemap</span>
+                </div>
+                <div class="footer_bottom_right">
+                    <div class="footer_select_box"><span>Currency</span><select name="currency" aria-label="Currency"><option value="usd" selected>USD</option></select></div>
+                    <div class="footer_select_box"><span>Language</span><select name="language" aria-label="Language"><option value="en" selected>English</option></select></div>
+                </div>
+            </div>
+        </div>
+    </div>
+</footer>
+
+<script>
+(() => {
+    const form = document.getElementById('contactForm');
+    const note = document.getElementById('contactFormNote');
+    form.addEventListener('submit', (event) => {
+        event.preventDefault();
+        if (!form.reportValidity()) return;
+        note.hidden = false;
+        note.textContent = 'This contact form is a design preview and is not connected to message delivery yet. Please email support@zenmart.com.';
+    });
+})();
+</script>
+</body>
+</html>

@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Sign in to your Zenmart account.">
+    <title>Zenmart - Sign In</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Jost:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" referrerpolicy="no-referrer">
+    <link rel="stylesheet" href="../public/css/auth.css">
+    <script src="../public/js/auth.js" defer></script>
+</head>
+<body class="auth_body">
+    <main class="auth_page">
+        <section class="auth_card auth_card_login" aria-labelledby="authTitle">
+            <div class="auth_head">
+                <h1 id="authTitle">Sign in</h1>
+            </div>
+            <form class="auth_form" id="loginForm" data-auth-form data-preview-message="Sign-in is not connected in this preview. Your details were not submitted.">
+                <div class="auth_field">
+                    <label for="loginIdentity">Email or phone number</label>
+                    <input id="loginIdentity" name="identity" type="text" autocomplete="username" placeholder="Enter your email or phone number" required>
+                </div>
+                <div class="auth_field">
+                    <label for="loginPassword">Password</label>
+                    <input id="loginPassword" name="password" type="password" autocomplete="current-password" placeholder="Enter your password" required>
+                </div>
+                <div class="auth_form_options">
+                    <label class="auth_check" for="rememberMe"><input id="rememberMe" name="rememberMe" type="checkbox"><span>Remember me</span></label>
+                    <button class="auth_link_button" type="button" data-auth-action="reset">Lost your password?</button>
+                </div>
+                <button class="auth_primary_button" type="submit">Login</button>
+                <p class="auth_status" data-auth-status role="status" aria-live="polite" hidden></p>
+            </form>
+            <p class="auth_switch">Don't have an account? <a href="./signup.html">Create account</a></p>
+            <div class="auth_divider"><span>or</span></div>
+            <div class="auth_social" aria-label="Other sign-in options">
+                <button type="button" class="auth_social_button" data-auth-action="social" aria-label="Continue with Facebook"><i class="fa-brands fa-facebook-f" aria-hidden="true"></i></button>
+                <button type="button" class="auth_social_button auth_google" data-auth-action="social" aria-label="Continue with Google"><i class="fa-brands fa-google" aria-hidden="true"></i></button>
+                <button type="button" class="auth_social_button" data-auth-action="social" aria-label="Continue with Apple"><i class="fa-brands fa-apple" aria-hidden="true"></i></button>
+                <button type="button" class="auth_social_button" data-auth-action="social" aria-label="Continue with Twitter"><i class="fa-brands fa-twitter" aria-hidden="true"></i></button>
+            </div>
+        </section>
+    </main>
+</body>
+</html>

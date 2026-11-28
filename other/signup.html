@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Create a Zenmart account.">
+    <title>Zenmart - Create Account</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Jost:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" referrerpolicy="no-referrer">
+    <link rel="stylesheet" href="../public/css/auth.css">
+    <script src="../public/js/auth.js" defer></script>
+</head>
+<body class="auth_body">
+    <main class="auth_page">
+        <section class="auth_card auth_card_register" aria-labelledby="authTitle">
+            <div class="auth_head">
+                <h1 id="authTitle">Create your account</h1>
+            </div>
+            <form class="auth_form" id="registerForm" data-auth-form data-preview-message="Account registration is not connected in this preview. Your details were not saved or submitted.">
+                <div class="auth_field">
+                    <label for="registerFirstName">First name</label>
+                    <input id="registerFirstName" name="firstName" type="text" autocomplete="given-name" placeholder="First name" required>
+                </div>
+                <div class="auth_field">
+                    <label for="registerLastName">Last name</label>
+                    <input id="registerLastName" name="lastName" type="text" autocomplete="family-name" placeholder="Last name" required>
+                </div>
+                <div class="auth_field">
+                    <label for="registerEmail">Email</label>
+                    <input id="registerEmail" name="email" type="email" autocomplete="email" placeholder="Email address" required>
+                </div>
+                <div class="auth_field">
+                    <label for="registerPassword">Password</label>
+                    <input id="registerPassword" name="password" type="password" autocomplete="new-password" minlength="8" placeholder="At least 8 characters" required>
+                </div>
+                <button class="auth_primary_button" type="submit">Create account</button>
+                <p class="auth_status" data-auth-status role="status" aria-live="polite" hidden></p>
+            </form>
+            <p class="auth_switch">Already have an account? <a href="./login.html">Sign in</a></p>
+            <div class="auth_divider"><span>or</span></div>
+            <div class="auth_social" aria-label="Other registration options">
+                <button type="button" class="auth_social_button" data-auth-action="social" aria-label="Continue with Facebook"><i class="fa-brands fa-facebook-f" aria-hidden="true"></i></button>
+                <button type="button" class="auth_social_button auth_google" data-auth-action="social" aria-label="Continue with Google"><i class="fa-brands fa-google" aria-hidden="true"></i></button>
+                <button type="button" class="auth_social_button" data-auth-action="social" aria-label="Continue with Apple"><i class="fa-brands fa-apple" aria-hidden="true"></i></button>
+                <button type="button" class="auth_social_button" data-auth-action="social" aria-label="Continue with Twitter"><i class="fa-brands fa-twitter" aria-hidden="true"></i></button>
+            </div>
+        </section>
+    </main>
+</body>
+</html>

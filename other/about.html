@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Learn about Zenmart, our values, our team, and the service we provide.">
+    <title>Zenmart - About Us</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" referrerpolicy="no-referrer">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Jost:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../public/css/command.css">
+    <link rel="stylesheet" href="../public/css/about.css">
+    <link rel="stylesheet" href="../public/css/footer.css">
+</head>
+<body>
+<header class="navbar_frame">
+        <div class="container">
+            <div class="navbartop">
+                <a href="../index.html" aria-label="Zenmart home">
+                    <img src="../public/images/icons/logo.png" alt="Zenmart">
+                </a>
+                <div class="nav_search_frame">
+                    <div class="search_box">
+                        <div class="category_list">
+                            <select aria-label="Search category">
+                                <option value="all" selected>All Categories</option>
+                                <option value="computer">Computer</option>
+                            </select>
+                        </div>
+                        <input type="search" placeholder="Search products…" aria-label="Search products">
+                    </div>
+                    <button class="search_icon_box" type="button" aria-label="Search">
+                        <img src="../public/images/icons/search.svg" alt="">
+                    </button>
+                </div>
+
+                <div class="nav_top_menu">
+                    <a href="../Mypage/index.html" class="top_menu_box">
+                        <span class="box_icon_box"><img src="../public/images/icons/heart.svg" alt=""></span>
+                        <span class="box_info_box"><span>Wishlist</span><strong>My Items</strong></span>
+                    </a>
+                    <a href="../other/login.html" class="top_menu_box">
+                        <span class="box_icon_box"><img src="../public/images/icons/profile.svg" alt=""></span>
+                        <span class="box_info_box"><span>Sign In</span><strong>Account</strong></span>
+                    </a>
+                    <a href="../Order/card.html" class="top_menu_box" aria-label="Shopping cart">
+                        <span class="box_icon_box">
+                            <span class="basket_count" id="navBasketCount">0</span>
+                            <img src="../public/images/icons/shopping-cart.svg" alt="">
+                        </span>
+                        <span class="box_info_box"><span id="navBasketTotal">$0.00</span><strong>Total</strong></span>
+                    </a>
+                </div>
+            </div>
+
+            <div class="navbarbott">
+                <div class="navbar_bot_menu_box">
+                    <div class="browse_box">
+                        <img src="../public/images/icons/browse.svg" alt="">
+                        <span>Browse Categories</span>
+                    </div>
+                    <nav class="navbar_route_menu" aria-label="Main navigation">
+                        <a href="../index.html">Home</a>
+                        <a href="../Product/all.html">Shop</a>
+                        <a href="../Order/card.html">Cart</a>
+                        <a href="../other/about.html">About</a>
+                        <a href="../other/contact.html">Contact</a>
+                    </nav>
+                    <div class="sorting_menu">
+                        <span>Deal of the Day</span>
+                        <span>Hot Deals</span>
+                        <span>Best Sellers</span>
+                        <span>New Arrivals</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </header>
+<main class="about_page">
+    <div class="about_breadcrumb container"><a href="../index.html">Home</a><span>/</span><span aria-current="page">About Us</span></div>
+    <section class="about_intro container" aria-labelledby="aboutTitle">
+        <div class="about_gallery" aria-label="Technology and everyday life">
+            <img class="gallery_tall" src="../public/images/other/header1.png" alt="Customer exploring virtual reality technology">
+            <div class="gallery_stack"><img src="../public/images/other/header2.png" alt="Customer using smart home products"><img src="../public/images/other/header3.png" alt="Customer enjoying a gaming setup"></div>
+            <img class="gallery_tall" src="../public/images/other/header4.png" alt="Customer comparing technology in a store">
+            <div class="gallery_stack"><img src="../public/images/other/header5.png" alt="Smart home climate controls"><img src="../public/images/other/header6.png" alt="Robot vacuum in a modern home"></div>
+        </div>
+        <div class="about_store_copy">
+            <h1 id="aboutTitle">About Our Store</h1>
+            <p>At Zenmart, we bring together the technology and everyday essentials that make life a little easier. Our store is built around a simple idea: finding the right product should feel clear, convenient, and personal.</p>
+            <p>From computers and home electronics to smart devices and accessories, we carefully curate products for work, entertainment, and home. Our team is here to help you compare options, make confident choices, and get support when you need it.</p>
+            <p>We keep improving the way we serve our customers, with a focus on useful advice, dependable products, and a shopping experience that puts people first.</p>
+        </div>
+        <div class="about_values">
+            <article><h2>Our Mission</h2><p>Make trusted technology easy to discover and accessible to every customer through thoughtful service and a carefully selected range.</p></article>
+            <article><h2>Our Vision</h2><p>Be the store people return to for honest guidance, reliable products, and support that continues beyond checkout.</p></article>
+        </div>
+    </section>
+
+    <section class="about_reach" aria-labelledby="reachTitle">
+        <div class="container">
+            <h2 id="reachTitle">We Reached So Far</h2>
+            <div class="reach_stats">
+                <div><strong>120+</strong><span>Countries served</span></div>
+                <div><strong>15M</strong><span>Products delivered</span></div>
+                <div><strong>200K</strong><span>Happy customers</span></div>
+                <div><strong>300+</strong><span>Team members</span></div>
+            </div>
+        </div>
+    </section>
+
+    <section class="about_team container" aria-labelledby="teamTitle">
+        <h2 id="teamTitle">Meet Our Leaders</h2>
+        <div class="leader_grid">
+            <article class="leader_card"><img src="../public/images/other/header2.png" alt=""><h3>Laura Davis</h3><p>Chief Executive Officer</p></article>
+            <article class="leader_card"><img src="../public/images/other/header4.png" alt=""><h3>Thomas White</h3><p>Head of Operations</p></article>
+            <article class="leader_card"><img src="../public/images/other/header1.png" alt=""><h3>Fawza Patel</h3><p>Product Director</p></article>
+            <article class="leader_card"><img src="../public/images/other/header5.png" alt=""><h3>Jon Turner</h3><p>Customer Experience</p></article>
+        </div>
+    </section>
+
+    <section class="about_benefits container" aria-labelledby="benefitsTitle">
+        <h2 id="benefitsTitle">Why Should You Choose Us</h2>
+        <div class="benefit_grid">
+            <article><img src="../public/images/icons/money_guarantee.svg" alt=""><h3>Buyer Guarantee</h3><p>Shop with confidence and get help from our customer care team.</p></article>
+            <article><img src="../public/images/icons/truck.svg" alt=""><h3>Free Shipping</h3><p>Enjoy free delivery on qualifying orders, with clear updates along the way.</p></article>
+            <article><img src="../public/images/icons/payment.svg" alt=""><h3>Flexible Payment</h3><p>Choose a convenient payment method when you complete your order.</p></article>
+        </div>
+        <a class="about_shop_button" href="../Product/all.html">Explore Our Products</a>
+    </section>
+</main>
+<footer class="footer_frame">
+    <div class="container">
+        <div class="footer_top">
+            <div class="footer_contact_box">
+                <span class="footer_contact_title">Contact Us</span>
+                <div class="footer_contact_main">
+                    <img src="../public/images/icons/phone-call.svg" alt="">
+                    <div><strong>Monday-Friday: 08am-9pm</strong><span>+(1) 123 456 7890</span></div>
+                </div>
+                <div class="footer_contact_main">
+                    <img src="../public/images/icons/email.svg" alt="">
+                    <div><strong>Need help with your order?</strong><span>support@zenmart.com</span></div>
+                </div>
+            </div>
+            <div class="footer_support_box">
+                <span class="footer_contact_title">Customer Support</span>
+                <a href="./contact.html">Contact Us</a>
+                <a href="./contact.html">Help Centre</a>
+                <a href="../Order/card.html">Returns &amp; Exchanges</a>
+                <a href="./about.html">About Zenmart</a>
+                <a href="./about.html">Gift Card</a>
+            </div>
+            <div class="footer_support_box">
+                <span class="footer_contact_title">Services</span>
+                <a href="./about.html">Geek Squad</a>
+                <a href="./about.html">In-Home Advisor</a>
+                <a href="./about.html">Trade-In Program</a>
+                <a href="./about.html">Electronics Recycling</a>
+                <a href="./about.html">Best Buy Health</a>
+            </div>
+            <div class="footer_media_box">
+                <div class="footer_media_main">
+                    <span class="footer_contact_title">Follow us</span>
+                    <div>
+                        <i class="fa-brands fa-facebook" aria-hidden="true"></i>
+                        <i class="fa-brands fa-twitter" aria-hidden="true"></i>
+                        <i class="fa-brands fa-instagram" aria-hidden="true"></i>
+                        <i class="fa-brands fa-linkedin" aria-hidden="true"></i>
+                    </div>
+                </div>
+                <div class="footer_media_main">
+                    <span class="footer_contact_title">Mobile Apps</span>
+                    <div class="mobile_app_box"><i class="fa-brands fa-apple" aria-hidden="true"></i><span>iOS App</span></div>
+                    <div class="mobile_app_box"><i class="fa-brands fa-android" aria-hidden="true"></i><span>Android App</span></div>
+                </div>
+            </div>
+            <div class="footer_media_box">
+                <div class="footer_media_main">
+                    <span class="footer_contact_title">We Accept</span>
+                    <div class="card_box">
+                        <img src="../public/images/icons/visa.png" alt="Visa">
+                        <img src="../public/images/icons/master_card.png" alt="Mastercard">
+                        <img src="../public/images/icons/apple_pay.png" alt="Apple Pay">
+                        <img src="../public/images/icons/dicvover.png" alt="Discover">
+                        <img src="../public/images/icons/paypal.png" alt="PayPal">
+                        <img src="../public/images/icons/amex.png" alt="American Express">
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="footer_bottom">
+            <div class="footer_main">
+                <div class="footer_bottom_left">
+                    <span>© 2022 Zenmart. All Rights Reserved</span>
+                    <span>Privacy · Terms · Sitemap</span>
+                </div>
+                <div class="footer_bottom_right">
+                    <div class="footer_select_box"><span>Currency</span><select name="currency" aria-label="Currency"><option value="usd" selected>USD</option></select></div>
+                    <div class="footer_select_box"><span>Language</span><select name="language" aria-label="Language"><option value="en" selected>English</option></select></div>
+                </div>
+            </div>
+        </div>
+    </div>
+</footer>
+</body>
+</html>

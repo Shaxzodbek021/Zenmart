@@ -1,0 +1,311 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Enter your billing and shipping details to complete your Zenmart order.">
+    <title>Zenmart - Checkout</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" referrerpolicy="no-referrer">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Jost:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../public/css/command.css">
+    <link rel="stylesheet" href="../public/css/checkout.css">
+    <link rel="stylesheet" href="../public/css/footer.css">
+</head>
+<body>
+<header class="navbar_frame">
+        <div class="container">
+            <div class="navbartop">
+                <a href="../index.html" aria-label="Zenmart home">
+                    <img src="../public/images/icons/logo.png" alt="Zenmart">
+                </a>
+                <div class="nav_search_frame">
+                    <div class="search_box">
+                        <div class="category_list">
+                            <select aria-label="Search category">
+                                <option value="all" selected>All Categories</option>
+                                <option value="computer">Computer</option>
+                            </select>
+                        </div>
+                        <input type="search" placeholder="Search products…" aria-label="Search products">
+                    </div>
+                    <button class="search_icon_box" type="button" aria-label="Search">
+                        <img src="../public/images/icons/search.svg" alt="">
+                    </button>
+                </div>
+
+                <div class="nav_top_menu">
+                    <a href="../Mypage/index.html" class="top_menu_box">
+                        <span class="box_icon_box"><img src="../public/images/icons/heart.svg" alt=""></span>
+                        <span class="box_info_box"><span>Wishlist</span><strong>My Items</strong></span>
+                    </a>
+                    <a href="../other/login.html" class="top_menu_box">
+                        <span class="box_icon_box"><img src="../public/images/icons/profile.svg" alt=""></span>
+                        <span class="box_info_box"><span>Sign In</span><strong>Account</strong></span>
+                    </a>
+                    <a href="./card.html" class="top_menu_box" aria-label="Shopping cart">
+                        <span class="box_icon_box">
+                            <span class="basket_count" id="navBasketCount">0</span>
+                            <img src="../public/images/icons/shopping-cart.svg" alt="">
+                        </span>
+                        <span class="box_info_box"><span id="navBasketTotal">$0.00</span><strong>Total</strong></span>
+                    </a>
+                </div>
+            </div>
+
+            <div class="navbarbott">
+                <div class="navbar_bot_menu_box">
+                    <div class="browse_box">
+                        <img src="../public/images/icons/browse.svg" alt="">
+                        <span>Browse Categories</span>
+                    </div>
+                    <nav class="navbar_route_menu" aria-label="Main navigation">
+                        <a href="../index.html">Home</a>
+                        <a href="../Product/all.html">Shop</a>
+                        <a href="./card.html">Cart</a>
+                        <a href="../other/about.html">About</a>
+                        <a href="../other/contact.html">Contact</a>
+                    </nav>
+                    <div class="sorting_menu">
+                        <span>Deal of the Day</span>
+                        <span>Hot Deals</span>
+                        <span>Best Sellers</span>
+                        <span>New Arrivals</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </header>
+<main class="checkout_page">
+    <div class="checkout_breadcrumb container"><a href="../index.html">Home</a><span>/</span><span aria-current="page">Checkout</span></div>
+    <section class="checkout_section container" aria-labelledby="checkoutTitle">
+        <h1 class="checkout_title" id="checkoutTitle">Checkout</h1>
+        <div class="checkout_layout">
+            <form class="checkout_form" id="checkoutForm" novalidate>
+                <section class="checkout_form_section" aria-labelledby="billingTitle">
+                    <h2 id="billingTitle">Billing details</h2>
+                    <div class="checkout_fields">
+                        <div class="checkout_field"><label for="firstName">First name <span>*</span></label><input id="firstName" name="firstName" autocomplete="given-name" required></div>
+                        <div class="checkout_field"><label for="lastName">Last name <span>*</span></label><input id="lastName" name="lastName" autocomplete="family-name" required></div>
+                        <div class="checkout_field checkout_field_full"><label for="companyName">Company name <small>(optional)</small></label><input id="companyName" name="companyName" autocomplete="organization"></div>
+                        <div class="checkout_field checkout_field_full"><label for="country">Country / Region <span>*</span></label><select id="country" name="country" autocomplete="country-name" required><option value="">Select a country / region</option><option>United States</option><option>United Kingdom</option><option>Canada</option><option>Australia</option><option>Uzbekistan</option></select></div>
+                        <div class="checkout_field checkout_field_full"><label for="streetAddress">Street address <span>*</span></label><input id="streetAddress" name="streetAddress" placeholder="House number and street name" autocomplete="address-line1" required></div>
+                        <div class="checkout_field checkout_field_full"><label for="apartment">Apartment, suite, unit <small>(optional)</small></label><input id="apartment" name="apartment" placeholder="Apartment, suite, unit, etc." autocomplete="address-line2"></div>
+                        <div class="checkout_field checkout_field_full"><label for="city">Town / City <span>*</span></label><input id="city" name="city" autocomplete="address-level2" required></div>
+                        <div class="checkout_field"><label for="state">State <span>*</span></label><select id="state" name="state" autocomplete="address-level1" required><option value="">Select a state</option><option>California</option><option>New York</option><option>Texas</option><option>Other</option></select></div>
+                        <div class="checkout_field"><label for="zipCode">ZIP Code <span>*</span></label><input id="zipCode" name="zipCode" autocomplete="postal-code" required></div>
+                        <div class="checkout_field"><label for="phone">Phone <span>*</span></label><input id="phone" name="phone" type="tel" autocomplete="tel" required></div>
+                        <div class="checkout_field"><label for="email">Email address <span>*</span></label><input id="email" name="email" type="email" autocomplete="email" required></div>
+                    </div>
+                </section>
+                <section class="checkout_form_section shipping_details" aria-labelledby="shippingTitle">
+                    <h2 id="shippingTitle">Shipping Details</h2>
+                    <label class="checkout_checkbox different_address"><input id="differentAddress" name="differentAddress" type="checkbox"><span>Ship to a different address?</span></label>
+                    <div class="different_address_fields" id="differentAddressFields" hidden>
+                        <div class="checkout_fields">
+                            <div class="checkout_field"><label for="shipFirstName">First name <span>*</span></label><input id="shipFirstName" name="shipFirstName" autocomplete="shipping given-name"></div>
+                            <div class="checkout_field"><label for="shipLastName">Last name <span>*</span></label><input id="shipLastName" name="shipLastName" autocomplete="shipping family-name"></div>
+                            <div class="checkout_field checkout_field_full"><label for="shipCountry">Country / Region <span>*</span></label><select id="shipCountry" name="shipCountry" autocomplete="shipping country-name"><option value="">Select a country / region</option><option>United States</option><option>United Kingdom</option><option>Canada</option><option>Australia</option><option>Uzbekistan</option></select></div>
+                            <div class="checkout_field checkout_field_full"><label for="shipStreet">Street address <span>*</span></label><input id="shipStreet" name="shipStreet" autocomplete="shipping address-line1"></div>
+                            <div class="checkout_field checkout_field_full"><label for="shipCity">Town / City <span>*</span></label><input id="shipCity" name="shipCity" autocomplete="shipping address-level2"></div>
+                        </div>
+                    </div>
+                    <div class="checkout_field checkout_field_full order_notes"><label for="orderNotes">Order notes <small>(optional)</small></label><textarea id="orderNotes" name="orderNotes" rows="4" placeholder="Notes about your order, e.g. special notes for delivery."></textarea></div>
+                </section>
+            </form>
+            <aside class="checkout_sidebar" aria-labelledby="orderTitle">
+                <div class="order_summary_card">
+                    <h2 id="orderTitle">Your Order</h2>
+                    <div class="order_product_head"><span>Product</span><span>Subtotal</span></div>
+                    <div class="order_products" id="orderProducts" aria-live="polite"></div>
+                    <div class="order_totals">
+                        <div><span>Sub Total</span><strong id="orderSubtotal">$0.00</strong></div>
+                        <div><span>Shipping</span><strong id="orderShipping">$0.00</strong></div>
+                        <div class="order_total"><span>Total</span><strong id="orderTotal">$0.00</strong></div>
+                    </div>
+                </div>
+                <label class="checkout_checkbox privacy_consent"><input id="privacyConsent" name="privacyConsent" type="checkbox" form="checkoutForm" required><span>Your personal data will be used to process your order, support your experience throughout this website, and for other purposes described in our <a href="../other/about.html">privacy policy</a>.</span></label>
+                <button class="place_order_button" type="submit" form="checkoutForm" id="placeOrderButton">Place Order</button>
+                <p class="checkout_notice" id="checkoutNotice" role="status" aria-live="polite"></p>
+            </aside>
+        </div>
+    </section>
+</main>
+<footer class="footer_frame">
+    <div class="container">
+        <div class="footer_top">
+            <div class="footer_contact_box">
+                <span class="footer_contact_title">Contact Us</span>
+                <div class="footer_contact_main">
+                    <img src="../public/images/icons/phone-call.svg" alt="">
+                    <div><strong>Monday-Friday: 08am-9pm</strong><span>+(1) 123 456 7890</span></div>
+                </div>
+                <div class="footer_contact_main">
+                    <img src="../public/images/icons/email.svg" alt="">
+                    <div><strong>Need help with your order?</strong><span>support@zenmart.com</span></div>
+                </div>
+            </div>
+            <div class="footer_support_box">
+                <span class="footer_contact_title">Customer Support</span>
+                <a href="../other/contact.html">Contact Us</a>
+                <a href="../other/contact.html">Help Centre</a>
+                <a href="../Order/card.html">Returns &amp; Exchanges</a>
+                <a href="../other/about.html">About Zenmart</a>
+                <a href="../other/about.html">Gift Card</a>
+            </div>
+            <div class="footer_support_box">
+                <span class="footer_contact_title">Services</span>
+                <a href="../other/about.html">Geek Squad</a>
+                <a href="../other/about.html">In-Home Advisor</a>
+                <a href="../other/about.html">Trade-In Program</a>
+                <a href="../other/about.html">Electronics Recycling</a>
+                <a href="../other/about.html">Best Buy Health</a>
+            </div>
+            <div class="footer_media_box">
+                <div class="footer_media_main">
+                    <span class="footer_contact_title">Follow us</span>
+                    <div>
+                        <i class="fa-brands fa-facebook" aria-hidden="true"></i>
+                        <i class="fa-brands fa-twitter" aria-hidden="true"></i>
+                        <i class="fa-brands fa-instagram" aria-hidden="true"></i>
+                        <i class="fa-brands fa-linkedin" aria-hidden="true"></i>
+                    </div>
+                </div>
+                <div class="footer_media_main">
+                    <span class="footer_contact_title">Mobile Apps</span>
+                    <div class="mobile_app_box"><i class="fa-brands fa-apple" aria-hidden="true"></i><span>iOS App</span></div>
+                    <div class="mobile_app_box"><i class="fa-brands fa-android" aria-hidden="true"></i><span>Android App</span></div>
+                </div>
+            </div>
+            <div class="footer_media_box">
+                <div class="footer_media_main">
+                    <span class="footer_contact_title">We Accept</span>
+                    <div class="card_box">
+                        <img src="../public/images/icons/visa.png" alt="Visa">
+                        <img src="../public/images/icons/master_card.png" alt="Mastercard">
+                        <img src="../public/images/icons/apple_pay.png" alt="Apple Pay">
+                        <img src="../public/images/icons/dicvover.png" alt="Discover">
+                        <img src="../public/images/icons/paypal.png" alt="PayPal">
+                        <img src="../public/images/icons/amex.png" alt="American Express">
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="footer_bottom">
+            <div class="footer_main">
+                <div class="footer_bottom_left">
+                    <span>© 2022 Zenmart. All Rights Reserved</span>
+                    <span>Privacy · Terms · Sitemap</span>
+                </div>
+                <div class="footer_bottom_right">
+                    <div class="footer_select_box"><span>Currency</span><select name="currency" aria-label="Currency"><option value="usd" selected>USD</option></select></div>
+                    <div class="footer_select_box"><span>Language</span><select name="language" aria-label="Language"><option value="en" selected>English</option></select></div>
+                </div>
+            </div>
+        </div>
+    </div>
+</footer>
+<script>
+(() => {
+    const STORAGE_KEY = "zenmart-cart";
+    const FREE_SHIPPING = 20;
+    const cartContainer = document.getElementById("orderProducts");
+    const form = document.getElementById("checkoutForm");
+    const notice = document.getElementById("checkoutNotice");
+    const placeOrderButton = document.getElementById("placeOrderButton");
+    const differentAddress = document.getElementById("differentAddress");
+    const differentAddressFields = document.getElementById("differentAddressFields");
+
+    function readCart() {
+        try {
+            const items = JSON.parse(localStorage.getItem(STORAGE_KEY) || "[]");
+            return Array.isArray(items) ? items.filter((item) => item && typeof item === "object") : [];
+        } catch {
+            return [];
+        }
+    }
+
+    function money(value) {
+        return new Intl.NumberFormat("en-US", { style: "currency", currency: "USD" }).format(value);
+    }
+
+    function renderOrder() {
+        const items = readCart();
+        cartContainer.replaceChildren();
+        let subtotal = 0;
+        items.forEach((item) => {
+            const quantity = Math.max(1, Math.floor(Number(item.quantity) || 1));
+            const price = Math.max(0, Number(item.price) || 0);
+            const lineTotal = price * quantity;
+            subtotal += lineTotal;
+            const row = document.createElement("div");
+            row.className = "order_product_row";
+            const name = document.createElement("span");
+            name.textContent = `${String(item.title || "Product")} × ${quantity}`;
+            const total = document.createElement("strong");
+            total.textContent = money(lineTotal);
+            row.append(name, total);
+            cartContainer.append(row);
+        });
+
+        if (!items.length) {
+            const empty = document.createElement("p");
+            empty.className = "order_empty";
+            empty.textContent = "Your cart is empty. Add products before checkout.";
+            cartContainer.append(empty);
+        }
+
+        const shipping = subtotal > 0 ? FREE_SHIPPING : 0;
+        document.getElementById("orderSubtotal").textContent = money(subtotal);
+        document.getElementById("orderShipping").textContent = shipping ? money(shipping) : money(0);
+        document.getElementById("orderTotal").textContent = money(subtotal + shipping);
+        document.getElementById("navBasketCount").textContent = String(items.reduce((count, item) => count + Math.max(1, Math.floor(Number(item.quantity) || 1)), 0));
+        document.getElementById("navBasketTotal").textContent = money(subtotal + shipping);
+        placeOrderButton.disabled = items.length === 0;
+        placeOrderButton.setAttribute("aria-disabled", String(items.length === 0));
+    }
+
+    differentAddress.addEventListener("change", () => {
+        const fields = differentAddressFields.querySelectorAll("input, select");
+        differentAddressFields.hidden = !differentAddress.checked;
+        fields.forEach((field) => { field.required = differentAddress.checked; });
+    });
+
+    form.addEventListener("submit", (event) => {
+        event.preventDefault();
+        notice.textContent = "";
+        if (!form.reportValidity()) return;
+        const items = readCart();
+        if (!items.length) {
+            notice.textContent = "Your cart is empty. Add products before placing an order.";
+            return;
+        }
+        const formData = new FormData(form);
+        const details = Object.fromEntries(formData.entries());
+        const subtotal = items.reduce((sum, item) => sum + Math.max(0, Number(item.price) || 0) * Math.max(1, Math.floor(Number(item.quantity) || 1)), 0);
+        const shipping = subtotal > 0 ? FREE_SHIPPING : 0;
+        const order = {
+            orderNumber: String(Math.floor(100000 + Math.random() * 900000)),
+            details,
+            items,
+            totals: { subtotal, shipping, total: subtotal + shipping },
+            createdAt: new Date().toISOString()
+        };
+        try {
+            localStorage.setItem("zenmart-order", JSON.stringify(order));
+            localStorage.removeItem(STORAGE_KEY);
+            window.location.href = "./received.html";
+        } catch {
+            notice.textContent = "We could not save your order details in this browser. Please try again.";
+        }
+    });
+
+    renderOrder();
+    window.addEventListener("storage", (event) => {
+        if (event.key === STORAGE_KEY) renderOrder();
+    });
+})();
+</script>
+</body>
+</html>

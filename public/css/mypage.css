@@ -1,0 +1,96 @@
+/* My account page styled to match the Zenmart MyPage artboard. */
+.account_page { color: #041e42; font-family: "Jost", sans-serif; padding-bottom: 84px; }
+.account_page *, .account_page *::before, .account_page *::after { box-sizing: border-box; }
+.account_breadcrumb.container { width: min(1320px, calc(100% - 48px)); margin: 27px auto 0; display: flex; align-items: center; gap: 11px; color: #626974; font-size: 14px; }
+.account_breadcrumb a { color: #626974; }
+.account_breadcrumb span:last-child { color: #041e42; }
+.account_section.container { width: min(1320px, calc(100% - 48px)); margin: 42px auto 0; display: grid; grid-template-columns: 278px minmax(0, 1fr); align-items: start; gap: 64px; }
+.account_sidebar { min-width: 0; padding: 18px 18px 20px; border: 1px solid #e7e8eb; border-radius: 5px; background: #fff; }
+.account_identity { display: flex; align-items: center; gap: 12px; padding: 3px 0 20px; border-bottom: 1px solid #e7e8eb; }
+.account_avatar { width: 42px; height: 42px; flex: 0 0 42px; display: grid; place-items: center; border-radius: 50%; background: #443297; color: #fff; font-size: 14px; font-weight: 600; }
+.account_identity strong, .account_identity span { display: block; max-width: 180px; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.account_identity strong { color: #041e42; font-size: 14px; font-weight: 500; }
+.account_identity span { margin-top: 3px; color: #626974; font-size: 12px; }
+.account_navigation { display: flex; flex-direction: column; gap: 3px; padding-top: 14px; }
+.account_nav_item { min-height: 42px; padding: 0 10px; display: flex; align-items: center; gap: 12px; border: 0; border-radius: 4px; background: transparent; color: #041e42; cursor: pointer; font: inherit; font-size: 14px; text-align: left; text-decoration: none; }
+.account_nav_item i { width: 18px; color: #626974; text-align: center; }
+.account_nav_item:hover, .account_nav_item.is_active { background: #f5f3fb; color: #443297; }
+.account_nav_item.is_active { font-weight: 500; }
+.account_nav_item.is_active i, .account_nav_item:hover i { color: #443297; }
+.account_content { min-width: 0; }
+.account_panel { min-width: 0; }
+.account_panel[hidden] { display: none; }
+.account_panel > h1 { margin: 0 0 24px; color: #041e42; font-size: 25px; font-weight: 500; }
+.account_form { margin: 0 0 30px; padding: 0 0 27px; border-bottom: 1px solid #e7e8eb; }
+.account_form:last-child { margin-bottom: 0; padding-bottom: 0; border-bottom: 0; }
+.account_tabbar { min-height: 42px; display: flex; align-items: stretch; gap: 26px; margin-bottom: 21px; border-bottom: 1px solid #e7e8eb; }
+.account_tabbar a { position: relative; display: flex; align-items: center; color: #626974; font-size: 14px; text-decoration: none; }
+.account_tabbar a.is_active { color: #041e42; font-weight: 500; }
+.account_tabbar a.is_active::after { position: absolute; right: 0; bottom: -1px; left: 0; height: 2px; background: #443297; content: ""; }
+.account_form_fields { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 17px 22px; }
+.account_field { min-width: 0; display: flex; flex-direction: column; gap: 7px; }
+.account_field_full { grid-column: 1 / -1; }
+.account_field label { color: #041e42; font-size: 14px; }
+.account_field input, .account_field select { width: 100%; min-height: 42px; padding: 9px 12px; border: 1px solid #e2e3e7; border-radius: 4px; background: #fff; color: #041e42; font: inherit; font-size: 14px; }
+.account_field input::placeholder { color: #969ba3; }
+.account_subtitle { grid-column: 1 / -1; margin: 4px 0 0; color: #041e42; font-size: 17px; font-weight: 500; }
+.account_help_text { grid-column: 1 / -1; margin: -10px 0 0; color: #626974; font-size: 13px; }
+.account_form_actions { min-height: 39px; display: flex; align-items: center; gap: 16px; margin-top: 16px; }
+.account_primary_button { min-width: 92px; min-height: 38px; padding: 0 18px; border: 1px solid #f5c34b; border-radius: 4px; background: #f5c34b; color: #041e42; cursor: pointer; font: inherit; font-size: 13px; font-weight: 500; }
+.account_text_button { padding: 8px 0; border: 0; background: transparent; color: #041e42; cursor: pointer; font: inherit; font-size: 13px; }
+.account_message { color: #443297; font-size: 13px; }
+.account_check_row { grid-column: 1 / -1; display: flex; align-items: center; gap: 10px; color: #041e42; font-size: 14px; }
+.account_check_row input { width: 16px; height: 16px; accent-color: #443297; }
+.account_panel_intro { margin: -12px 0 22px; color: #626974; font-size: 14px; }
+.account_data_card { min-height: 150px; padding: 20px; border: 1px solid #e7e8eb; border-radius: 5px; background: #fff; }
+.account_empty_text { margin: 13px 0 16px; color: #626974; font-size: 14px; }
+.account_inline_link { color: #443297; font-size: 14px; font-weight: 500; text-decoration: none; }
+.account_inline_link:hover { text-decoration: underline; }
+.account_table { width: 100%; border-collapse: collapse; text-align: left; }
+.account_table th, .account_table td { padding: 13px 10px; border-bottom: 1px solid #e7e8eb; color: #041e42; font-size: 13px; }
+.account_table th { color: #626974; font-weight: 500; }
+.account_table tbody tr:last-child td { border-bottom: 0; }
+.account_invoice_line { margin: 0; color: #041e42; font-size: 14px; }
+.account_wishlist_list { margin: 0; padding-left: 20px; color: #041e42; font-size: 14px; }
+.account_page input:focus-visible, .account_page select:focus-visible, .account_page button:focus-visible, .account_page a:focus-visible { outline: 3px solid #443297; outline-offset: 2px; }
+.footer_frame { width: 100%; min-height: 390px; }
+.footer_frame > .container { width: min(1320px, calc(100% - 48px)); }
+.footer_frame .footer_top { display: grid; grid-template-columns: 1.2fr 1fr 1fr .8fr 1.2fr; gap: 24px; align-items: start; }
+.footer_frame .footer_contact_box, .footer_frame .footer_support_box, .footer_frame .footer_media_box { min-width: 0; margin-left: 0; }
+.footer_frame .footer_media_main .card_box { display: flex; flex-wrap: wrap; gap: 8px; margin-right: 0; }
+.footer_frame .footer_media_main .card_box img { max-width: 36px; height: auto; margin-right: 0; object-fit: contain; }
+.footer_frame .footer_bottom { margin-top: 54px; }
+@media (max-width: 1000px) {
+    .account_section.container { grid-template-columns: 230px minmax(0, 1fr); gap: 30px; }
+    .footer_frame .footer_top { grid-template-columns: repeat(3, minmax(0, 1fr)); row-gap: 34px; }
+    .footer_frame .footer_bottom { margin-top: 40px; }
+}
+@media (max-width: 760px) {
+    .account_section.container { grid-template-columns: 1fr; gap: 25px; }
+    .account_sidebar { padding: 14px; }
+    .account_navigation { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 4px; }
+    .account_nav_item { min-height: 40px; justify-content: center; gap: 7px; padding: 0 5px; font-size: 12px; }
+    .account_nav_item i { width: auto; }
+}
+@media (max-width: 620px) {
+    .account_page { padding-bottom: 54px; }
+    .account_breadcrumb.container, .account_section.container { width: calc(100% - 32px); }
+    .account_section.container { margin-top: 28px; }
+    .account_panel > h1 { font-size: 22px; }
+    .account_navigation { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    .account_nav_item { justify-content: flex-start; padding: 0 8px; font-size: 13px; }
+    .account_form_fields { grid-template-columns: 1fr; gap: 14px; }
+    .account_field_full, .account_subtitle, .account_help_text, .account_check_row { grid-column: auto; }
+    .account_tabbar { gap: 16px; overflow-x: auto; white-space: nowrap; }
+    .account_tabbar a { flex: 0 0 auto; font-size: 13px; }
+    .account_data_card { overflow-x: auto; padding: 15px; }
+    .account_table { min-width: 560px; }
+    .footer_frame { min-height: 0; padding: 48px 0 20px; }
+    .footer_frame > .container { width: calc(100% - 32px); }
+    .footer_frame .footer_top { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 28px 18px; }
+    .footer_frame .footer_contact_box { grid-column: 1 / -1; }
+    .footer_frame .footer_contact_main div { margin-left: 16px; }
+    .footer_frame .footer_bottom { margin-top: 32px; }
+    .footer_frame .footer_bottom .footer_main, .footer_frame .footer_bottom .footer_bottom_left, .footer_frame .footer_bottom_right { width: 100%; flex-wrap: wrap; gap: 12px; }
+    .footer_frame .footer_bottom .footer_bottom_left span[style], .footer_frame .footer_bottom_right .footer_select_box[style] { margin-left: 0 !important; }
+}
